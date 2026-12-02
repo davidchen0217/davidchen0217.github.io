@@ -12,7 +12,8 @@
     return response.json();
   };
 
-  const documentName = title => `${documents}/${CONFIG.firestore.collection}/${title}`;
+  const fsKey = t => t.replace(/\//g, '\uFF0F');
+  const documentName = title => `${documents}/${CONFIG.firestore.collection}/${fsKey(title)}`;
   const getValue = value => Number(value?.integerValue ?? value?.doubleValue ?? 0);
 
   const getCount = async (title, increaseCount) => {
@@ -40,7 +41,7 @@
     }
 
     const collection = encodeURIComponent(CONFIG.firestore.collection);
-    const document = await fetchFirestore(`/${collection}/${encodeURIComponent(title)}`);
+    const document = await fetchFirestore(`/${collection}/${encodeURIComponent(fsKey(title))}`);
     return getValue(document?.fields?.count);
   };
 
