@@ -17,7 +17,7 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>Install Kubernetes Step By Step</title>
+    <title>用 kubeadm 架設 Kubernetes 1.24 叢集（CentOS 7 + CRI-O）完整步驟</title>
     <link href="https://davidchenblog.com/posts/498bfa7b/"/>
     <id>https://davidchenblog.com/posts/498bfa7b/</id>
     <published>2024-03-12T00:10:45.000Z</published>
@@ -47,7 +47,7 @@
   </entry>
   
   <entry>
-    <title>About Github Run Failed Pages Build And Deployment</title>
+    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
     <link href="https://davidchenblog.com/posts/705e511f/"/>
     <id>https://davidchenblog.com/posts/705e511f/</id>
     <published>2023-09-07T04:44:24.000Z</published>
@@ -66,7 +66,26 @@
   </entry>
   
   <entry>
-    <title>AWS instance R5 Versus R5a</title>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Log4j2" scheme="https://davidchenblog.com/tags/Log4j2/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
     <link href="https://davidchenblog.com/posts/d948bba5/"/>
     <id>https://davidchenblog.com/posts/d948bba5/</id>
     <published>2022-12-28T08:44:24.000Z</published>
@@ -85,7 +104,7 @@
   </entry>
   
   <entry>
-    <title>About Map Put Versus PutIfAbsent</title>
+    <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
     <link href="https://davidchenblog.com/posts/a6160cf3/"/>
     <id>https://davidchenblog.com/posts/a6160cf3/</id>
     <published>2024-03-28T07:17:06.000Z</published>
@@ -106,7 +125,7 @@
   </entry>
   
   <entry>
-    <title>About Redisson Lua Script Error</title>
+    <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
     <link href="https://davidchenblog.com/posts/e8a1396b/"/>
     <id>https://davidchenblog.com/posts/e8a1396b/</id>
     <published>2021-12-13T05:30:46.000Z</published>
@@ -123,6 +142,25 @@
     <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
     
     <category term="Lua" scheme="https://davidchenblog.com/tags/Lua/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Java BigDecimal toPlainString() 與 toString()：避免輸出科學記號</title>
+    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
+    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
+    <published>2020-07-10T02:55:11.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="BigDecimal" scheme="https://davidchenblog.com/tags/BigDecimal/"/>
     
   </entry>
   
@@ -165,44 +203,6 @@
   </entry>
   
   <entry>
-    <title>Java math BigDecimal toPlainString()</title>
-    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
-    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
-    <published>2020-07-10T02:55:11.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="BigDecimal" scheme="https://davidchenblog.com/tags/BigDecimal/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Log4j2" scheme="https://davidchenblog.com/tags/Log4j2/"/>
-    
-  </entry>
-  
-  <entry>
     <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
     <link href="https://davidchenblog.com/posts/920425ad/"/>
     <id>https://davidchenblog.com/posts/920425ad/</id>
@@ -222,23 +222,21 @@
   </entry>
   
   <entry>
-    <title>C# Enum Extensions Method</title>
-    <link href="https://davidchenblog.com/posts/9f330179/"/>
-    <id>https://davidchenblog.com/posts/9f330179/</id>
-    <published>2020-04-10T01:28:50.000Z</published>
+    <title>C#Log4net設定</title>
+    <link href="https://davidchenblog.com/posts/46ed40f7/"/>
+    <id>https://davidchenblog.com/posts/46ed40f7/</id>
+    <published>2020-04-15T03:46:22.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇整理在 C# 專案使用 log4net 的完整設定：用 NuGet 安裝套件、撰寫 log4net.config 讓 DEBUG 到 FATAL 各等級寫到不同的 RollingFile、在程式啟動時載入設定，以及讓 ERROR 和 FATAL 的 log 顯示程式行號（部署時要一起放 .pdb 符號檔）。&lt;/p&gt;</summary>
     
     
     
     <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
     
     
-    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
-    
-    <category term="Extensions" scheme="https://davidchenblog.com/tags/Extensions/"/>
+    <category term="Log4net" scheme="https://davidchenblog.com/tags/Log4net/"/>
     
   </entry>
   
@@ -264,21 +262,23 @@
   </entry>
   
   <entry>
-    <title>C#使用PerformanceCounter查詢CPU與記憶體使用狀況</title>
-    <link href="https://davidchenblog.com/posts/f4ee45d7/"/>
-    <id>https://davidchenblog.com/posts/f4ee45d7/</id>
-    <published>2020-08-18T07:41:00.000Z</published>
+    <title>C# 用擴充方法（Extension Method）替 enum 加上方法</title>
+    <link href="https://davidchenblog.com/posts/9f330179/"/>
+    <id>https://davidchenblog.com/posts/9f330179/</id>
+    <published>2020-04-10T01:28:50.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;要監控多台 Windows 電腦的 CPU 和記憶體使用率，又不想安裝額外的監控軟體時，可以用 .NET 內建的 PerformanceCounter 讀取系統效能計數器。這篇示範用 Processor 的 % Processor Time 取得 CPU 使用率、用 Memory 的 % Committed Bytes in Use 取得記憶體使用率，並每秒輸出一次。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
     
     
     
     <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
     
     
-    <category term="PerformanceCounter" scheme="https://davidchenblog.com/tags/PerformanceCounter/"/>
+    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
+    
+    <category term="Extensions" scheme="https://davidchenblog.com/tags/Extensions/"/>
     
   </entry>
   
@@ -302,25 +302,42 @@
   </entry>
   
   <entry>
-    <title>C#使用SerialPort協定控制USB開關</title>
-    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
-    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
-    <published>2020-02-11T06:47:28.000Z</published>
+    <title>C#使用PerformanceCounter查詢CPU與記憶體使用狀況</title>
+    <link href="https://davidchenblog.com/posts/f4ee45d7/"/>
+    <id>https://davidchenblog.com/posts/f4ee45d7/</id>
+    <published>2020-08-18T07:41:00.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;要監控多台 Windows 電腦的 CPU 和記憶體使用率，又不想安裝額外的監控軟體時，可以用 .NET 內建的 PerformanceCounter 讀取系統效能計數器。這篇示範用 Processor 的 % Processor Time 取得 CPU 使用率、用 Memory 的 % Committed Bytes in Use 取得記憶體使用率，並每秒輸出一次。&lt;/p&gt;</summary>
     
     
     
     <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    <category term="PerformanceCounter" scheme="https://davidchenblog.com/tags/PerformanceCounter/"/>
     
-    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
+  </entry>
+  
+  <entry>
+    <title>C#執行緒Thread發生例外處理Exception</title>
+    <link href="https://davidchenblog.com/posts/81d845e9/"/>
+    <id>https://davidchenblog.com/posts/81d845e9/</id>
+    <published>2020-04-17T04:48:33.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
     
-    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
+    
+    <summary type="html">&lt;p&gt;在 C# 用 new Thread() 執行的方法如果丟出例外又沒有被攔截，整個程式會直接閃退，主執行緒的 try&amp;#x2F;catch 也接不到。這篇用檔案不存在時 File.Copy 出錯的例子，說明兩個做法：執行前先檢查條件，以及在執行緒方法內部加上 try&amp;#x2F;catch 並記錄 log。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Thread" scheme="https://davidchenblog.com/tags/Thread/"/>
+    
+    <category term="Exception" scheme="https://davidchenblog.com/tags/Exception/"/>
     
   </entry>
   
@@ -354,23 +371,25 @@
   </entry>
   
   <entry>
-    <title>C#執行緒Thread發生例外處理Exception</title>
-    <link href="https://davidchenblog.com/posts/81d845e9/"/>
-    <id>https://davidchenblog.com/posts/81d845e9/</id>
-    <published>2020-04-17T04:48:33.000Z</published>
+    <title>C#使用SerialPort協定控制USB開關</title>
+    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
+    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
+    <published>2020-02-11T06:47:28.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 C# 用 new Thread() 執行的方法如果丟出例外又沒有被攔截，整個程式會直接閃退，主執行緒的 try&amp;#x2F;catch 也接不到。這篇用檔案不存在時 File.Copy 出錯的例子，說明兩個做法：執行前先檢查條件，以及在執行緒方法內部加上 try&amp;#x2F;catch 並記錄 log。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
     
     
     
     <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
     
     
-    <category term="Thread" scheme="https://davidchenblog.com/tags/Thread/"/>
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
     
-    <category term="Exception" scheme="https://davidchenblog.com/tags/Exception/"/>
+    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
+    
+    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
     
   </entry>
   
@@ -398,33 +417,14 @@
   </entry>
   
   <entry>
-    <title>C#Log4net設定</title>
-    <link href="https://davidchenblog.com/posts/46ed40f7/"/>
-    <id>https://davidchenblog.com/posts/46ed40f7/</id>
-    <published>2020-04-15T03:46:22.000Z</published>
+    <title>CentOS7安裝docker RabbitMQ</title>
+    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
+    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
+    <published>2019-09-12T01:48:37.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇整理在 C# 專案使用 log4net 的完整設定：用 NuGet 安裝套件、撰寫 log4net.config 讓 DEBUG 到 FATAL 各等級寫到不同的 RollingFile、在程式啟動時載入設定，以及讓 ERROR 和 FATAL 的 log 顯示程式行號（部署時要一起放 .pdb 符號檔）。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Log4net" scheme="https://davidchenblog.com/tags/Log4net/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CentOS7安裝Jdk和Tomcat</title>
-    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
-    <id>https://davidchenblog.com/posts/8974fa5e/</id>
-    <published>2019-09-12T02:27:17.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;</summary>
     
     
     
@@ -433,9 +433,9 @@
     
     <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
     
-    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
     
-    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    <category term="RabbitMQ" scheme="https://davidchenblog.com/tags/RabbitMQ/"/>
     
   </entry>
   
