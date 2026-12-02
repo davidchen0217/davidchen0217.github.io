@@ -136,29 +136,6 @@
   </entry>
   
   <entry>
-    <title>外觀模式（Facade）：替複雜的子系統提供一個簡單的介面，以及三個適用時機</title>
-    <link href="https://davidchenblog.com/posts/21259fa8/"/>
-    <id>https://davidchenblog.com/posts/21259fa8/</id>
-    <published>2024-08-15T23:03:28.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》外觀模式的讀書筆記：用一個 Facade 類別替好幾個子系統提供統一、簡單的介面，降低用戶端和子系統之間的耦合，並整理在設計初期、開發中、維護舊系統三個階段該如何運用外觀模式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Facade" scheme="https://davidchenblog.com/tags/Facade/"/>
-    
-  </entry>
-  
-  <entry>
     <title>工廠方法模式與抽象工廠模式：切換資料庫的範例、優缺點，以及用反射和設定檔去除 switch</title>
     <link href="https://davidchenblog.com/posts/171763bc/"/>
     <id>https://davidchenblog.com/posts/171763bc/</id>
@@ -180,6 +157,29 @@
     <category term="FactoryMethod" scheme="https://davidchenblog.com/tags/FactoryMethod/"/>
     
     <category term="AbstractFactory" scheme="https://davidchenblog.com/tags/AbstractFactory/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>外觀模式（Facade）：替複雜的子系統提供一個簡單的介面，以及三個適用時機</title>
+    <link href="https://davidchenblog.com/posts/21259fa8/"/>
+    <id>https://davidchenblog.com/posts/21259fa8/</id>
+    <published>2024-08-15T23:03:28.000Z</published>
+    <updated>2026-11-26T17:30:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》外觀模式的讀書筆記：用一個 Facade 類別替好幾個子系統提供統一、簡單的介面，降低用戶端和子系統之間的耦合，並整理在設計初期、開發中、維護舊系統三個階段該如何運用外觀模式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
+    
+    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
+    
+    <category term="Facade" scheme="https://davidchenblog.com/tags/Facade/"/>
     
   </entry>
   
@@ -253,6 +253,29 @@
   </entry>
   
   <entry>
+    <title>範本方法模式（Template Method）：把不變的流程放在父類別，可變的步驟交給子類別</title>
+    <link href="https://davidchenblog.com/posts/15f1a5c9/"/>
+    <id>https://davidchenblog.com/posts/15f1a5c9/</id>
+    <published>2024-08-06T12:18:06.000Z</published>
+    <updated>2026-11-26T17:30:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》範本方法模式的讀書筆記：用「考卷」的例子說明如何把相同的題目搬到父類別、每個學生只寫自己的答案，再整理範本方法模式的基本結構和它解決的問題：去除子類別之間重複的不變行為。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
+    
+    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
+    
+    <category term="TemplateMethod" scheme="https://davidchenblog.com/tags/TemplateMethod/"/>
+    
+  </entry>
+  
+  <entry>
     <title>狀態模式（State）：用類別取代一長串的狀態判斷，以「工作狀態」範例說明與優缺點</title>
     <link href="https://davidchenblog.com/posts/c23865e3/"/>
     <id>https://davidchenblog.com/posts/c23865e3/</id>
@@ -299,52 +322,6 @@
   </entry>
   
   <entry>
-    <title>原型模式（Prototype）：用 Clone 複製物件，以及淺複製與深複製的差別</title>
-    <link href="https://davidchenblog.com/posts/be91522b/"/>
-    <id>https://davidchenblog.com/posts/be91522b/</id>
-    <published>2024-07-29T00:13:26.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》原型模式的讀書筆記：為什麼用複製（Clone）建立物件比一直 &lt;code&gt;new&lt;/code&gt; 更好、C# 的 &lt;code&gt;MemberwiseClone&lt;/code&gt; 是淺複製，以及物件裡有參考型別的欄位時，如何實作深複製。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Prototype" scheme="https://davidchenblog.com/tags/Prototype/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>範本方法模式（Template Method）：把不變的流程放在父類別，可變的步驟交給子類別</title>
-    <link href="https://davidchenblog.com/posts/15f1a5c9/"/>
-    <id>https://davidchenblog.com/posts/15f1a5c9/</id>
-    <published>2024-08-06T12:18:06.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》範本方法模式的讀書筆記：用「考卷」的例子說明如何把相同的題目搬到父類別、每個學生只寫自己的答案，再整理範本方法模式的基本結構和它解決的問題：去除子類別之間重複的不變行為。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="TemplateMethod" scheme="https://davidchenblog.com/tags/TemplateMethod/"/>
-    
-  </entry>
-  
-  <entry>
     <title>觀察者模式（Observer）：發佈 / 訂閱的基本結構、特點與不足，以及用 C# 事件委託改寫</title>
     <link href="https://davidchenblog.com/posts/aeda381b/"/>
     <id>https://davidchenblog.com/posts/aeda381b/</id>
@@ -366,6 +343,29 @@
     <category term="Observer" scheme="https://davidchenblog.com/tags/Observer/"/>
     
     <category term="Delegate" scheme="https://davidchenblog.com/tags/Delegate/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>原型模式（Prototype）：用 Clone 複製物件，以及淺複製與深複製的差別</title>
+    <link href="https://davidchenblog.com/posts/be91522b/"/>
+    <id>https://davidchenblog.com/posts/be91522b/</id>
+    <published>2024-07-29T00:13:26.000Z</published>
+    <updated>2026-11-26T17:30:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》原型模式的讀書筆記：為什麼用複製（Clone）建立物件比一直 &lt;code&gt;new&lt;/code&gt; 更好、C# 的 &lt;code&gt;MemberwiseClone&lt;/code&gt; 是淺複製，以及物件裡有參考型別的欄位時，如何實作深複製。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
+    
+    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
+    
+    <category term="Prototype" scheme="https://davidchenblog.com/tags/Prototype/"/>
     
   </entry>
   
