@@ -17,21 +17,23 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>AWS instance R5 Versus R5a</title>
-    <link href="https://davidchenblog.com/posts/d948bba5/"/>
-    <id>https://davidchenblog.com/posts/d948bba5/</id>
-    <published>2022-12-28T08:44:24.000Z</published>
+    <title>About Map Put Versus PutIfAbsent</title>
+    <link href="https://davidchenblog.com/posts/a6160cf3/"/>
+    <id>https://davidchenblog.com/posts/a6160cf3/</id>
+    <published>2024-03-28T07:17:06.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 AWS 開記憶體優化型的 EC2 時，常會在 R5 和 R5a 之間猶豫。兩者 vCPU 與記憶體配置相同，差在處理器：R5 使用 Intel Xeon Platinum，R5a 使用 AMD EPYC，時脈較低但每小時價格較便宜。這篇簡單比較兩者，方便依效能需求與預算選擇。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Map 的 put() 和 putIfAbsent() 都會把值放進 Map，差別在 key 已經存在時：put() 會直接覆蓋舊值，putIfAbsent() 則保留原本的值、不做任何修改，並回傳現有的值。這篇用等價的程式碼說明兩者的行為；在 ConcurrentHashMap 上，putIfAbsent() 是原子操作，適合多執行緒共用的快取。&lt;/p&gt;</summary>
     
     
     
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    <category term="Map" scheme="https://davidchenblog.com/categories/Map/"/>
     
     
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    <category term="Map" scheme="https://davidchenblog.com/tags/Map/"/>
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
@@ -55,6 +57,46 @@
   </entry>
   
   <entry>
+    <title>About Redisson Lua Script Error</title>
+    <link href="https://davidchenblog.com/posts/e8a1396b/"/>
+    <id>https://davidchenblog.com/posts/e8a1396b/</id>
+    <published>2021-12-13T05:30:46.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 Redisson 執行 Lua Script 時出現「RedisException: ERR Error running script … redis() command arguments must be strings or integers」。追查後發現是呼叫 script 時傳入的參數數量不足，Lua 裡讀到的 ARGV 是 nil，傳給 Redis 指令就報錯。這篇對照錯誤與正確的呼叫方式，說明 KEYS 與 ARGV 參數要和 script 內的使用一一對應。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/categories/Redisson/"/>
+    
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Lua" scheme="https://davidchenblog.com/tags/Lua/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>AWS instance R5 Versus R5a</title>
+    <link href="https://davidchenblog.com/posts/d948bba5/"/>
+    <id>https://davidchenblog.com/posts/d948bba5/</id>
+    <published>2022-12-28T08:44:24.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 AWS 開記憶體優化型的 EC2 時，常會在 R5 和 R5a 之間猶豫。兩者 vCPU 與記憶體配置相同，差在處理器：R5 使用 Intel Xeon Platinum，R5a 使用 AMD EPYC，時脈較低但每小時價格較便宜。這篇簡單比較兩者，方便依效能需求與預算選擇。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>About Github Run Failed Pages Build And Deployment</title>
     <link href="https://davidchenblog.com/posts/705e511f/"/>
     <id>https://davidchenblog.com/posts/705e511f/</id>
@@ -74,44 +116,21 @@
   </entry>
   
   <entry>
-    <title>About Map Put Versus PutIfAbsent</title>
-    <link href="https://davidchenblog.com/posts/a6160cf3/"/>
-    <id>https://davidchenblog.com/posts/a6160cf3/</id>
-    <published>2024-03-28T07:17:06.000Z</published>
+    <title>Apache Kafka核心概念</title>
+    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
+    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
+    <published>2020-08-07T06:16:57.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;Map 的 put() 和 putIfAbsent() 都會把值放進 Map，差別在 key 已經存在時：put() 會直接覆蓋舊值，putIfAbsent() 則保留原本的值、不做任何修改，並回傳現有的值。這篇用等價的程式碼說明兩者的行為；在 ConcurrentHashMap 上，putIfAbsent() 是原子操作，適合多執行緒共用的快取。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
     
     
     
-    <category term="Map" scheme="https://davidchenblog.com/categories/Map/"/>
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
     
     
-    <category term="Map" scheme="https://davidchenblog.com/tags/Map/"/>
-    
-    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>About Redisson Lua Script Error</title>
-    <link href="https://davidchenblog.com/posts/e8a1396b/"/>
-    <id>https://davidchenblog.com/posts/e8a1396b/</id>
-    <published>2021-12-13T05:30:46.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 Redisson 執行 Lua Script 時出現「RedisException: ERR Error running script … redis() command arguments must be strings or integers」。追查後發現是呼叫 script 時傳入的參數數量不足，Lua 裡讀到的 ARGV 是 nil，傳給 Redis 指令就報錯。這篇對照錯誤與正確的呼叫方式，說明 KEYS 與 ARGV 參數要和 script 內的使用一一對應。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Redisson" scheme="https://davidchenblog.com/categories/Redisson/"/>
-    
-    
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Lua" scheme="https://davidchenblog.com/tags/Lua/"/>
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/tags/ApacheKafka/"/>
     
   </entry>
   
@@ -154,21 +173,42 @@
   </entry>
   
   <entry>
-    <title>Apache Kafka核心概念</title>
-    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
-    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
-    <published>2020-08-07T06:16:57.000Z</published>
+    <title>C# Enum Extensions Method</title>
+    <link href="https://davidchenblog.com/posts/9f330179/"/>
+    <id>https://davidchenblog.com/posts/9f330179/</id>
+    <published>2020-04-10T01:28:50.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
     
     
     
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
     
     
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/tags/ApacheKafka/"/>
+    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
+    
+    <category term="Extensions" scheme="https://davidchenblog.com/tags/Extensions/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CSharp使用 Dictionary GetValueOrGetKey</title>
+    <link href="https://davidchenblog.com/posts/3082cf3c/"/>
+    <id>https://davidchenblog.com/posts/3082cf3c/</id>
+    <published>2020-05-06T02:57:40.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;C# 的 Dictionary 用 key 找 value 很直接，但反過來要用 value 找出對應的 key 就沒有現成方法。這篇整理四種做法：用 foreach 走訪 KeyValuePair、走訪 Keys 再比對 value、用 LINQ 的 Where&amp;#x2F;Select 取出所有符合的 key，以及用 FirstOrDefault 只取第一個符合的 key。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Dictionary" scheme="https://davidchenblog.com/tags/Dictionary/"/>
     
   </entry>
   
@@ -192,27 +232,6 @@
   </entry>
   
   <entry>
-    <title>C# Enum Extensions Method</title>
-    <link href="https://davidchenblog.com/posts/9f330179/"/>
-    <id>https://davidchenblog.com/posts/9f330179/</id>
-    <published>2020-04-10T01:28:50.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
-    
-    <category term="Extensions" scheme="https://davidchenblog.com/tags/Extensions/"/>
-    
-  </entry>
-  
-  <entry>
     <title>C#Log4net設定</title>
     <link href="https://davidchenblog.com/posts/46ed40f7/"/>
     <id>https://davidchenblog.com/posts/46ed40f7/</id>
@@ -228,25 +247,6 @@
     
     
     <category term="Log4net" scheme="https://davidchenblog.com/tags/Log4net/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CSharp使用 Dictionary GetValueOrGetKey</title>
-    <link href="https://davidchenblog.com/posts/3082cf3c/"/>
-    <id>https://davidchenblog.com/posts/3082cf3c/</id>
-    <published>2020-05-06T02:57:40.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;C# 的 Dictionary 用 key 找 value 很直接，但反過來要用 value 找出對應的 key 就沒有現成方法。這篇整理四種做法：用 foreach 走訪 KeyValuePair、走訪 Keys 再比對 value、用 LINQ 的 Where&amp;#x2F;Select 取出所有符合的 key，以及用 FirstOrDefault 只取第一個符合的 key。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Dictionary" scheme="https://davidchenblog.com/tags/Dictionary/"/>
     
   </entry>
   
@@ -272,25 +272,6 @@
   </entry>
   
   <entry>
-    <title>C#使用PerformanceCounter查詢CPU與記憶體使用狀況</title>
-    <link href="https://davidchenblog.com/posts/f4ee45d7/"/>
-    <id>https://davidchenblog.com/posts/f4ee45d7/</id>
-    <published>2020-08-18T07:41:00.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;要監控多台 Windows 電腦的 CPU 和記憶體使用率，又不想安裝額外的監控軟體時，可以用 .NET 內建的 PerformanceCounter 讀取系統效能計數器。這篇示範用 Processor 的 % Processor Time 取得 CPU 使用率、用 Memory 的 % Committed Bytes in Use 取得記憶體使用率，並每秒輸出一次。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="PerformanceCounter" scheme="https://davidchenblog.com/tags/PerformanceCounter/"/>
-    
-  </entry>
-  
-  <entry>
     <title>C#執行緒Thread發生例外處理Exception</title>
     <link href="https://davidchenblog.com/posts/81d845e9/"/>
     <id>https://davidchenblog.com/posts/81d845e9/</id>
@@ -312,31 +293,21 @@
   </entry>
   
   <entry>
-    <title>C#使用ffmpeg產生Mp4檔案</title>
-    <link href="https://davidchenblog.com/posts/eed3dc0a/"/>
-    <id>https://davidchenblog.com/posts/eed3dc0a/</id>
-    <published>2020-02-11T03:50:47.000Z</published>
+    <title>C#使用PerformanceCounter查詢CPU與記憶體使用狀況</title>
+    <link href="https://davidchenblog.com/posts/f4ee45d7/"/>
+    <id>https://davidchenblog.com/posts/f4ee45d7/</id>
+    <published>2020-08-18T07:41:00.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;ffmpeg 是處理影音串流與轉檔的命令列工具，可以接收 RTMP 或 RTSP 串流並存成檔案。這篇示範在 C# 用 Process 啟動外部的 ffmpeg.exe，帶入參數把 RTMP 與 RTSP 串流錄製成 MP4 檔案，包含建立輸出目錄、組合指令參數，以及停止錄影的方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;要監控多台 Windows 電腦的 CPU 和記憶體使用率，又不想安裝額外的監控軟體時，可以用 .NET 內建的 PerformanceCounter 讀取系統效能計數器。這篇示範用 Processor 的 % Processor Time 取得 CPU 使用率、用 Memory 的 % Committed Bytes in Use 取得記憶體使用率，並每秒輸出一次。&lt;/p&gt;</summary>
     
     
     
     <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
-    
-    <category term="ffmpeg" scheme="https://davidchenblog.com/tags/ffmpeg/"/>
-    
-    <category term="rtsp" scheme="https://davidchenblog.com/tags/rtsp/"/>
-    
-    <category term="rtmp" scheme="https://davidchenblog.com/tags/rtmp/"/>
-    
-    <category term="H.264" scheme="https://davidchenblog.com/tags/H-264/"/>
-    
-    <category term="MP4" scheme="https://davidchenblog.com/tags/MP4/"/>
+    <category term="PerformanceCounter" scheme="https://davidchenblog.com/tags/PerformanceCounter/"/>
     
   </entry>
   
@@ -364,25 +335,25 @@
   </entry>
   
   <entry>
-    <title>C#使用SerialPort協定控制USB開關</title>
-    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
-    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
-    <published>2020-02-11T06:47:28.000Z</published>
+    <title>CentOS7安裝Jdk和Tomcat</title>
+    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
+    <id>https://davidchenblog.com/posts/8974fa5e/</id>
+    <published>2019-09-12T02:27:17.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
     
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    <category term="CentOS7" scheme="https://davidchenblog.com/categories/CentOS7/"/>
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
     
-    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
+    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
     
-    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
     
   </entry>
   
@@ -410,25 +381,44 @@
   </entry>
   
   <entry>
-    <title>CentOS7安裝Jdk和Tomcat</title>
-    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
-    <id>https://davidchenblog.com/posts/8974fa5e/</id>
-    <published>2019-09-12T02:27:17.000Z</published>
+    <title>Check CentOS Version And Cpu Core</title>
+    <link href="https://davidchenblog.com/posts/dbc5f142/"/>
+    <id>https://davidchenblog.com/posts/dbc5f142/</id>
+    <published>2022-01-28T07:43:54.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;登入一台 CentOS 主機後，常需要先確認系統版本和 CPU 核心數，才能決定要安裝哪個版本的套件或調整服務參數。這篇記錄兩個最快的指令：用 cat &amp;#x2F;etc&amp;#x2F;redhat-release 查 CentOS 版本，用 lscpu 查 CPU 型號與核心數。&lt;/p&gt;</summary>
     
     
     
-    <category term="CentOS7" scheme="https://davidchenblog.com/categories/CentOS7/"/>
+    <category term="CentOS" scheme="https://davidchenblog.com/categories/CentOS/"/>
     
     
-    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
     
-    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+  </entry>
+  
+  <entry>
+    <title>C#使用SerialPort協定控制USB開關</title>
+    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
+    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
+    <published>2020-02-11T06:47:28.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
     
-    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    
+    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
+    
+    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
     
   </entry>
   
