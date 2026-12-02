@@ -136,31 +136,6 @@
   </entry>
   
   <entry>
-    <title>工廠方法模式與抽象工廠模式：切換資料庫的範例、優缺點，以及用反射和設定檔去除 switch</title>
-    <link href="https://davidchenblog.com/posts/171763bc/"/>
-    <id>https://davidchenblog.com/posts/171763bc/</id>
-    <published>2024-09-10T23:06:23.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》工廠方法模式與抽象工廠模式的讀書筆記：工廠方法如何把「建立哪個產品」交給子類別、抽象工廠如何一次建立一整個系列的產品（以同時支援 SQL Server 和 Access 的資料存取為例）、抽象工廠的優缺點，以及用反射加設定檔取代工廠裡的 &lt;code&gt;switch&lt;/code&gt;。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="FactoryMethod" scheme="https://davidchenblog.com/tags/FactoryMethod/"/>
-    
-    <category term="AbstractFactory" scheme="https://davidchenblog.com/tags/AbstractFactory/"/>
-    
-  </entry>
-  
-  <entry>
     <title>外觀模式（Facade）：替複雜的子系統提供一個簡單的介面，以及三個適用時機</title>
     <link href="https://davidchenblog.com/posts/21259fa8/"/>
     <id>https://davidchenblog.com/posts/21259fa8/</id>
@@ -184,14 +159,14 @@
   </entry>
   
   <entry>
-    <title>建造者模式（Builder）：把複雜物件的建構過程和表示分離，Builder 與 Director 的角色</title>
-    <link href="https://davidchenblog.com/posts/916b7cf7/"/>
-    <id>https://davidchenblog.com/posts/916b7cf7/</id>
-    <published>2024-08-23T23:22:14.000Z</published>
+    <title>工廠方法模式與抽象工廠模式：切換資料庫的範例、優缺點，以及用反射和設定檔去除 switch</title>
+    <link href="https://davidchenblog.com/posts/171763bc/"/>
+    <id>https://davidchenblog.com/posts/171763bc/</id>
+    <published>2024-09-10T23:06:23.000Z</published>
     <updated>2026-11-26T17:30:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》建造者模式的讀書筆記：用「畫小人」的例子說明為什麼要把建造步驟固定下來（避免漏畫一隻手）、Builder 和 Director 各自負責什麼，以及建造者模式的基本結構。最後補充現代程式常見的「流暢介面」Builder 寫法。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》工廠方法模式與抽象工廠模式的讀書筆記：工廠方法如何把「建立哪個產品」交給子類別、抽象工廠如何一次建立一整個系列的產品（以同時支援 SQL Server 和 Access 的資料存取為例）、抽象工廠的優缺點，以及用反射加設定檔取代工廠裡的 &lt;code&gt;switch&lt;/code&gt;。&lt;/p&gt;</summary>
     
     
     
@@ -202,7 +177,9 @@
     
     <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
     
-    <category term="Builder" scheme="https://davidchenblog.com/tags/Builder/"/>
+    <category term="FactoryMethod" scheme="https://davidchenblog.com/tags/FactoryMethod/"/>
+    
+    <category term="AbstractFactory" scheme="https://davidchenblog.com/tags/AbstractFactory/"/>
     
   </entry>
   
@@ -230,14 +207,14 @@
   </entry>
   
   <entry>
-    <title>範本方法模式（Template Method）：把不變的流程放在父類別，可變的步驟交給子類別</title>
-    <link href="https://davidchenblog.com/posts/15f1a5c9/"/>
-    <id>https://davidchenblog.com/posts/15f1a5c9/</id>
-    <published>2024-08-06T12:18:06.000Z</published>
+    <title>轉接器模式（Adapter）：介面不相容時的轉接，以籃球翻譯和 .NET DataAdapter 為例</title>
+    <link href="https://davidchenblog.com/posts/712ff256/"/>
+    <id>https://davidchenblog.com/posts/712ff256/</id>
+    <published>2024-10-05T23:08:06.000Z</published>
     <updated>2026-11-26T17:30:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》範本方法模式的讀書筆記：用「考卷」的例子說明如何把相同的題目搬到父類別、每個學生只寫自己的答案，再整理範本方法模式的基本結構和它解決的問題：去除子類別之間重複的不變行為。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》轉接器模式的讀書筆記：系統的資料和行為都正確、只是介面對不上時，如何用轉接器把一個既有類別的介面轉換成用戶端期望的介面。包含物件轉接器的基本結構、外籍球員需要翻譯的範例，以及 .NET 的 &lt;code&gt;DataAdapter&lt;/code&gt;。&lt;/p&gt;</summary>
     
     
     
@@ -248,19 +225,19 @@
     
     <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
     
-    <category term="TemplateMethod" scheme="https://davidchenblog.com/tags/TemplateMethod/"/>
+    <category term="Adapter" scheme="https://davidchenblog.com/tags/Adapter/"/>
     
   </entry>
   
   <entry>
-    <title>原型模式（Prototype）：用 Clone 複製物件，以及淺複製與深複製的差別</title>
-    <link href="https://davidchenblog.com/posts/be91522b/"/>
-    <id>https://davidchenblog.com/posts/be91522b/</id>
-    <published>2024-07-29T00:13:26.000Z</published>
+    <title>建造者模式（Builder）：把複雜物件的建構過程和表示分離，Builder 與 Director 的角色</title>
+    <link href="https://davidchenblog.com/posts/916b7cf7/"/>
+    <id>https://davidchenblog.com/posts/916b7cf7/</id>
+    <published>2024-08-23T23:22:14.000Z</published>
     <updated>2026-11-26T17:30:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》原型模式的讀書筆記：為什麼用複製（Clone）建立物件比一直 &lt;code&gt;new&lt;/code&gt; 更好、C# 的 &lt;code&gt;MemberwiseClone&lt;/code&gt; 是淺複製，以及物件裡有參考型別的欄位時，如何實作深複製。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》建造者模式的讀書筆記：用「畫小人」的例子說明為什麼要把建造步驟固定下來（避免漏畫一隻手）、Builder 和 Director 各自負責什麼，以及建造者模式的基本結構。最後補充現代程式常見的「流暢介面」Builder 寫法。&lt;/p&gt;</summary>
     
     
     
@@ -271,7 +248,30 @@
     
     <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
     
-    <category term="Prototype" scheme="https://davidchenblog.com/tags/Prototype/"/>
+    <category term="Builder" scheme="https://davidchenblog.com/tags/Builder/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>狀態模式（State）：用類別取代一長串的狀態判斷，以「工作狀態」範例說明與優缺點</title>
+    <link href="https://davidchenblog.com/posts/c23865e3/"/>
+    <id>https://davidchenblog.com/posts/c23865e3/</id>
+    <published>2024-09-27T23:13:42.000Z</published>
+    <updated>2026-11-26T17:30:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》狀態模式的讀書筆記：從「方法過長是壞味道」開始，說明當一個物件的行為取決於它的狀態、而狀態判斷的 &lt;code&gt;if / else&lt;/code&gt; 越寫越長時，如何把每個狀態拆成一個類別；接著是狀態模式的基本結構、「一天的工作狀態」範例，以及優缺點和使用時機。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
+    
+    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
+    
+    <category term="State" scheme="https://davidchenblog.com/tags/State/"/>
     
   </entry>
   
@@ -299,14 +299,14 @@
   </entry>
   
   <entry>
-    <title>轉接器模式（Adapter）：介面不相容時的轉接，以籃球翻譯和 .NET DataAdapter 為例</title>
-    <link href="https://davidchenblog.com/posts/712ff256/"/>
-    <id>https://davidchenblog.com/posts/712ff256/</id>
-    <published>2024-10-05T23:08:06.000Z</published>
+    <title>原型模式（Prototype）：用 Clone 複製物件，以及淺複製與深複製的差別</title>
+    <link href="https://davidchenblog.com/posts/be91522b/"/>
+    <id>https://davidchenblog.com/posts/be91522b/</id>
+    <published>2024-07-29T00:13:26.000Z</published>
     <updated>2026-11-26T17:30:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》轉接器模式的讀書筆記：系統的資料和行為都正確、只是介面對不上時，如何用轉接器把一個既有類別的介面轉換成用戶端期望的介面。包含物件轉接器的基本結構、外籍球員需要翻譯的範例，以及 .NET 的 &lt;code&gt;DataAdapter&lt;/code&gt;。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》原型模式的讀書筆記：為什麼用複製（Clone）建立物件比一直 &lt;code&gt;new&lt;/code&gt; 更好、C# 的 &lt;code&gt;MemberwiseClone&lt;/code&gt; 是淺複製，以及物件裡有參考型別的欄位時，如何實作深複製。&lt;/p&gt;</summary>
     
     
     
@@ -317,19 +317,19 @@
     
     <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
     
-    <category term="Adapter" scheme="https://davidchenblog.com/tags/Adapter/"/>
+    <category term="Prototype" scheme="https://davidchenblog.com/tags/Prototype/"/>
     
   </entry>
   
   <entry>
-    <title>狀態模式（State）：用類別取代一長串的狀態判斷，以「工作狀態」範例說明與優缺點</title>
-    <link href="https://davidchenblog.com/posts/c23865e3/"/>
-    <id>https://davidchenblog.com/posts/c23865e3/</id>
-    <published>2024-09-27T23:13:42.000Z</published>
+    <title>範本方法模式（Template Method）：把不變的流程放在父類別，可變的步驟交給子類別</title>
+    <link href="https://davidchenblog.com/posts/15f1a5c9/"/>
+    <id>https://davidchenblog.com/posts/15f1a5c9/</id>
+    <published>2024-08-06T12:18:06.000Z</published>
     <updated>2026-11-26T17:30:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》狀態模式的讀書筆記：從「方法過長是壞味道」開始，說明當一個物件的行為取決於它的狀態、而狀態判斷的 &lt;code&gt;if / else&lt;/code&gt; 越寫越長時，如何把每個狀態拆成一個類別；接著是狀態模式的基本結構、「一天的工作狀態」範例，以及優缺點和使用時機。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇是《大話設計模式》範本方法模式的讀書筆記：用「考卷」的例子說明如何把相同的題目搬到父類別、每個學生只寫自己的答案，再整理範本方法模式的基本結構和它解決的問題：去除子類別之間重複的不變行為。&lt;/p&gt;</summary>
     
     
     
@@ -340,7 +340,7 @@
     
     <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
     
-    <category term="State" scheme="https://davidchenblog.com/tags/State/"/>
+    <category term="TemplateMethod" scheme="https://davidchenblog.com/tags/TemplateMethod/"/>
     
   </entry>
   
