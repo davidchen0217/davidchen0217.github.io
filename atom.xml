@@ -47,44 +47,6 @@
   </entry>
   
   <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Log4j2" scheme="https://davidchenblog.com/tags/Log4j2/"/>
-    
-  </entry>
-  
-  <entry>
     <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
     <link href="https://davidchenblog.com/posts/d948bba5/"/>
     <id>https://davidchenblog.com/posts/d948bba5/</id>
@@ -125,6 +87,25 @@
   </entry>
   
   <entry>
+    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
+    <link href="https://davidchenblog.com/posts/705e511f/"/>
+    <id>https://davidchenblog.com/posts/705e511f/</id>
+    <published>2023-09-07T04:44:24.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    
+    
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
     <link href="https://davidchenblog.com/posts/e8a1396b/"/>
     <id>https://davidchenblog.com/posts/e8a1396b/</id>
@@ -146,21 +127,21 @@
   </entry>
   
   <entry>
-    <title>Java BigDecimal toPlainString() 與 toString()：避免輸出科學記號</title>
-    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
-    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
-    <published>2020-07-10T02:55:11.000Z</published>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
     
     
     
     <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="BigDecimal" scheme="https://davidchenblog.com/tags/BigDecimal/"/>
+    <category term="Log4j2" scheme="https://davidchenblog.com/tags/Log4j2/"/>
     
   </entry>
   
@@ -203,61 +184,21 @@
   </entry>
   
   <entry>
-    <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
-    <link href="https://davidchenblog.com/posts/920425ad/"/>
-    <id>https://davidchenblog.com/posts/920425ad/</id>
-    <published>2021-04-28T02:46:13.000Z</published>
+    <title>Java BigDecimal toPlainString() 與 toString()：避免輸出科學記號</title>
+    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
+    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
+    <published>2020-07-10T02:55:11.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;資安滲透測試回報 Broken Authentication（失效的身分驗證）：管理後台用來源 IP 限制存取，但程式直接讀取 HTTP 標頭 X-Forwarded-For 判斷 IP，攻擊者只要自己加上 X-Forwarded-For: 127.0.0.1 就能繞過限制。這篇記錄案例與攻擊手法。根本的修正是只信任來自已知代理伺服器的 XFF 值，或直接使用連線的來源 IP；文中另外示範拒絕私有 IP 位址的檢查。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
     
     
     
-    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Information Security" scheme="https://davidchenblog.com/tags/Information-Security/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>C#Log4net設定</title>
-    <link href="https://davidchenblog.com/posts/46ed40f7/"/>
-    <id>https://davidchenblog.com/posts/46ed40f7/</id>
-    <published>2020-04-15T03:46:22.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇整理在 C# 專案使用 log4net 的完整設定：用 NuGet 安裝套件、撰寫 log4net.config 讓 DEBUG 到 FATAL 各等級寫到不同的 RollingFile、在程式啟動時載入設定，以及讓 ERROR 和 FATAL 的 log 顯示程式行號（部署時要一起放 .pdb 符號檔）。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Log4net" scheme="https://davidchenblog.com/tags/Log4net/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>C#使用HttpClient</title>
-    <link href="https://davidchenblog.com/posts/994c3a70/"/>
-    <id>https://davidchenblog.com/posts/994c3a70/</id>
-    <published>2020-04-16T02:26:28.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇整理在 C# 用 HttpClient 呼叫 RESTful API 的兩個共用方法：GET 會把 NameValueCollection 轉成 query string 並回傳 byte[]，POST 會設定 JSON 的 Content-Type 與逾時時間後送出資料並回傳字串。可以直接當作專案裡的 HTTP 工具類別使用。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="RestfulApi" scheme="https://davidchenblog.com/tags/RestfulApi/"/>
-    
-    <category term="HttpClient" scheme="https://davidchenblog.com/tags/HttpClient/"/>
+    <category term="BigDecimal" scheme="https://davidchenblog.com/tags/BigDecimal/"/>
     
   </entry>
   
@@ -283,6 +224,27 @@
   </entry>
   
   <entry>
+    <title>C#使用HttpClient</title>
+    <link href="https://davidchenblog.com/posts/994c3a70/"/>
+    <id>https://davidchenblog.com/posts/994c3a70/</id>
+    <published>2020-04-16T02:26:28.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇整理在 C# 用 HttpClient 呼叫 RESTful API 的兩個共用方法：GET 會把 NameValueCollection 轉成 query string 並回傳 byte[]，POST 會設定 JSON 的 Content-Type 與逾時時間後送出資料並回傳字串。可以直接當作專案裡的 HTTP 工具類別使用。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="RestfulApi" scheme="https://davidchenblog.com/tags/RestfulApi/"/>
+    
+    <category term="HttpClient" scheme="https://davidchenblog.com/tags/HttpClient/"/>
+    
+  </entry>
+  
+  <entry>
     <title>CSharp使用 Dictionary GetValueOrGetKey</title>
     <link href="https://davidchenblog.com/posts/3082cf3c/"/>
     <id>https://davidchenblog.com/posts/3082cf3c/</id>
@@ -298,6 +260,44 @@
     
     
     <category term="Dictionary" scheme="https://davidchenblog.com/tags/Dictionary/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C#Log4net設定</title>
+    <link href="https://davidchenblog.com/posts/46ed40f7/"/>
+    <id>https://davidchenblog.com/posts/46ed40f7/</id>
+    <published>2020-04-15T03:46:22.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇整理在 C# 專案使用 log4net 的完整設定：用 NuGet 安裝套件、撰寫 log4net.config 讓 DEBUG 到 FATAL 各等級寫到不同的 RollingFile、在程式啟動時載入設定，以及讓 ERROR 和 FATAL 的 log 顯示程式行號（部署時要一起放 .pdb 符號檔）。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Log4net" scheme="https://davidchenblog.com/tags/Log4net/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
+    <link href="https://davidchenblog.com/posts/920425ad/"/>
+    <id>https://davidchenblog.com/posts/920425ad/</id>
+    <published>2021-04-28T02:46:13.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;資安滲透測試回報 Broken Authentication（失效的身分驗證）：管理後台用來源 IP 限制存取，但程式直接讀取 HTTP 標頭 X-Forwarded-For 判斷 IP，攻擊者只要自己加上 X-Forwarded-For: 127.0.0.1 就能繞過限制。這篇記錄案例與攻擊手法。根本的修正是只信任來自已知代理伺服器的 XFF 值，或直接使用連線的來源 IP；文中另外示範拒絕私有 IP 位址的檢查。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    
+    
+    <category term="Information Security" scheme="https://davidchenblog.com/tags/Information-Security/"/>
     
   </entry>
   
@@ -342,6 +342,29 @@
   </entry>
   
   <entry>
+    <title>C#使用SerialPort協定控制USB開關</title>
+    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
+    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
+    <published>2020-02-11T06:47:28.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
+    
+    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
+    
+  </entry>
+  
+  <entry>
     <title>C#使用ffmpeg產生Mp4檔案</title>
     <link href="https://davidchenblog.com/posts/eed3dc0a/"/>
     <id>https://davidchenblog.com/posts/eed3dc0a/</id>
@@ -371,52 +394,6 @@
   </entry>
   
   <entry>
-    <title>C#使用SerialPort協定控制USB開關</title>
-    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
-    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
-    <published>2020-02-11T06:47:28.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
-    
-    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
-    
-    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>C#如何使用Java Enum</title>
-    <link href="https://davidchenblog.com/posts/4740fb6a/"/>
-    <id>https://davidchenblog.com/posts/4740fb6a/</id>
-    <published>2019-12-17T02:51:50.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Java 的 enum 可以帶欄位、建構子和方法，C# 的 enum 只能是整數常數，所以把 Java 程式移植到 C# 時，enum 的寫法要整個改。這篇用一個 Telegram Bot 設定的 enum 當例子，對照 Java 原本的寫法，以及在 C# 改用 sealed class 加上 static readonly 實例來做出相同效果的寫法。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
-    
-    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
-    
-  </entry>
-  
-  <entry>
     <title>CentOS7安裝docker RabbitMQ</title>
     <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
     <id>https://davidchenblog.com/posts/27b5d2f3/</id>
@@ -436,6 +413,29 @@
     <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
     
     <category term="RabbitMQ" scheme="https://davidchenblog.com/tags/RabbitMQ/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CentOS7安裝Jdk和Tomcat</title>
+    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
+    <id>https://davidchenblog.com/posts/8974fa5e/</id>
+    <published>2019-09-12T02:27:17.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
+    
+    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
     
   </entry>
   
