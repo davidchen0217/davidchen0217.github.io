@@ -6,7 +6,7 @@
   <link href="https://davidchenblog.com/atom.xml" rel="self"/>
   
   <link href="https://davidchenblog.com/"/>
-  <updated>2026-11-26T17:30:00.000Z</updated>
+  <updated>2026-12-02T02:00:00.000Z</updated>
   <id>https://davidchenblog.com/</id>
   
   <author>
@@ -17,413 +17,14 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>裝飾模式與代理模式：動態增加功能 vs 控制存取，以及四種常見的代理</title>
-    <link href="https://davidchenblog.com/posts/a52392a6/"/>
-    <id>https://davidchenblog.com/posts/a52392a6/</id>
-    <published>2024-07-22T23:53:10.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
+    <title>AWS instance R5 Versus R5a</title>
+    <link href="https://davidchenblog.com/posts/d948bba5/"/>
+    <id>https://davidchenblog.com/posts/d948bba5/</id>
+    <published>2022-12-28T08:44:24.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》裝飾模式與代理模式的讀書筆記。兩者的結構很像，都是一個物件包住另一個物件，但目的不同：&lt;strong&gt;裝飾模式&lt;/strong&gt;是動態地替物件增加功能，&lt;strong&gt;代理模式&lt;/strong&gt;是控制對物件的存取。最後整理遠端代理、虛擬代理、安全代理、智慧代理四種常見的代理。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Decorator" scheme="https://davidchenblog.com/tags/Decorator/"/>
-    
-    <category term="Proxy" scheme="https://davidchenblog.com/tags/Proxy/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>單例模式（Singleton）：private 建構子、多執行緒下的 lock、雙重鎖定與靜態初始化</title>
-    <link href="https://davidchenblog.com/posts/d6738e4e/"/>
-    <id>https://davidchenblog.com/posts/d6738e4e/</id>
-    <published>2024-11-18T23:52:42.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》單例模式的讀書筆記：如何用 private 建構子讓類別自己負責「只有一個實體」、單例和靜態類別的差別、多執行緒同時呼叫時可能建立出多個實體的問題，以及三種執行緒安全的寫法：lock、雙重鎖定（Double-Check Locking）和靜態初始化。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Singleton" scheme="https://davidchenblog.com/tags/Singleton/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>簡單工廠模式與策略模式：用計算機與商場收銀範例理解，以及兩者如何結合</title>
-    <link href="https://davidchenblog.com/posts/ebc3c7ac/"/>
-    <id>https://davidchenblog.com/posts/ebc3c7ac/</id>
-    <published>2024-04-12T22:33:44.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》前兩章的讀書筆記：先用「加減乘除計算機」說明如何用繼承把各種運算拆開、再用&lt;strong&gt;簡單工廠模式&lt;/strong&gt;決定要建立哪一種運算；接著用「商場收銀（正常收費、打折、滿額送）」說明&lt;strong&gt;策略模式&lt;/strong&gt;，最後把策略模式和簡單工廠結合，讓用戶端只需要認識一個類別。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="SimpleFactory" scheme="https://davidchenblog.com/tags/SimpleFactory/"/>
-    
-    <category term="Strategy" scheme="https://davidchenblog.com/tags/Strategy/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>備忘錄模式（Memento）：在不破壞封裝的前提下保存與還原物件狀態，以遊戲存檔為例</title>
-    <link href="https://davidchenblog.com/posts/cdbdc277/"/>
-    <id>https://davidchenblog.com/posts/cdbdc277/</id>
-    <published>2024-10-22T22:21:46.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》備忘錄模式的讀書筆記：用「遊戲角色打 Boss 前先存檔」的例子，說明如何把物件的內部狀態保存到另一個物件、之後再還原，而不讓外部直接存取角色的內部欄位。也整理了三個角色的分工、適用情境與缺點。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Memento" scheme="https://davidchenblog.com/tags/Memento/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>物件導向設計原則：單一職責、開放封閉、依賴倒轉、里氏替換與迪米特法則</title>
-    <link href="https://davidchenblog.com/posts/c995348/"/>
-    <id>https://davidchenblog.com/posts/c995348/</id>
-    <published>2024-05-19T23:34:46.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》設計原則部分的讀書筆記：物件導向為什麼能讓程式好維護、單一職責原則、開放封閉原則、依賴倒轉原則、里氏替換原則和迪米特法則（最少知識原則）。這些原則是後面所有設計模式的基礎。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="SOLID" scheme="https://davidchenblog.com/tags/SOLID/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>工廠方法模式與抽象工廠模式：切換資料庫的範例、優缺點，以及用反射和設定檔去除 switch</title>
-    <link href="https://davidchenblog.com/posts/171763bc/"/>
-    <id>https://davidchenblog.com/posts/171763bc/</id>
-    <published>2024-09-10T23:06:23.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》工廠方法模式與抽象工廠模式的讀書筆記：工廠方法如何把「建立哪個產品」交給子類別、抽象工廠如何一次建立一整個系列的產品（以同時支援 SQL Server 和 Access 的資料存取為例）、抽象工廠的優缺點，以及用反射加設定檔取代工廠裡的 &lt;code&gt;switch&lt;/code&gt;。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="FactoryMethod" scheme="https://davidchenblog.com/tags/FactoryMethod/"/>
-    
-    <category term="AbstractFactory" scheme="https://davidchenblog.com/tags/AbstractFactory/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>外觀模式（Facade）：替複雜的子系統提供一個簡單的介面，以及三個適用時機</title>
-    <link href="https://davidchenblog.com/posts/21259fa8/"/>
-    <id>https://davidchenblog.com/posts/21259fa8/</id>
-    <published>2024-08-15T23:03:28.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》外觀模式的讀書筆記：用一個 Facade 類別替好幾個子系統提供統一、簡單的介面，降低用戶端和子系統之間的耦合，並整理在設計初期、開發中、維護舊系統三個階段該如何運用外觀模式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Facade" scheme="https://davidchenblog.com/tags/Facade/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>橋接模式（Bridge）與合成聚合複用原則：用組合取代繼承，讓多個維度各自獨立變化</title>
-    <link href="https://davidchenblog.com/posts/a28e7eef/"/>
-    <id>https://davidchenblog.com/posts/a28e7eef/</id>
-    <published>2024-12-06T23:43:19.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》橋接模式的讀書筆記：先說明過度使用繼承會帶來的問題，再介紹「合成 &amp;#x2F; 聚合複用原則」（優先使用組合而不是繼承），接著用「手機品牌 × 手機軟體」的例子說明橋接模式如何讓兩個維度各自獨立變化，最後是橋接模式的基本結構。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Bridge" scheme="https://davidchenblog.com/tags/Bridge/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>轉接器模式（Adapter）：介面不相容時的轉接，以籃球翻譯和 .NET DataAdapter 為例</title>
-    <link href="https://davidchenblog.com/posts/712ff256/"/>
-    <id>https://davidchenblog.com/posts/712ff256/</id>
-    <published>2024-10-05T23:08:06.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》轉接器模式的讀書筆記：系統的資料和行為都正確、只是介面對不上時，如何用轉接器把一個既有類別的介面轉換成用戶端期望的介面。包含物件轉接器的基本結構、外籍球員需要翻譯的範例，以及 .NET 的 &lt;code&gt;DataAdapter&lt;/code&gt;。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Adapter" scheme="https://davidchenblog.com/tags/Adapter/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>建造者模式（Builder）：把複雜物件的建構過程和表示分離，Builder 與 Director 的角色</title>
-    <link href="https://davidchenblog.com/posts/916b7cf7/"/>
-    <id>https://davidchenblog.com/posts/916b7cf7/</id>
-    <published>2024-08-23T23:22:14.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》建造者模式的讀書筆記：用「畫小人」的例子說明為什麼要把建造步驟固定下來（避免漏畫一隻手）、Builder 和 Director 各自負責什麼，以及建造者模式的基本結構。最後補充現代程式常見的「流暢介面」Builder 寫法。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Builder" scheme="https://davidchenblog.com/tags/Builder/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>範本方法模式（Template Method）：把不變的流程放在父類別，可變的步驟交給子類別</title>
-    <link href="https://davidchenblog.com/posts/15f1a5c9/"/>
-    <id>https://davidchenblog.com/posts/15f1a5c9/</id>
-    <published>2024-08-06T12:18:06.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》範本方法模式的讀書筆記：用「考卷」的例子說明如何把相同的題目搬到父類別、每個學生只寫自己的答案，再整理範本方法模式的基本結構和它解決的問題：去除子類別之間重複的不變行為。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="TemplateMethod" scheme="https://davidchenblog.com/tags/TemplateMethod/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>狀態模式（State）：用類別取代一長串的狀態判斷，以「工作狀態」範例說明與優缺點</title>
-    <link href="https://davidchenblog.com/posts/c23865e3/"/>
-    <id>https://davidchenblog.com/posts/c23865e3/</id>
-    <published>2024-09-27T23:13:42.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》狀態模式的讀書筆記：從「方法過長是壞味道」開始，說明當一個物件的行為取決於它的狀態、而狀態判斷的 &lt;code&gt;if / else&lt;/code&gt; 越寫越長時，如何把每個狀態拆成一個類別；接著是狀態模式的基本結構、「一天的工作狀態」範例，以及優缺點和使用時機。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="State" scheme="https://davidchenblog.com/tags/State/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>組合模式（Composite）：用樹狀結構表示部分與整體，透明方式與安全方式的取捨</title>
-    <link href="https://davidchenblog.com/posts/8df1bc94/"/>
-    <id>https://davidchenblog.com/posts/8df1bc94/</id>
-    <published>2024-10-24T22:24:48.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》組合模式的讀書筆記：用樹狀結構表示「部分與整體」的階層，讓用戶端可以用同樣的方式處理單一物件（葉節點）和組合物件（樹枝）。包含基本結構、透明方式和安全方式的差別、使用時機與好處。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Composite" scheme="https://davidchenblog.com/tags/Composite/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>觀察者模式（Observer）：發佈 / 訂閱的基本結構、特點與不足，以及用 C# 事件委託改寫</title>
-    <link href="https://davidchenblog.com/posts/aeda381b/"/>
-    <id>https://davidchenblog.com/posts/aeda381b/</id>
-    <published>2024-08-26T01:17:22.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》觀察者模式的讀書筆記：觀察者模式（又叫發佈 &amp;#x2F; 訂閱模式）的基本結構、它如何解除通知者和觀察者之間的耦合、觀察者模式的不足（觀察者還是得實作同一個介面），以及如何用 C# 的事件委託（delegate &amp;#x2F; event）解決這個問題。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Observer" scheme="https://davidchenblog.com/tags/Observer/"/>
-    
-    <category term="Delegate" scheme="https://davidchenblog.com/tags/Delegate/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>原型模式（Prototype）：用 Clone 複製物件，以及淺複製與深複製的差別</title>
-    <link href="https://davidchenblog.com/posts/be91522b/"/>
-    <id>https://davidchenblog.com/posts/be91522b/</id>
-    <published>2024-07-29T00:13:26.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》原型模式的讀書筆記：為什麼用複製（Clone）建立物件比一直 &lt;code&gt;new&lt;/code&gt; 更好、C# 的 &lt;code&gt;MemberwiseClone&lt;/code&gt; 是淺複製，以及物件裡有參考型別的欄位時，如何實作深複製。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Prototype" scheme="https://davidchenblog.com/tags/Prototype/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>迭代器模式（Iterator）：不暴露內部結構就能走訪集合，以及 .NET 的 IEnumerator 與 foreach</title>
-    <link href="https://davidchenblog.com/posts/dc0af3f9/"/>
-    <id>https://davidchenblog.com/posts/dc0af3f9/</id>
-    <published>2024-11-06T22:19:20.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》迭代器模式的讀書筆記：迭代器模式的定義與使用時機、.NET 用 &lt;code&gt;IEnumerator&lt;/code&gt; 和 &lt;code&gt;IEnumerable&lt;/code&gt; 兩個介面實現迭代器，以及 &lt;code&gt;foreach&lt;/code&gt; 在背後其實就是在使用迭代器。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Iterator" scheme="https://davidchenblog.com/tags/Iterator/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>命令模式（Command）：從緊耦合到鬆耦合，用「點烤肉串」範例說明請求的封裝、排隊、取消與記錄</title>
-    <link href="https://davidchenblog.com/posts/52dfc6d1/"/>
-    <id>https://davidchenblog.com/posts/52dfc6d1/</id>
-    <published>2024-12-26T22:53:23.000Z</published>
-    <updated>2026-11-26T17:30:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是《大話設計模式》命令模式的讀書筆記：用路邊攤點烤肉串的例子，從「顧客直接對老闆喊」的緊耦合寫法開始，一步步改成透過服務生和命令物件下單的鬆耦合設計，最後再讓服務生能記錄訂單、取消訂單、婉拒賣完的品項。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="DesignPattern" scheme="https://davidchenblog.com/tags/DesignPattern/"/>
-    
-    <category term="Command" scheme="https://davidchenblog.com/tags/Command/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>註冊 AWS 帳號步驟：建立帳號、付款與身分驗證、Support Plan，以及設定免費額度與帳單告警</title>
-    <link href="https://davidchenblog.com/posts/4c3725cb/"/>
-    <id>https://davidchenblog.com/posts/4c3725cb/</id>
-    <published>2022-01-19T08:32:08.000Z</published>
-    <updated>2026-11-26T17:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇整理註冊 AWS 帳號的完整流程：填寫帳號資訊、加入付款方式、電話驗證身分、選擇 Support Plan，以及最重要的一步：&lt;strong&gt;設定免費額度告警和 CloudWatch 帳單告警&lt;/strong&gt;，避免不小心開了資源忘記關，月底收到大額帳單。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;在 AWS 開記憶體優化型的 EC2 時，常會在 R5 和 R5a 之間猶豫。兩者 vCPU 與記憶體配置相同，差在處理器：R5 使用 Intel Xeon Platinum，R5a 使用 AMD EPYC，時脈較低但每小時價格較便宜。這篇簡單比較兩者，方便依效能需求與預算選擇。&lt;/p&gt;</summary>
     
     
     
@@ -432,44 +33,76 @@
     
     <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
     
-    <category term="CloudWatch" scheme="https://davidchenblog.com/tags/CloudWatch/"/>
+  </entry>
+  
+  <entry>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
     
-    <category term="Billing" scheme="https://davidchenblog.com/tags/Billing/"/>
+    
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Log4j2" scheme="https://davidchenblog.com/categories/Log4j2/"/>
+    
+    
+    <category term="Log4j2" scheme="https://davidchenblog.com/tags/Log4j2/"/>
     
   </entry>
   
   <entry>
-    <title>JDK 20 起 new URL() 被標為 deprecated：原因與改用 URI.toURL() 的寫法</title>
-    <link href="https://davidchenblog.com/posts/fd629380/"/>
-    <id>https://davidchenblog.com/posts/fd629380/</id>
-    <published>2024-09-14T22:09:23.000Z</published>
-    <updated>2026-11-26T17:00:00.000Z</updated>
+    <title>About Github Run Failed Pages Build And Deployment</title>
+    <link href="https://davidchenblog.com/posts/705e511f/"/>
+    <id>https://davidchenblog.com/posts/705e511f/</id>
+    <published>2023-09-07T04:44:24.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;升級到 JDK 20 以後，&lt;code&gt;new URL(&amp;quot;...&amp;quot;)&lt;/code&gt; 會出現 deprecation 警告。原因是 &lt;code&gt;java.net.URL&lt;/code&gt; 的建構子不會依照 RFC 2396 編碼或解碼網址，容易造成錯誤甚至安全問題。這篇說明為什麼被棄用，以及改用 &lt;code&gt;URI.create(...).toURL()&lt;/code&gt;、&lt;code&gt;Path.toUri().toURL()&lt;/code&gt; 的寫法。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
     
     
     
-    <category term="URL" scheme="https://davidchenblog.com/categories/URL/"/>
+    <category term="GitHub" scheme="https://davidchenblog.com/categories/GitHub/"/>
     
+    
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>About Map Put Versus PutIfAbsent</title>
+    <link href="https://davidchenblog.com/posts/a6160cf3/"/>
+    <id>https://davidchenblog.com/posts/a6160cf3/</id>
+    <published>2024-03-28T07:17:06.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Map 的 put() 和 putIfAbsent() 都會把值放進 Map，差別在 key 已經存在時：put() 會直接覆蓋舊值，putIfAbsent() 則保留原本的值、不做任何修改，並回傳現有的值。這篇用等價的程式碼說明兩者的行為；在 ConcurrentHashMap 上，putIfAbsent() 是原子操作，適合多執行緒共用的快取。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Map" scheme="https://davidchenblog.com/categories/Map/"/>
+    
+    
+    <category term="Map" scheme="https://davidchenblog.com/tags/Map/"/>
     
     <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
-    <category term="URL" scheme="https://davidchenblog.com/tags/URL/"/>
-    
-    <category term="JDK20" scheme="https://davidchenblog.com/tags/JDK20/"/>
-    
   </entry>
   
   <entry>
-    <title>Redisson 連線錯誤排查：WriteRedisConnectionException 與 RedisTimeoutException 的原因與調整方式</title>
-    <link href="https://davidchenblog.com/posts/1ef3314c/"/>
-    <id>https://davidchenblog.com/posts/1ef3314c/</id>
-    <published>2022-07-26T09:37:24.000Z</published>
-    <updated>2026-11-26T17:00:00.000Z</updated>
+    <title>About Redisson Lua Script Error</title>
+    <link href="https://davidchenblog.com/posts/e8a1396b/"/>
+    <id>https://davidchenblog.com/posts/e8a1396b/</id>
+    <published>2021-12-13T05:30:46.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;使用 Redisson 時遇到 &lt;code&gt;WriteRedisConnectionException: Unable to write command into connection! Increase connection pool size&lt;/code&gt; 或 &lt;code&gt;RedisTimeoutException&lt;/code&gt;，錯誤訊息叫你加大連線池，但真正的原因不一定是連線不夠。這篇整理這兩個錯誤常見的四個原因、Redisson 官方建議的調整順序，以及為什麼 Redis 的 slowlog 裡可能找不到那個慢指令。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;用 Redisson 執行 Lua Script 時出現「RedisException: ERR Error running script … redis() command arguments must be strings or integers」。追查後發現是呼叫 script 時傳入的參數數量不足，Lua 裡讀到的 ARGV 是 nil，傳給 Redis 指令就報錯。這篇對照錯誤與正確的呼叫方式，說明 KEYS 與 ARGV 參數要和 script 內的使用一一對應。&lt;/p&gt;</summary>
     
     
     
@@ -478,9 +111,324 @@
     
     <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
     
+    <category term="Lua" scheme="https://davidchenblog.com/tags/Lua/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Bandicut分割影片軟體</title>
+    <link href="https://davidchenblog.com/posts/d92e977c/"/>
+    <id>https://davidchenblog.com/posts/d92e977c/</id>
+    <published>2020-06-17T04:43:09.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;想把一部 MP4 影片切成好幾段，但不想自己計算每段要幾秒時，可以用 Bandicut。它可以直接指定要把影片平均分割成幾部，不用手動算時間。這篇記錄 Bandicut 免費版的下載位置，以及用「分割」功能切影片的步驟。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Bandicut" scheme="https://davidchenblog.com/categories/Bandicut/"/>
+    
+    
+    <category term="SplitVideo" scheme="https://davidchenblog.com/tags/SplitVideo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
+    <link href="https://davidchenblog.com/posts/920425ad/"/>
+    <id>https://davidchenblog.com/posts/920425ad/</id>
+    <published>2021-04-28T02:46:13.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;資安滲透測試回報 Broken Authentication（失效的身分驗證）：管理後台用來源 IP 限制存取，但程式直接讀取 HTTP 標頭 X-Forwarded-For 判斷 IP，攻擊者只要自己加上 X-Forwarded-For: 127.0.0.1 就能繞過限制。這篇記錄案例與攻擊手法。根本的修正是只信任來自已知代理伺服器的 XFF 值，或直接使用連線的來源 IP；文中另外示範拒絕私有 IP 位址的檢查。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    
+    
+    <category term="Information Security" scheme="https://davidchenblog.com/tags/Information-Security/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Apache Kafka核心概念</title>
+    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
+    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
+    <published>2020-08-07T06:16:57.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/tags/ApacheKafka/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Java math BigDecimal toPlainString()</title>
+    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
+    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
+    <published>2020-07-10T02:55:11.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="BigDecimal" scheme="https://davidchenblog.com/tags/BigDecimal/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C# Enum Extensions Method</title>
+    <link href="https://davidchenblog.com/posts/9f330179/"/>
+    <id>https://davidchenblog.com/posts/9f330179/</id>
+    <published>2020-04-10T01:28:50.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
+    
+    <category term="Extensions" scheme="https://davidchenblog.com/tags/Extensions/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C#Log4net設定</title>
+    <link href="https://davidchenblog.com/posts/46ed40f7/"/>
+    <id>https://davidchenblog.com/posts/46ed40f7/</id>
+    <published>2020-04-15T03:46:22.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇整理在 C# 專案使用 log4net 的完整設定：用 NuGet 安裝套件、撰寫 log4net.config 讓 DEBUG 到 FATAL 各等級寫到不同的 RollingFile、在程式啟動時載入設定，以及讓 ERROR 和 FATAL 的 log 顯示程式行號（部署時要一起放 .pdb 符號檔）。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Log4net" scheme="https://davidchenblog.com/tags/Log4net/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CSharp使用 Dictionary GetValueOrGetKey</title>
+    <link href="https://davidchenblog.com/posts/3082cf3c/"/>
+    <id>https://davidchenblog.com/posts/3082cf3c/</id>
+    <published>2020-05-06T02:57:40.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;C# 的 Dictionary 用 key 找 value 很直接，但反過來要用 value 找出對應的 key 就沒有現成方法。這篇整理四種做法：用 foreach 走訪 KeyValuePair、走訪 Keys 再比對 value、用 LINQ 的 Where&amp;#x2F;Select 取出所有符合的 key，以及用 FirstOrDefault 只取第一個符合的 key。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Dictionary" scheme="https://davidchenblog.com/tags/Dictionary/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C#使用HttpClient</title>
+    <link href="https://davidchenblog.com/posts/994c3a70/"/>
+    <id>https://davidchenblog.com/posts/994c3a70/</id>
+    <published>2020-04-16T02:26:28.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇整理在 C# 用 HttpClient 呼叫 RESTful API 的兩個共用方法：GET 會把 NameValueCollection 轉成 query string 並回傳 byte[]，POST 會設定 JSON 的 Content-Type 與逾時時間後送出資料並回傳字串。可以直接當作專案裡的 HTTP 工具類別使用。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="RestfulApi" scheme="https://davidchenblog.com/tags/RestfulApi/"/>
+    
+    <category term="HttpClient" scheme="https://davidchenblog.com/tags/HttpClient/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C#使用PerformanceCounter查詢CPU與記憶體使用狀況</title>
+    <link href="https://davidchenblog.com/posts/f4ee45d7/"/>
+    <id>https://davidchenblog.com/posts/f4ee45d7/</id>
+    <published>2020-08-18T07:41:00.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;要監控多台 Windows 電腦的 CPU 和記憶體使用率，又不想安裝額外的監控軟體時，可以用 .NET 內建的 PerformanceCounter 讀取系統效能計數器。這篇示範用 Processor 的 % Processor Time 取得 CPU 使用率、用 Memory 的 % Committed Bytes in Use 取得記憶體使用率，並每秒輸出一次。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="PerformanceCounter" scheme="https://davidchenblog.com/tags/PerformanceCounter/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C#執行緒Thread發生例外處理Exception</title>
+    <link href="https://davidchenblog.com/posts/81d845e9/"/>
+    <id>https://davidchenblog.com/posts/81d845e9/</id>
+    <published>2020-04-17T04:48:33.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 C# 用 new Thread() 執行的方法如果丟出例外又沒有被攔截，整個程式會直接閃退，主執行緒的 try&amp;#x2F;catch 也接不到。這篇用檔案不存在時 File.Copy 出錯的例子，說明兩個做法：執行前先檢查條件，以及在執行緒方法內部加上 try&amp;#x2F;catch 並記錄 log。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Thread" scheme="https://davidchenblog.com/tags/Thread/"/>
+    
     <category term="Exception" scheme="https://davidchenblog.com/tags/Exception/"/>
     
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+  </entry>
+  
+  <entry>
+    <title>C#使用ffmpeg產生Mp4檔案</title>
+    <link href="https://davidchenblog.com/posts/eed3dc0a/"/>
+    <id>https://davidchenblog.com/posts/eed3dc0a/</id>
+    <published>2020-02-11T03:50:47.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;ffmpeg 是處理影音串流與轉檔的命令列工具，可以接收 RTMP 或 RTSP 串流並存成檔案。這篇示範在 C# 用 Process 啟動外部的 ffmpeg.exe，帶入參數把 RTMP 與 RTSP 串流錄製成 MP4 檔案，包含建立輸出目錄、組合指令參數，以及停止錄影的方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="ffmpeg" scheme="https://davidchenblog.com/tags/ffmpeg/"/>
+    
+    <category term="rtsp" scheme="https://davidchenblog.com/tags/rtsp/"/>
+    
+    <category term="rtmp" scheme="https://davidchenblog.com/tags/rtmp/"/>
+    
+    <category term="H.264" scheme="https://davidchenblog.com/tags/H-264/"/>
+    
+    <category term="MP4" scheme="https://davidchenblog.com/tags/MP4/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C#如何使用Java Enum</title>
+    <link href="https://davidchenblog.com/posts/4740fb6a/"/>
+    <id>https://davidchenblog.com/posts/4740fb6a/</id>
+    <published>2019-12-17T02:51:50.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Java 的 enum 可以帶欄位、建構子和方法，C# 的 enum 只能是整數常數，所以把 Java 程式移植到 C# 時，enum 的寫法要整個改。這篇用一個 Telegram Bot 設定的 enum 當例子，對照 Java 原本的寫法，以及在 C# 改用 sealed class 加上 static readonly 實例來做出相同效果的寫法。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C#使用SerialPort協定控制USB開關</title>
+    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
+    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
+    <published>2020-02-11T06:47:28.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
+    
+    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CentOS7安裝docker RabbitMQ</title>
+    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
+    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
+    <published>2019-09-12T01:48:37.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CentOS7" scheme="https://davidchenblog.com/categories/CentOS7/"/>
+    
+    
+    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    
+    <category term="RabbitMQ" scheme="https://davidchenblog.com/tags/RabbitMQ/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CentOS7安裝Jdk和Tomcat</title>
+    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
+    <id>https://davidchenblog.com/posts/8974fa5e/</id>
+    <published>2019-09-12T02:27:17.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CentOS7" scheme="https://davidchenblog.com/categories/CentOS7/"/>
+    
+    
+    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
+    
+    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
     
   </entry>
   
