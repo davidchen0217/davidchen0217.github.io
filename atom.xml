@@ -175,6 +175,34 @@
   </entry>
   
   <entry>
+    <title>CentOS 7 關閉 SELinux：暫時停用與永久關閉的設定</title>
+    <link href="https://davidchenblog.com/posts/ea36c705/"/>
+    <id>https://davidchenblog.com/posts/ea36c705/</id>
+    <published>2019-09-12T02:09:38.000Z</published>
+    <updated>2026-12-02T12:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 Linux 進行軟體安裝時，幾乎都會關閉 SELinux。&lt;br&gt;SELinux（Security-Enhanced Linux）是為了避免使用者資源的誤用，在進行程序、檔案等細部權限設定依據的一個核心模組！&lt;br&gt;遵從最小權限理念，預設情況下所有程序都是被拒絕的。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
+&lt;li&gt;在 RHEL／Rocky／AlmaLinux 9，&lt;code&gt;/etc/selinux/config&lt;/code&gt; 裡的 &lt;code&gt;SELINUX=disabled&lt;/code&gt; 已不會完全關閉 SELinux，要改用 &lt;code&gt;grubby --update-kernel ALL --args selinux=0&lt;/code&gt; 並重新開機。比較建議的做法是設成 &lt;code&gt;permissive&lt;/code&gt; 只記錄不阻擋，或依 &lt;code&gt;audit.log&lt;/code&gt; 調整規則，而不是整個關掉。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
     <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
     <id>https://davidchenblog.com/posts/27b5d2f3/</id>
@@ -237,34 +265,6 @@
   </entry>
   
   <entry>
-    <title>CentOS 7 關閉 SELinux：暫時停用與永久關閉的設定</title>
-    <link href="https://davidchenblog.com/posts/ea36c705/"/>
-    <id>https://davidchenblog.com/posts/ea36c705/</id>
-    <published>2019-09-12T02:09:38.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 Linux 進行軟體安裝時，幾乎都會關閉 SELinux。&lt;br&gt;SELinux（Security-Enhanced Linux）是為了避免使用者資源的誤用，在進行程序、檔案等細部權限設定依據的一個核心模組！&lt;br&gt;遵從最小權限理念，預設情況下所有程序都是被拒絕的。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;li&gt;在 RHEL／Rocky／AlmaLinux 9，&lt;code&gt;/etc/selinux/config&lt;/code&gt; 裡的 &lt;code&gt;SELINUX=disabled&lt;/code&gt; 已不會完全關閉 SELinux，要改用 &lt;code&gt;grubby --update-kernel ALL --args selinux=0&lt;/code&gt; 並重新開機。比較建議的做法是設成 &lt;code&gt;permissive&lt;/code&gt; 只記錄不阻擋，或依 &lt;code&gt;audit.log&lt;/code&gt; 調整規則，而不是整個關掉。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-  </entry>
-  
-  <entry>
     <title>單機 Kubernetes 測試：kubectl 指令補齊與部署 nginx</title>
     <link href="https://davidchenblog.com/posts/3f4d5056/"/>
     <id>https://davidchenblog.com/posts/3f4d5056/</id>
@@ -273,7 +273,6 @@
     
     
     <summary type="html">&lt;p&gt;這篇記錄裝好 Kubernetes 之後的單機測試流程：確認網卡與 hostname、虛擬機校時、開啟 kubectl 指令補齊，再用 kubectl create deployment 部署 nginx，確認 Pod 起來後用 curl 測試連線。&lt;/p&gt;
-&lt;p&gt;確認網卡與主機名稱：&lt;br&gt;$ ifconfig eth0&lt;br&gt;$ hostname&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -366,8 +365,7 @@
 &lt;li&gt;Kubernetes 1.24 起已移除 dockershim，第 2 步安裝的 Docker 不會被 kubelet 當成容器執行環境使用。&lt;/li&gt;
 &lt;li&gt;範例中用 &lt;code&gt;sshpass -p&lt;/code&gt; 把密碼寫在指令裡只適合實驗環境，正式環境請改用 SSH 金鑰。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;1.確認網路連線是否正常&lt;br&gt;cat &amp;#x2F;etc&amp;#x2F;hosts&lt;br&gt;ping node1 -c3&lt;br&gt;ping node2 -c3&lt;br&gt;ping google.com -c3&lt;br&gt;2.安裝docker&lt;br&gt;yum install sshpass -y&lt;/p&gt;</summary>
+&lt;/blockquote&gt;</summary>
     
     
     
@@ -394,46 +392,6 @@
     
     
     <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
-    <link href="https://davidchenblog.com/posts/e8a1396b/"/>
-    <id>https://davidchenblog.com/posts/e8a1396b/</id>
-    <published>2021-12-13T05:30:46.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 Redisson 執行 Lua Script 時出現「RedisException: ERR Error running script … redis() command arguments must be strings or integers」。追查後發現是呼叫 script 時傳入的參數數量不足，Lua 裡讀到的 ARGV 是 nil，傳給 Redis 指令就報錯。這篇對照錯誤與正確的呼叫方式，說明 KEYS 與 ARGV 參數要和 script 內的使用一一對應。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
-    
-    
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
     
   </entry>
   
@@ -478,21 +436,61 @@
   </entry>
   
   <entry>
-    <title>用 Bandicut 把 MP4 影片平均分割成多段</title>
-    <link href="https://davidchenblog.com/posts/d92e977c/"/>
-    <id>https://davidchenblog.com/posts/d92e977c/</id>
-    <published>2020-06-17T04:43:09.000Z</published>
+    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
+    <link href="https://davidchenblog.com/posts/705e511f/"/>
+    <id>https://davidchenblog.com/posts/705e511f/</id>
+    <published>2023-09-07T04:44:24.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;想把一部 MP4 影片切成好幾段，但不想自己計算每段要幾秒時，可以用 Bandicut。它可以直接指定要把影片平均分割成幾部，不用手動算時間。這篇記錄 Bandicut 免費版的下載位置，以及用「分割」功能切影片的步驟。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
     
     
     
-    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
     
     
-    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
+    <link href="https://davidchenblog.com/posts/e8a1396b/"/>
+    <id>https://davidchenblog.com/posts/e8a1396b/</id>
+    <published>2021-12-13T05:30:46.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 Redisson 執行 Lua Script 時出現「RedisException: ERR Error running script … redis() command arguments must be strings or integers」。追查後發現是呼叫 script 時傳入的參數數量不足，Lua 裡讀到的 ARGV 是 nil，傳給 Redis 指令就報錯。這篇對照錯誤與正確的呼叫方式，說明 KEYS 與 ARGV 參數要和 script 內的使用一一對應。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Apache Kafka核心概念</title>
+    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
+    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
+    <published>2020-08-07T06:16:57.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    
+    
+    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
     
   </entry>
   
