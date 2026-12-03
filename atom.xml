@@ -17,6 +17,326 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
+    <link href="https://davidchenblog.com/posts/a6160cf3/"/>
+    <id>https://davidchenblog.com/posts/a6160cf3/</id>
+    <published>2024-03-28T07:17:06.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Map 的 put() 和 putIfAbsent() 都會把值放進 Map，差別在 key 已經存在時：put() 會直接覆蓋舊值，putIfAbsent() 則保留原本的值、不做任何修改，並回傳現有的值。這篇用等價的程式碼說明兩者的行為；在 ConcurrentHashMap 上，putIfAbsent() 是原子操作，適合多執行緒共用的快取。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Collection" scheme="https://davidchenblog.com/tags/Collection/"/>
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>HTTP Cache-Control 說明：no-cache 與 max-age 的差別</title>
+    <link href="https://davidchenblog.com/posts/1bdfcea4/"/>
+    <id>https://davidchenblog.com/posts/1bdfcea4/</id>
+    <published>2024-09-13T21:40:21.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;no-cache：這個 response 是不是一定得確認用的是最新版&lt;br&gt;是： Cache-Control: no-cache&lt;br&gt;不是： Cache-Control: max-age&amp;#x3D;3600&lt;br&gt;no-cache 指的是「要快取」，但每次在使用 cache 前，都要先向伺服器檢查（revalidate）。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/categories/HTTP/"/>
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
+    <link href="https://davidchenblog.com/posts/bc378a47/"/>
+    <id>https://davidchenblog.com/posts/bc378a47/</id>
+    <published>2020-09-17T09:40:27.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。&lt;br&gt;您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Apache Kafka Java 範例：用 kafka-clients 撰寫 Producer 與 Consumer</title>
+    <link href="https://davidchenblog.com/posts/712577f8/"/>
+    <id>https://davidchenblog.com/posts/712577f8/</id>
+    <published>2020-09-29T03:43:42.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 Java 操作 Kafka 只需要官方的 kafka-clients 套件。這篇記錄 Maven 相依設定，以及 Producer 與 Consumer 的完整範例：設定 bootstrap servers 與序列化方式、送出訊息並用 callback 確認結果，再用 Consumer 訂閱 topic 持續讀取訊息。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>IntelliJ 警告 Can be replaced with &#39;Collectors.joining&#39;：改用 Collectors.joining 串接字串</title>
+    <link href="https://davidchenblog.com/posts/9d12eea8/"/>
+    <id>https://davidchenblog.com/posts/9d12eea8/</id>
+    <published>2025-09-03T07:17:35.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Can be replaced with ‘Collectors.joining’ 警告，代表你用 StringBuilder、reduce 或迴圈在 Stream 裡串接字串，其實一行 &lt;code&gt;Collectors.joining()&lt;/code&gt; 就能做到，還能指定分隔符號、前綴與後綴。這篇整理常見的改寫前後對照、各種實務範例，以及空值和空集合的處理方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
+    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
+    <id>https://davidchenblog.com/posts/75a2caa3/</id>
+    <published>2023-12-05T07:57:13.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
+    <link href="https://davidchenblog.com/posts/8f28870d/"/>
+    <id>https://davidchenblog.com/posts/8f28870d/</id>
+    <published>2021-09-12T12:45:42.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;想讓 GitHub Pages 網站使用自己買的網域，可以把網域的 DNS 交給 Cloudflare 管理。這篇記錄完整流程：在 Cloudflare 新增網站、到網域商把 Name Server 改成 Cloudflare 提供的兩組、等待 DNS 生效、到 GitHub Pages 設定 Custom Domain，最後用 ping 和 dig 確認網域已指向正確位置。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+    <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
+    
+    <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Eclipse 把換行字元設成 Unix（LF），避免 CRLF 在 Linux 出錯</title>
+    <link href="https://davidchenblog.com/posts/97263af2/"/>
+    <id>https://davidchenblog.com/posts/97263af2/</id>
+    <published>2020-10-26T03:53:59.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 Windows 用 Eclipse 寫要部署到 Linux 的 shell script 或設定檔時，預設的 CRLF 換行會讓檔案在 Linux 上執行出錯。這篇記錄把 Eclipse 新檔案的換行字元改成 Unix（LF）的設定，以及開啟「顯示空白字元」來檢查換行格式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Eclipse" scheme="https://davidchenblog.com/categories/Eclipse/"/>
+    
+    
+    <category term="Encoding" scheme="https://davidchenblog.com/tags/Encoding/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>yum／dnf 錯誤 Errors during downloading metadata for repository &#39;root_&#39;：刪除錯誤的 repo 檔</title>
+    <link href="https://davidchenblog.com/posts/1e9495c0/"/>
+    <id>https://davidchenblog.com/posts/1e9495c0/</id>
+    <published>2023-04-18T04:31:25.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;h2 id=&quot;發生過程&quot;&gt;&lt;a href=&quot;#發生過程&quot; class=&quot;headerlink&quot; title=&quot;發生過程&quot;&gt;&lt;/a&gt;發生過程&lt;/h2&gt;&lt;p&gt;[root@test01 ~]# sudo yum install docker-ce docker-ce-cli containerd.io&lt;br&gt;created by dnf config-manager from file:&amp;#x2F;&amp;#x2F;&amp;#x2F;root&amp;#x2F;&lt;br&gt;Errors during downloading metadata for repository ‘root_’:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Curl error (37): Couldn’t read a file:&amp;#x2F;&amp;#x2F; file for file:&amp;#x2F;&amp;#x2F;&amp;#x2F;root&amp;#x2F;repodata&amp;#x2F;repomd.xml [Couldn’t open file &amp;#x2F;root&amp;#x2F;repodata&amp;#x2F;repomd.xml]&lt;br&gt;Error: Failed to download metadata for repo ‘root_’: Cannot download repomd.xml: Cannot download repodata&amp;#x2F;repomd.xml: All mirrors were tried</summary>
+    
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    
+    <category term="Rocky Linux" scheme="https://davidchenblog.com/tags/Rocky-Linux/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>IntelliJ 警告 Explicit type argument can be replaced with &lt;&gt;：Java 菱形運算子</title>
+    <link href="https://davidchenblog.com/posts/bb5114d1/"/>
+    <id>https://davidchenblog.com/posts/bb5114d1/</id>
+    <published>2025-08-28T08:42:55.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Explicit type argument can be replaced with &amp;lt;&amp;gt; 警告，是提醒你 &lt;code&gt;new ArrayList&amp;lt;String&amp;gt;()&lt;/code&gt; 右邊的型別參數可以省略，改用 Java 7 開始支援的菱形運算子 &lt;code&gt;&amp;lt;&amp;gt;&lt;/code&gt;，讓編譯器自動推斷。這篇說明菱形運算子是什麼，以及它在簡潔、可維護性與降低出錯風險上的好處。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hexo 與 NexT 主題升級步驟</title>
+    <link href="https://davidchenblog.com/posts/458d88d0/"/>
+    <id>https://davidchenblog.com/posts/458d88d0/</id>
+    <published>2021-09-04T00:46:43.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇記錄把 Hexo 與 NexT 主題升級到新版（當時是 Hexo 5.4.0、NexT 8.7.0）的步驟：重新 &lt;code&gt;hexo init&lt;/code&gt; 一個新資料夾、比對新舊 &lt;code&gt;_config.yml&lt;/code&gt; 移植設定、複製 &lt;code&gt;source&lt;/code&gt; 下的文章、安裝新版 NexT 並逐行比對主題設定，最後用 &lt;code&gt;hexo clean&lt;/code&gt;、&lt;code&gt;hexo g&lt;/code&gt;、&lt;code&gt;hexo s&lt;/code&gt; 確認。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hexo SEO 優化：用 abbrlink 縮短文章網址</title>
+    <link href="https://davidchenblog.com/posts/4bef04a0/"/>
+    <id>https://davidchenblog.com/posts/4bef04a0/</id>
+    <published>2021-09-08T06:11:06.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇整理 Hexo 部落格基本的 SEO 設定：用 hexo-abbrlink 把文章網址改成短而固定的 posts&amp;#x2F;xxxx&amp;#x2F;、用 hexo-filter-nofollow 替外部連結加上 nofollow、撰寫 robots.txt、在文章模板加上 keywords 與 description，以及把網站提交到 Google Search Console。注意 robots.txt 不要擋 &amp;#x2F;js&amp;#x2F; 和 &amp;#x2F;css&amp;#x2F;，否則 Googlebot 無法正確顯示頁面，會被判定為行動裝置不友善。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
+    <link href="https://davidchenblog.com/posts/104776f5/"/>
+    <id>https://davidchenblog.com/posts/104776f5/</id>
+    <published>2024-02-22T00:08:34.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>申請 Google AdSense 並加到 Hexo 部落格的經驗</title>
+    <link href="https://davidchenblog.com/posts/9d232f3f/"/>
+    <id>https://davidchenblog.com/posts/9d232f3f/</id>
+    <published>2021-09-28T05:29:49.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇記錄自架 Hexo 部落格滿兩年後申請 Google AdSense 的經驗：申請前先用 site: 確認網站已被 Google 收錄、把審核用的程式碼放進 NexT 的 head.njk、審核通過後在網站根目錄放 ads.txt，以及建立廣告單元並把程式碼放到文章頁面裡的位置。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="GoogleAdsense" scheme="https://davidchenblog.com/tags/GoogleAdsense/"/>
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>替 ForkJoinPool 的執行緒命名：自訂 ForkJoinWorkerThreadFactory</title>
+    <link href="https://davidchenblog.com/posts/3ae815c1/"/>
+    <id>https://davidchenblog.com/posts/3ae815c1/</id>
+    <published>2025-02-19T01:30:25.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;ForkJoinPool 預設的執行緒名稱是 ForkJoinPool-1-worker-1 這種格式，看 log 或 thread dump 時很難分辨是哪個功能的執行緒。這篇示範自訂一個 &lt;code&gt;ForkJoinWorkerThreadFactory&lt;/code&gt;，建立 ForkJoinPool 時傳進去，就能替執行緒加上自己的前綴名稱。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>替 ThreadPoolExecutor 的執行緒命名：自訂 ThreadFactory</title>
+    <link href="https://davidchenblog.com/posts/bcc246aa/"/>
+    <id>https://davidchenblog.com/posts/bcc246aa/</id>
+    <published>2025-02-11T04:54:32.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;ThreadPoolExecutor 預設的執行緒名稱是 pool-1-thread-1，多個執行緒池同時存在時，看 log 很難分辨。這篇示範實作 &lt;code&gt;ThreadFactory&lt;/code&gt; 替執行緒加上前綴名稱，並在建立 ThreadPoolExecutor 時一起設定拒絕策略。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Linux 安裝 Podman 與基本指令</title>
     <link href="https://davidchenblog.com/posts/4d3c1cad/"/>
     <id>https://davidchenblog.com/posts/4d3c1cad/</id>
@@ -44,295 +364,52 @@
   </entry>
   
   <entry>
-    <title>JDK 17 錯誤 Could not initialize class org.apache.ignite.IgniteJdbcThinDriver 的解法</title>
-    <link href="https://davidchenblog.com/posts/393cb034/"/>
-    <id>https://davidchenblog.com/posts/393cb034/</id>
-    <published>2023-09-05T04:22:30.000Z</published>
+    <title>Nginx 設定 CORS 允許多個網域：動態設定 Access-Control-Allow-Origin</title>
+    <link href="https://davidchenblog.com/posts/e81a62cc/"/>
+    <id>https://davidchenblog.com/posts/e81a62cc/</id>
+    <published>2024-11-26T22:57:33.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;把專案從 JDK 8 升級到 JDK 17 後，Maven 執行單元測試時出現「NoClassDefFoundError: Could not initialize class org.apache.ignite.IgniteJdbcThinDriver」。原因是 Apache Ignite 2.7 需要存取 JDK 內部的 java.nio 套件，而 JDK 16 之後預設禁止這種存取。這篇記錄在 maven-surefire-plugin 的 argLine 加上 –add-opens 的解法。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Apache Ignite 2.7 是 2018 年的版本，已不再維護。新版 Ignite 2.x 已支援 Java 11／17，但一樣需要加上官方文件列出的 &lt;code&gt;--add-opens&lt;/code&gt; 參數，所以本文的解法在升級後仍然適用。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
-    
-    <category term="Ignite" scheme="https://davidchenblog.com/tags/Ignite/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>ElasticSearch Aggregation 聚合查詢：Sum + Group By、Composite Aggregation、after_key 分頁與 Top N 排序</title>
-    <link href="https://davidchenblog.com/posts/49f166c/"/>
-    <id>https://davidchenblog.com/posts/49f166c/</id>
-    <published>2021-08-24T01:35:14.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇整理在 ElasticSearch 做「SUM + GROUP BY」的幾種方式：用 &lt;code&gt;terms&lt;/code&gt; aggregation 做分組加總、用 Composite Aggregation 搭配 &lt;code&gt;after_key&lt;/code&gt; 取出所有分組、用 &lt;code&gt;bucket_sort&lt;/code&gt; 排序，以及我們實際踩到的坑：資料分散在多個 shard 時，用 Composite Aggregation 取 Top 10 為什麼會不正確、該怎麼處理。每個例子都附上 Query DSL 和 Java High Level REST Client 的寫法。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;文中的 Java 範例使用 High Level REST Client（&lt;code&gt;RestHighLevelClient&lt;/code&gt;、&lt;code&gt;AggregationBuilders&lt;/code&gt;），它從 ElasticSearch 7.15 起已被標為 deprecated，8.x 不再提供。新專案請改用 Elasticsearch Java API Client；文中的聚合查詢 DSL（terms、composite、after_key、bucket_sort）在 8.x 仍然適用。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="ElasticSearch" scheme="https://davidchenblog.com/categories/ElasticSearch/"/>
-    
-    
-    <category term="ElasticSearch" scheme="https://davidchenblog.com/tags/ElasticSearch/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Tomcat web.xml JSP相關設定</title>
-    <link href="https://davidchenblog.com/posts/bfe7dff3/"/>
-    <id>https://davidchenblog.com/posts/bfe7dff3/</id>
-    <published>2020-08-20T03:39:48.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;JSP 是由 Tomcat 的 JspServlet 編譯和執行，相關行為可以在 Tomcat 的 conf&amp;#x2F;web.xml 調整。這篇整理幾個常用的參數：關閉 X-Powered-By 標頭、設定 JSP 編譯使用的 Java 版本（Tomcat 8.5 預設 1.7，要改成 1.8 才能用 lambda 等語法）、開發模式與檢查 JSP 是否更新的間隔。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Tomcat 8.5 已在 2024 年 3 月 31 日停止支援，請升級到 Tomcat 9 以上。Tomcat 9 的 JSP 預設已用 Java 8 語法編譯，不必再手動把 &lt;code&gt;compilerSourceVM&lt;/code&gt;／&lt;code&gt;compilerTargetVM&lt;/code&gt; 改成 1.8；Tomcat 10 起套件名稱也從 &lt;code&gt;javax.servlet&lt;/code&gt; 改成 &lt;code&gt;jakarta.servlet&lt;/code&gt;。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
-    
-    
-    <category term="JSP" scheme="https://davidchenblog.com/tags/JSP/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Apache Ignite 2.7 叢集維運筆記：啟動關閉、重啟順序與 Visor 指令</title>
-    <link href="https://davidchenblog.com/posts/5c91a741/"/>
-    <id>https://davidchenblog.com/posts/5c91a741/</id>
-    <published>2020-07-13T05:46:53.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是 Apache Ignite 2.7 分散式快取叢集的維運筆記：安裝與 log 路徑、啟動和關閉指令、與 Tomcat 搭配時的重啟順序（先關 Tomcat 再關 Ignite，啟動時反過來），以及用 Ignite Visor 指令查看叢集節點、cache 大小與 heap 使用率。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Apache Ignite 2.7 是 2018 年的版本，已不再維護，建議升級到新版 Ignite 2.x。文中的啟動與關閉方式、與 Tomcat 搭配的重啟順序仍可參考，但新版的安裝路徑與 Visor 指令可能不同，請以對應版本的官方文件為準。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Ignite" scheme="https://davidchenblog.com/tags/Ignite/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CentOS 7 手動安裝 JDK 與 Tomcat：用符號連結管理版本</title>
-    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
-    <id>https://davidchenblog.com/posts/8974fa5e/</id>
-    <published>2019-09-12T02:27:17.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
-    
-    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CentOS 7 關閉 SELinux：暫時停用與永久關閉的設定</title>
-    <link href="https://davidchenblog.com/posts/ea36c705/"/>
-    <id>https://davidchenblog.com/posts/ea36c705/</id>
-    <published>2019-09-12T02:09:38.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 Linux 進行軟體安裝時，幾乎都會關閉 SELinux。&lt;br&gt;SELinux（Security-Enhanced Linux）是為了避免使用者資源的誤用，在進行程序、檔案等細部權限設定依據的一個核心模組！&lt;br&gt;遵從最小權限理念，預設情況下所有程序都是被拒絕的。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;li&gt;在 RHEL／Rocky／AlmaLinux 9，&lt;code&gt;/etc/selinux/config&lt;/code&gt; 裡的 &lt;code&gt;SELINUX=disabled&lt;/code&gt; 已不會完全關閉 SELinux，要改用 &lt;code&gt;grubby --update-kernel ALL --args selinux=0&lt;/code&gt; 並重新開機。比較建議的做法是設成 &lt;code&gt;permissive&lt;/code&gt; 只記錄不阻擋，或依 &lt;code&gt;audit.log&lt;/code&gt; 調整規則，而不是整個關掉。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CentOS 7 初始設定清單：NTP 對時、時區、hostname、關閉 SSH root 登入與螢幕解析度</title>
-    <link href="https://davidchenblog.com/posts/a7ed551f/"/>
-    <id>https://davidchenblog.com/posts/a7ed551f/</id>
-    <published>2019-09-12T02:14:52.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;新裝好一台 CentOS 7 之後，我習慣先做這幾件事：設定 NTP 對時、確認時區、改 hostname、關閉 SSH 的 root 遠端登入；如果是有接螢幕的桌面環境，再用 &lt;code&gt;xrandr&lt;/code&gt; 設定解析度。這篇把每個步驟和指令整理在一起，當成新機器的初始設定清單。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;ntpdate&lt;/code&gt; 和 &lt;code&gt;ntpd&lt;/code&gt; 在 RHEL／Rocky／AlmaLinux 8 之後已移除，改用 chrony：&lt;code&gt;dnf install chrony&lt;/code&gt;，在 &lt;code&gt;/etc/chrony.conf&lt;/code&gt; 加上 &lt;code&gt;server time.stdtime.gov.tw iburst&lt;/code&gt;，再執行 &lt;code&gt;systemctl enable --now chronyd&lt;/code&gt;，用 &lt;code&gt;chronyc sources&lt;/code&gt; 確認是否同步。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="NTP" scheme="https://davidchenblog.com/tags/NTP/"/>
-    
-    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
-    
-    <category term="SSH" scheme="https://davidchenblog.com/tags/SSH/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
-    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
-    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
-    <published>2019-09-12T01:48:37.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;li&gt;CentOS-Extras 內建的 Docker 是很舊的 1.13 版。現在建議依 Docker 官方文件加入 &lt;code&gt;download.docker.com&lt;/code&gt; 套件庫安裝 &lt;code&gt;docker-ce&lt;/code&gt;，或直接使用 Docker Hub 上官方的 &lt;code&gt;rabbitmq:management&lt;/code&gt; 映像檔，不必自己寫 Dockerfile。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>單機 Kubernetes 測試：kubectl 指令補齊與部署 nginx</title>
-    <link href="https://davidchenblog.com/posts/3f4d5056/"/>
-    <id>https://davidchenblog.com/posts/3f4d5056/</id>
-    <published>2024-03-10T01:47:02.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇記錄裝好 Kubernetes 之後的單機測試流程：確認網卡與 hostname、虛擬機校時、開啟 kubectl 指令補齊，再用 kubectl create deployment 部署 nginx，確認 Pod 起來後用 curl 測試連線。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;文中的系統是 CentOS 7，已在 2024 年 6 月 30 日停止支援，建議改用 Rocky Linux／AlmaLinux 9。&lt;/li&gt;
-&lt;li&gt;對時用的 &lt;code&gt;ntpdate&lt;/code&gt; 在 RHEL 8 之後已移除，請改用 chrony（&lt;code&gt;systemctl enable --now chronyd&lt;/code&gt;、&lt;code&gt;chronyc sources&lt;/code&gt;）。&lt;/li&gt;
-&lt;li&gt;安裝步驟請看&lt;a href=&quot;/posts/498bfa7b/&quot;&gt;用 kubeadm 架設 Kubernetes 叢集完整步驟&lt;/a&gt;，裡面也整理了已停用的套件庫要怎麼換。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Kubernetes" scheme="https://davidchenblog.com/categories/Kubernetes/"/>
-    
-    
-    <category term="Kubernetes" scheme="https://davidchenblog.com/tags/Kubernetes/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Nginx 設定不同網域轉發到本機不同 port（反向代理）</title>
-    <link href="https://davidchenblog.com/posts/3eb064f7/"/>
-    <id>https://davidchenblog.com/posts/3eb064f7/</id>
-    <published>2021-10-22T05:31:33.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;同一台主機上跑了好幾個網站服務、各自用不同的連接埠時，可以用 Nginx 當反向代理，依網域名稱把請求轉給對應的 port，對外只開 80 一個連接埠。這篇記錄在 CentOS 7 安裝 Nginx、在 conf.d 用 server_name 搭配 proxy_pass 設定多個網域，以及用 nginx -t 檢查設定並重新載入的步驟。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
+    <summary type="html">&lt;p&gt;Nginx 的 &lt;code&gt;Access-Control-Allow-Origin&lt;/code&gt; 只能填一個網域，也不能寫多行 &lt;code&gt;add_header&lt;/code&gt;。要讓多個子網域都能跨域存取，可以用 &lt;code&gt;if&lt;/code&gt; 比對 &lt;code&gt;$http_host&lt;/code&gt; 或 &lt;code&gt;$http_referer&lt;/code&gt;，把符合的網域存到變數，再用 &lt;code&gt;add_header&lt;/code&gt; 回傳。這篇記錄這個設定方式。&lt;/p&gt;</summary>
     
     
     
     <category term="Nginx" scheme="https://davidchenblog.com/categories/Nginx/"/>
     
     
-    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
-    
     <category term="Nginx" scheme="https://davidchenblog.com/tags/Nginx/"/>
     
   </entry>
   
   <entry>
-    <title>Linux 排程與開機執行：替使用者建立 crontab、@reboot 開機執行腳本、自動清除舊 log 與 -bash-4.2$ 提示字元異常</title>
-    <link href="https://davidchenblog.com/posts/eda3f10f/"/>
-    <id>https://davidchenblog.com/posts/eda3f10f/</id>
-    <published>2020-02-14T08:42:22.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
+    <title>Jackson InvalidDefinitionException: Java 8 optional type not supported by default 的解法</title>
+    <link href="https://davidchenblog.com/posts/51750459/"/>
+    <id>https://davidchenblog.com/posts/51750459/</id>
+    <published>2024-05-22T00:21:12.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇整理 Linux 上排程和開機自動執行的做法：替其他使用者建立 crontab、用 &lt;code&gt;@reboot&lt;/code&gt; 在開機後執行腳本、寫一支 Shell 腳本自動刪除舊的 log 並排程每天執行，以及登入後提示字元變成 &lt;code&gt;-bash-4.2$&lt;/code&gt; 的原因。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;範例中的 &lt;code&gt;ntpdate&lt;/code&gt; 在 RHEL／Rocky／AlmaLinux 8 之後已移除，改用 chrony：&lt;code&gt;dnf install chrony&lt;/code&gt;，在 &lt;code&gt;/etc/chrony.conf&lt;/code&gt; 加上 &lt;code&gt;server time.stdtime.gov.tw iburst&lt;/code&gt;，再執行 &lt;code&gt;systemctl enable --now chronyd&lt;/code&gt;，用 &lt;code&gt;chronyc sources&lt;/code&gt; 確認是否同步。 如果只是要定時對時，裝好 chrony 就不需要再排 crontab。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
+    <summary type="html">&lt;p&gt;使用com.fasterxml.jackson.databind轉換java8 Optional class to Json時會發生&lt;br&gt;com.fasterxml.jackson.databind.exc.Invalid Definition Exception&lt;br&gt;Java 8 optional type not supported by default add Module com fasterxml jackson&lt;br&gt; datatype jackson-datatype-jdk8 to enable handling&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="JSON" scheme="https://davidchenblog.com/tags/JSON/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>tar 解壓縮錯誤 gzip: stdin: not in gzip format 的原因與解法</title>
+    <link href="https://davidchenblog.com/posts/cf3b4e00/"/>
+    <id>https://davidchenblog.com/posts/cf3b4e00/</id>
+    <published>2023-01-05T03:01:27.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 tar zxvf 解壓 .tar.gz 檔時出現「gzip: stdin: not in gzip format」，通常有兩種原因：檔案其實沒有用 gzip 壓縮，只是副檔名取成 .tar.gz；或是檔案下載不完整。這篇說明如何分辨，以及第一種情況改用 tar -xvf 直接解開的方法。&lt;/p&gt;</summary>
     
     
     
@@ -340,176 +417,6 @@
     
     
     <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
-    
-    <category term="Crontab" scheme="https://davidchenblog.com/tags/Crontab/"/>
-    
-    <category term="ShellScript" scheme="https://davidchenblog.com/tags/ShellScript/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>用 kubeadm 架設 Kubernetes 1.24 叢集（CentOS 7 + CRI-O）完整步驟</title>
-    <link href="https://davidchenblog.com/posts/498bfa7b/"/>
-    <id>https://davidchenblog.com/posts/498bfa7b/</id>
-    <published>2024-03-12T00:10:45.000Z</published>
-    <updated>2026-12-02T10:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 kubeadm 架設三台節點 Kubernetes 叢集（Kubernetes 1.24、CRI-O 容器執行環境）的完整步驟：確認網路、停用 swap、設定 sysctl 與 ipvs、安裝 kubelet／kubeadm／kubectl 與 CRI-O，再初始化叢集並加入節點。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：文中的套件庫已經停用，照原步驟操作會失敗。&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Google 代管的 Kubernetes 套件庫 &lt;code&gt;packages.cloud.google.com&lt;/code&gt;（yum.kubernetes.io／apt.kubernetes.io）已在 2024 年停止更新並移除，請改用社群套件庫 &lt;code&gt;pkgs.k8s.io&lt;/code&gt;，網址要指定版本，例如 &lt;code&gt;https://pkgs.k8s.io/core:/stable:/v1.31/rpm/&lt;/code&gt;。&lt;/li&gt;
-&lt;li&gt;CRI-O 原本使用的 openSUSE &lt;code&gt;devel:kubic:libcontainers&lt;/code&gt; 套件庫也已棄用，新版 CRI-O 改由 &lt;code&gt;pkgs.k8s.io/addons:/cri-o:/&lt;/code&gt; 提供。&lt;/li&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援，建議改用 Rocky Linux／AlmaLinux 9 等仍在維護的發行版。&lt;/li&gt;
-&lt;li&gt;Kubernetes 1.24 起已移除 dockershim，第 2 步安裝的 Docker 不會被 kubelet 當成容器執行環境使用。&lt;/li&gt;
-&lt;li&gt;範例中用 &lt;code&gt;sshpass -p&lt;/code&gt; 把密碼寫在指令裡只適合實驗環境，正式環境請改用 SSH 金鑰。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Kubernetes" scheme="https://davidchenblog.com/categories/Kubernetes/"/>
-    
-    
-    <category term="Kubernetes" scheme="https://davidchenblog.com/tags/Kubernetes/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
-    <link href="https://davidchenblog.com/posts/d948bba5/"/>
-    <id>https://davidchenblog.com/posts/d948bba5/</id>
-    <published>2022-12-28T08:44:24.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 AWS 開記憶體優化型的 EC2 時，常會在 R5 和 R5a 之間猶豫。兩者 vCPU 與記憶體配置相同，差在處理器：R5 使用 Intel Xeon Platinum，R5a 使用 AMD EPYC，時脈較低但每小時價格較便宜。這篇簡單比較兩者，方便依效能需求與預算選擇。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
-    <link href="https://davidchenblog.com/posts/a6160cf3/"/>
-    <id>https://davidchenblog.com/posts/a6160cf3/</id>
-    <published>2024-03-28T07:17:06.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Map 的 put() 和 putIfAbsent() 都會把值放進 Map，差別在 key 已經存在時：put() 會直接覆蓋舊值，putIfAbsent() 則保留原本的值、不做任何修改，並回傳現有的值。這篇用等價的程式碼說明兩者的行為；在 ConcurrentHashMap 上，putIfAbsent() 是原子操作，適合多執行緒共用的快取。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Collection" scheme="https://davidchenblog.com/tags/Collection/"/>
-    
-    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
-    <link href="https://davidchenblog.com/posts/e8a1396b/"/>
-    <id>https://davidchenblog.com/posts/e8a1396b/</id>
-    <published>2021-12-13T05:30:46.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 Redisson 執行 Lua Script 時出現「RedisException: ERR Error running script … redis() command arguments must be strings or integers」。追查後發現是呼叫 script 時傳入的參數數量不足，Lua 裡讀到的 ARGV 是 nil，傳給 Redis 指令就報錯。這篇對照錯誤與正確的呼叫方式，說明 KEYS 與 ARGV 參數要和 script 內的使用一一對應。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
-    
-    
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Apache Kafka核心概念</title>
-    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
-    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
-    <published>2020-08-07T06:16:57.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
-    
-    
-    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Java BigDecimal toPlainString() 與 toString()：避免輸出科學記號</title>
-    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
-    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
-    <published>2020-07-10T02:55:11.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="DataType" scheme="https://davidchenblog.com/tags/DataType/"/>
     
   </entry>
   
