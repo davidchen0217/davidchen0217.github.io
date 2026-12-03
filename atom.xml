@@ -203,36 +203,6 @@
   </entry>
   
   <entry>
-    <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
-    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
-    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
-    <published>2019-09-12T01:48:37.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;li&gt;CentOS-Extras 內建的 Docker 是很舊的 1.13 版。現在建議依 Docker 官方文件加入 &lt;code&gt;download.docker.com&lt;/code&gt; 套件庫安裝 &lt;code&gt;docker-ce&lt;/code&gt;，或直接使用 Docker Hub 上官方的 &lt;code&gt;rabbitmq:management&lt;/code&gt; 映像檔，不必自己寫 Dockerfile。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-  </entry>
-  
-  <entry>
     <title>CentOS 7 初始設定清單：NTP 對時、時區、hostname、關閉 SSH root 登入與螢幕解析度</title>
     <link href="https://davidchenblog.com/posts/a7ed551f/"/>
     <id>https://davidchenblog.com/posts/a7ed551f/</id>
@@ -261,6 +231,36 @@
     <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
     
     <category term="SSH" scheme="https://davidchenblog.com/tags/SSH/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
+    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
+    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
+    <published>2019-09-12T01:48:37.000Z</published>
+    <updated>2026-12-02T12:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
+&lt;li&gt;CentOS-Extras 內建的 Docker 是很舊的 1.13 版。現在建議依 Docker 官方文件加入 &lt;code&gt;download.docker.com&lt;/code&gt; 套件庫安裝 &lt;code&gt;docker-ce&lt;/code&gt;，或直接使用 Docker Hub 上官方的 &lt;code&gt;rabbitmq:management&lt;/code&gt; 映像檔，不必自己寫 Dockerfile。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
     
   </entry>
   
@@ -377,6 +377,25 @@
   </entry>
   
   <entry>
+    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
+    <link href="https://davidchenblog.com/posts/705e511f/"/>
+    <id>https://davidchenblog.com/posts/705e511f/</id>
+    <published>2023-09-07T04:44:24.000Z</published>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    
+    
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
     <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
     <link href="https://davidchenblog.com/posts/d948bba5/"/>
     <id>https://davidchenblog.com/posts/d948bba5/</id>
@@ -392,25 +411,6 @@
     
     
     <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
     
   </entry>
   
@@ -436,21 +436,21 @@
   </entry>
   
   <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
     
     
     
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
     
   </entry>
   
