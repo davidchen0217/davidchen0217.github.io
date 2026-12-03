@@ -6,7 +6,7 @@
   <link href="https://davidchenblog.com/atom.xml" rel="self"/>
   
   <link href="https://davidchenblog.com/"/>
-  <updated>2026-12-02T12:00:00.000Z</updated>
+  <updated>2026-12-03T02:00:00.000Z</updated>
   <id>https://davidchenblog.com/</id>
   
   <author>
@@ -15,6 +15,135 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Linux 安裝 Podman 與基本指令</title>
+    <link href="https://davidchenblog.com/posts/4d3c1cad/"/>
+    <id>https://davidchenblog.com/posts/4d3c1cad/</id>
+    <published>2024-02-19T00:38:45.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Podman 是 Red Hat 推出、和 Docker 指令相容的容器工具，不需要常駐的 daemon，也可以用一般使用者身分執行容器，RHEL／CentOS 8 之後預設改用它。這篇記錄用 yum 安裝 Podman、確認版本與環境資訊，以及從 Docker Hub 拉取映像檔的基本指令。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CentOS 8 已在 2021 年 12 月 31 日停止支援，文中的 Podman 1.6.4 也是很舊的版本。在 Rocky Linux／AlmaLinux 8、9 可以用 &lt;code&gt;dnf install podman&lt;/code&gt; 安裝目前的 Podman 4／5 版，基本指令（&lt;code&gt;podman pull&lt;/code&gt;、&lt;code&gt;podman run&lt;/code&gt;、&lt;code&gt;podman ps&lt;/code&gt;）用法不變。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
+    
+    <category term="Podman" scheme="https://davidchenblog.com/tags/Podman/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>JDK 17 錯誤 Could not initialize class org.apache.ignite.IgniteJdbcThinDriver 的解法</title>
+    <link href="https://davidchenblog.com/posts/393cb034/"/>
+    <id>https://davidchenblog.com/posts/393cb034/</id>
+    <published>2023-09-05T04:22:30.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;把專案從 JDK 8 升級到 JDK 17 後，Maven 執行單元測試時出現「NoClassDefFoundError: Could not initialize class org.apache.ignite.IgniteJdbcThinDriver」。原因是 Apache Ignite 2.7 需要存取 JDK 內部的 java.nio 套件，而 JDK 16 之後預設禁止這種存取。這篇記錄在 maven-surefire-plugin 的 argLine 加上 –add-opens 的解法。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Apache Ignite 2.7 是 2018 年的版本，已不再維護。新版 Ignite 2.x 已支援 Java 11／17，但一樣需要加上官方文件列出的 &lt;code&gt;--add-opens&lt;/code&gt; 參數，所以本文的解法在升級後仍然適用。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+    
+    <category term="Ignite" scheme="https://davidchenblog.com/tags/Ignite/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>ElasticSearch Aggregation 聚合查詢：Sum + Group By、Composite Aggregation、after_key 分頁與 Top N 排序</title>
+    <link href="https://davidchenblog.com/posts/49f166c/"/>
+    <id>https://davidchenblog.com/posts/49f166c/</id>
+    <published>2021-08-24T01:35:14.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇整理在 ElasticSearch 做「SUM + GROUP BY」的幾種方式：用 &lt;code&gt;terms&lt;/code&gt; aggregation 做分組加總、用 Composite Aggregation 搭配 &lt;code&gt;after_key&lt;/code&gt; 取出所有分組、用 &lt;code&gt;bucket_sort&lt;/code&gt; 排序，以及我們實際踩到的坑：資料分散在多個 shard 時，用 Composite Aggregation 取 Top 10 為什麼會不正確、該怎麼處理。每個例子都附上 Query DSL 和 Java High Level REST Client 的寫法。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;文中的 Java 範例使用 High Level REST Client（&lt;code&gt;RestHighLevelClient&lt;/code&gt;、&lt;code&gt;AggregationBuilders&lt;/code&gt;），它從 ElasticSearch 7.15 起已被標為 deprecated，8.x 不再提供。新專案請改用 Elasticsearch Java API Client；文中的聚合查詢 DSL（terms、composite、after_key、bucket_sort）在 8.x 仍然適用。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="ElasticSearch" scheme="https://davidchenblog.com/categories/ElasticSearch/"/>
+    
+    
+    <category term="ElasticSearch" scheme="https://davidchenblog.com/tags/ElasticSearch/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Tomcat web.xml JSP相關設定</title>
+    <link href="https://davidchenblog.com/posts/bfe7dff3/"/>
+    <id>https://davidchenblog.com/posts/bfe7dff3/</id>
+    <published>2020-08-20T03:39:48.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;JSP 是由 Tomcat 的 JspServlet 編譯和執行，相關行為可以在 Tomcat 的 conf&amp;#x2F;web.xml 調整。這篇整理幾個常用的參數：關閉 X-Powered-By 標頭、設定 JSP 編譯使用的 Java 版本（Tomcat 8.5 預設 1.7，要改成 1.8 才能用 lambda 等語法）、開發模式與檢查 JSP 是否更新的間隔。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Tomcat 8.5 已在 2024 年 3 月 31 日停止支援，請升級到 Tomcat 9 以上。Tomcat 9 的 JSP 預設已用 Java 8 語法編譯，不必再手動把 &lt;code&gt;compilerSourceVM&lt;/code&gt;／&lt;code&gt;compilerTargetVM&lt;/code&gt; 改成 1.8；Tomcat 10 起套件名稱也從 &lt;code&gt;javax.servlet&lt;/code&gt; 改成 &lt;code&gt;jakarta.servlet&lt;/code&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
+    
+    
+    <category term="JSP" scheme="https://davidchenblog.com/tags/JSP/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Apache Ignite 2.7 叢集維運筆記：啟動關閉、重啟順序與 Visor 指令</title>
+    <link href="https://davidchenblog.com/posts/5c91a741/"/>
+    <id>https://davidchenblog.com/posts/5c91a741/</id>
+    <published>2020-07-13T05:46:53.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇是 Apache Ignite 2.7 分散式快取叢集的維運筆記：安裝與 log 路徑、啟動和關閉指令、與 Tomcat 搭配時的重啟順序（先關 Tomcat 再關 Ignite，啟動時反過來），以及用 Ignite Visor 指令查看叢集節點、cache 大小與 heap 使用率。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Apache Ignite 2.7 是 2018 年的版本，已不再維護，建議升級到新版 Ignite 2.x。文中的啟動與關閉方式、與 Tomcat 搭配的重啟順序仍可參考，但新版的安裝路徑與 Visor 指令可能不同，請以對應版本的官方文件為準。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Ignite" scheme="https://davidchenblog.com/tags/Ignite/"/>
+    
+  </entry>
   
   <entry>
     <title>CentOS 7 手動安裝 JDK 與 Tomcat：用符號連結管理版本</title>
@@ -37,7 +166,7 @@
     <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
     
     
-    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
     
     <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
     
@@ -67,39 +196,11 @@
     <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
     
     
-    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
+    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
     
     <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-    <category term="RabbitMQ" scheme="https://davidchenblog.com/tags/RabbitMQ/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CentOS 7 關閉 SELinux：暫時停用與永久關閉的設定</title>
-    <link href="https://davidchenblog.com/posts/ea36c705/"/>
-    <id>https://davidchenblog.com/posts/ea36c705/</id>
-    <published>2019-09-12T02:09:38.000Z</published>
-    <updated>2026-12-02T12:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 Linux 進行軟體安裝時，幾乎都會關閉 SELinux。&lt;br&gt;SELinux（Security-Enhanced Linux）是為了避免使用者資源的誤用，在進行程序、檔案等細部權限設定依據的一個核心模組！&lt;br&gt;遵從最小權限理念，預設情況下所有程序都是被拒絕的。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;li&gt;在 RHEL／Rocky／AlmaLinux 9，&lt;code&gt;/etc/selinux/config&lt;/code&gt; 裡的 &lt;code&gt;SELINUX=disabled&lt;/code&gt; 已不會完全關閉 SELinux，要改用 &lt;code&gt;grubby --update-kernel ALL --args selinux=0&lt;/code&gt; 並重新開機。比較建議的做法是設成 &lt;code&gt;permissive&lt;/code&gt; 只記錄不阻擋，或依 &lt;code&gt;audit.log&lt;/code&gt; 調整規則，而不是整個關掉。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
-    
-    <category term="SELINUX" scheme="https://davidchenblog.com/tags/SELINUX/"/>
     
   </entry>
   
@@ -125,17 +226,41 @@
     <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
     
     
-    <category term="CentOS7" scheme="https://davidchenblog.com/tags/CentOS7/"/>
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
     
     <category term="NTP" scheme="https://davidchenblog.com/tags/NTP/"/>
     
-    <category term="TimeZone" scheme="https://davidchenblog.com/tags/TimeZone/"/>
-    
-    <category term="hostname" scheme="https://davidchenblog.com/tags/hostname/"/>
+    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
     
     <category term="SSH" scheme="https://davidchenblog.com/tags/SSH/"/>
     
-    <category term="Resolution" scheme="https://davidchenblog.com/tags/Resolution/"/>
+  </entry>
+  
+  <entry>
+    <title>CentOS 7 關閉 SELinux：暫時停用與永久關閉的設定</title>
+    <link href="https://davidchenblog.com/posts/ea36c705/"/>
+    <id>https://davidchenblog.com/posts/ea36c705/</id>
+    <published>2019-09-12T02:09:38.000Z</published>
+    <updated>2026-12-02T12:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 Linux 進行軟體安裝時，幾乎都會關閉 SELinux。&lt;br&gt;SELinux（Security-Enhanced Linux）是為了避免使用者資源的誤用，在進行程序、檔案等細部權限設定依據的一個核心模組！&lt;br&gt;遵從最小權限理念，預設情況下所有程序都是被拒絕的。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
+&lt;li&gt;在 RHEL／Rocky／AlmaLinux 9，&lt;code&gt;/etc/selinux/config&lt;/code&gt; 裡的 &lt;code&gt;SELINUX=disabled&lt;/code&gt; 已不會完全關閉 SELinux，要改用 &lt;code&gt;grubby --update-kernel ALL --args selinux=0&lt;/code&gt; 並重新開機。比較建議的做法是設成 &lt;code&gt;permissive&lt;/code&gt; 只記錄不阻擋，或依 &lt;code&gt;audit.log&lt;/code&gt; 調整規則，而不是整個關掉。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
     
   </entry>
   
@@ -188,9 +313,9 @@
     <category term="Nginx" scheme="https://davidchenblog.com/categories/Nginx/"/>
     
     
-    <category term="Nginx" scheme="https://davidchenblog.com/tags/Nginx/"/>
-    
     <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
+    
+    <category term="Nginx" scheme="https://davidchenblog.com/tags/Nginx/"/>
     
   </entry>
   
@@ -217,9 +342,9 @@
     
     <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
     
-    <category term="ShellScript" scheme="https://davidchenblog.com/tags/ShellScript/"/>
-    
     <category term="Crontab" scheme="https://davidchenblog.com/tags/Crontab/"/>
+    
+    <category term="ShellScript" scheme="https://davidchenblog.com/tags/ShellScript/"/>
     
   </entry>
   
@@ -254,42 +379,21 @@
   </entry>
   
   <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
+    <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
+    <link href="https://davidchenblog.com/posts/d948bba5/"/>
+    <id>https://davidchenblog.com/posts/d948bba5/</id>
+    <published>2022-12-28T08:44:24.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;在 AWS 開記憶體優化型的 EC2 時，常會在 R5 和 R5a 之間猶豫。兩者 vCPU 與記憶體配置相同，差在處理器：R5 使用 Intel Xeon Platinum，R5a 使用 AMD EPYC，時脈較低但每小時價格較便宜。這篇簡單比較兩者，方便依效能需求與預算選擇。&lt;/p&gt;</summary>
     
     
     
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
     
     
-    <category term="Log4j2" scheme="https://davidchenblog.com/tags/Log4j2/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
-    <link href="https://davidchenblog.com/posts/a6160cf3/"/>
-    <id>https://davidchenblog.com/posts/a6160cf3/</id>
-    <published>2024-03-28T07:17:06.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Map 的 put() 和 putIfAbsent() 都會把值放進 Map，差別在 key 已經存在時：put() 會直接覆蓋舊值，putIfAbsent() 則保留原本的值、不做任何修改，並回傳現有的值。這篇用等價的程式碼說明兩者的行為；在 ConcurrentHashMap 上，putIfAbsent() 是原子操作，適合多執行緒共用的快取。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Map" scheme="https://davidchenblog.com/tags/Map/"/>
-    
-    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
     
   </entry>
   
@@ -329,64 +433,47 @@
     
     <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
     
-    <category term="Lua" scheme="https://davidchenblog.com/tags/Lua/"/>
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
     
   </entry>
   
   <entry>
-    <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
-    <link href="https://davidchenblog.com/posts/d948bba5/"/>
-    <id>https://davidchenblog.com/posts/d948bba5/</id>
-    <published>2022-12-28T08:44:24.000Z</published>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 AWS 開記憶體優化型的 EC2 時，常會在 R5 和 R5a 之間猶豫。兩者 vCPU 與記憶體配置相同，差在處理器：R5 使用 Intel Xeon Platinum，R5a 使用 AMD EPYC，時脈較低但每小時價格較便宜。這篇簡單比較兩者，方便依效能需求與預算選擇。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Java BigDecimal toPlainString() 與 toString()：避免輸出科學記號</title>
-    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
-    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
-    <published>2020-07-10T02:55:11.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
     
     
     
     <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="BigDecimal" scheme="https://davidchenblog.com/tags/BigDecimal/"/>
+    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
     
   </entry>
   
   <entry>
-    <title>Apache Kafka核心概念</title>
-    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
-    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
-    <published>2020-08-07T06:16:57.000Z</published>
+    <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
+    <link href="https://davidchenblog.com/posts/a6160cf3/"/>
+    <id>https://davidchenblog.com/posts/a6160cf3/</id>
+    <published>2024-03-28T07:17:06.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Map 的 put() 和 putIfAbsent() 都會把值放進 Map，差別在 key 已經存在時：put() 會直接覆蓋舊值，putIfAbsent() 則保留原本的值、不做任何修改，並回傳現有的值。這篇用等價的程式碼說明兩者的行為；在 ConcurrentHashMap 上，putIfAbsent() 是原子操作，適合多執行緒共用的快取。&lt;/p&gt;</summary>
     
     
     
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/tags/ApacheKafka/"/>
+    <category term="Collection" scheme="https://davidchenblog.com/tags/Collection/"/>
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
@@ -405,89 +492,26 @@
     <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
     
     
-    <category term="SplitVideo" scheme="https://davidchenblog.com/tags/SplitVideo/"/>
+    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
     
   </entry>
   
   <entry>
-    <title>C# 用擴充方法（Extension Method）替 enum 加上方法</title>
-    <link href="https://davidchenblog.com/posts/9f330179/"/>
-    <id>https://davidchenblog.com/posts/9f330179/</id>
-    <published>2020-04-10T01:28:50.000Z</published>
+    <title>Java BigDecimal toPlainString() 與 toString()：避免輸出科學記號</title>
+    <link href="https://davidchenblog.com/posts/f0e81a4b/"/>
+    <id>https://davidchenblog.com/posts/f0e81a4b/</id>
+    <published>2020-07-10T02:55:11.000Z</published>
     <updated>2026-12-02T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;BigDecimal 的 toString() 遇到很大或很小的數字時，可能輸出 1.23E+7 這種科學記號，直接存進資料庫或顯示在畫面上會出問題。toPlainString() 則一律輸出不含指數的一般數字字串。這篇示範兩者輸出的差別。&lt;/p&gt;</summary>
     
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
-    
-    <category term="Extensions" scheme="https://davidchenblog.com/tags/Extensions/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>C# log4net 設定：依等級寫入不同 RollingFile 並顯示行號</title>
-    <link href="https://davidchenblog.com/posts/46ed40f7/"/>
-    <id>https://davidchenblog.com/posts/46ed40f7/</id>
-    <published>2020-04-15T03:46:22.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇整理在 C# 專案使用 log4net 的完整設定：用 NuGet 安裝套件、撰寫 log4net.config 讓 DEBUG 到 FATAL 各等級寫到不同的 RollingFile、在程式啟動時載入設定，以及讓 ERROR 和 FATAL 的 log 顯示程式行號（部署時要一起放 .pdb 符號檔）。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Log4net" scheme="https://davidchenblog.com/tags/Log4net/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>C# 用 SerialPort 控制 USB 繼電器開關（LCUS）</title>
-    <link href="https://davidchenblog.com/posts/9ec91d0e/"/>
-    <id>https://davidchenblog.com/posts/9ec91d0e/</id>
-    <published>2020-02-11T06:47:28.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;市售的 USB 繼電器開關（例如 LCUS 系列）是透過虛擬 COM port 接收指令，送出特定的 byte 序列就能開啟或關閉。這篇示範在 C# 用 SerialPort 初始化 COM port 與鮑率，再寫入開啟（A0 01 01 A2）與關閉（A0 01 00 A1）的指令來控制 USB 開關。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
-    
-    <category term="SerialPort" scheme="https://davidchenblog.com/tags/SerialPort/"/>
-    
-    <category term="USB" scheme="https://davidchenblog.com/tags/USB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CSharp使用 Dictionary GetValueOrGetKey</title>
-    <link href="https://davidchenblog.com/posts/3082cf3c/"/>
-    <id>https://davidchenblog.com/posts/3082cf3c/</id>
-    <published>2020-05-06T02:57:40.000Z</published>
-    <updated>2026-12-02T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;C# 的 Dictionary 用 key 找 value 很直接，但反過來要用 value 找出對應的 key 就沒有現成方法。這篇整理四種做法：用 foreach 走訪 KeyValuePair、走訪 Keys 再比對 value、用 LINQ 的 Where&amp;#x2F;Select 取出所有符合的 key，以及用 FirstOrDefault 只取第一個符合的 key。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Dictionary" scheme="https://davidchenblog.com/tags/Dictionary/"/>
+    <category term="DataType" scheme="https://davidchenblog.com/tags/DataType/"/>
     
   </entry>
   
