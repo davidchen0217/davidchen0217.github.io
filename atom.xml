@@ -17,6 +17,44 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>HTTP Cache-Control 說明：no-cache 與 max-age 的差別</title>
+    <link href="https://davidchenblog.com/posts/1bdfcea4/"/>
+    <id>https://davidchenblog.com/posts/1bdfcea4/</id>
+    <published>2024-09-13T21:40:21.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;no-cache：這個 response 是不是一定得確認用的是最新版&lt;br&gt;是： Cache-Control: no-cache&lt;br&gt;不是： Cache-Control: max-age&amp;#x3D;3600&lt;br&gt;no-cache 指的是「要快取」，但每次在使用 cache 前，都要先向伺服器檢查（revalidate）。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/categories/HTTP/"/>
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
+    <link href="https://davidchenblog.com/posts/d948bba5/"/>
+    <id>https://davidchenblog.com/posts/d948bba5/</id>
+    <published>2022-12-28T08:44:24.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 AWS 開記憶體優化型的 EC2 時，常會在 R5 和 R5a 之間猶豫。兩者 vCPU 與記憶體配置相同，差在處理器：R5 使用 Intel Xeon Platinum，R5a 使用 AMD EPYC，時脈較低但每小時價格較便宜。這篇簡單比較兩者，方便依效能需求與預算選擇。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
     <link href="https://davidchenblog.com/posts/a6160cf3/"/>
     <id>https://davidchenblog.com/posts/a6160cf3/</id>
@@ -38,21 +76,61 @@
   </entry>
   
   <entry>
-    <title>HTTP Cache-Control 說明：no-cache 與 max-age 的差別</title>
-    <link href="https://davidchenblog.com/posts/1bdfcea4/"/>
-    <id>https://davidchenblog.com/posts/1bdfcea4/</id>
-    <published>2024-09-13T21:40:21.000Z</published>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;no-cache：這個 response 是不是一定得確認用的是最新版&lt;br&gt;是： Cache-Control: no-cache&lt;br&gt;不是： Cache-Control: max-age&amp;#x3D;3600&lt;br&gt;no-cache 指的是「要快取」，但每次在使用 cache 前，都要先向伺服器檢查（revalidate）。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
     
     
     
-    <category term="HTTP" scheme="https://davidchenblog.com/categories/HTTP/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
+    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>抽象類別與介面的差異與使用時機（Abstract Class vs Interface）</title>
+    <link href="https://davidchenblog.com/posts/f63b504a/"/>
+    <id>https://davidchenblog.com/posts/f63b504a/</id>
+    <published>2020-03-20T03:32:50.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;抽象類別（abstract class）和介面（interface）都能定義子類別要實作的方法，但能力不同：抽象類別可以有方法實作與欄位、只能單一繼承；介面只宣告方法、可以實作多個。這篇用比較表整理兩者差異，並用「is a 用繼承、has a 用介面」說明什麼情況該選哪一個。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Apache Kafka核心概念</title>
+    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
+    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
+    <published>2020-08-07T06:16:57.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    
+    
+    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
     
   </entry>
   
@@ -95,6 +173,48 @@
   </entry>
   
   <entry>
+    <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
+    <link href="https://davidchenblog.com/posts/920425ad/"/>
+    <id>https://davidchenblog.com/posts/920425ad/</id>
+    <published>2021-04-28T02:46:13.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;資安滲透測試回報 Broken Authentication（失效的身分驗證）：管理後台用來源 IP 限制存取，但程式直接讀取 HTTP 標頭 X-Forwarded-For 判斷 IP，攻擊者只要自己加上 X-Forwarded-For: 127.0.0.1 就能繞過限制。這篇記錄案例與攻擊手法。根本的修正是只信任來自已知代理伺服器的 XFF 值，或直接使用連線的來源 IP；文中另外示範拒絕私有 IP 位址的檢查。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
+    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
+    <id>https://davidchenblog.com/posts/75a2caa3/</id>
+    <published>2023-12-05T07:57:13.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+  </entry>
+  
+  <entry>
     <title>IntelliJ 警告 Can be replaced with &#39;Collectors.joining&#39;：改用 Collectors.joining 串接字串</title>
     <link href="https://davidchenblog.com/posts/9d12eea8/"/>
     <id>https://davidchenblog.com/posts/9d12eea8/</id>
@@ -110,6 +230,25 @@
     
     
     <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>查詢 CentOS 版本與 CPU 核心數的指令（/etc/redhat-release、lscpu）</title>
+    <link href="https://davidchenblog.com/posts/dbc5f142/"/>
+    <id>https://davidchenblog.com/posts/dbc5f142/</id>
+    <published>2022-01-28T07:43:54.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;登入一台 CentOS 主機後，常需要先確認系統版本和 CPU 核心數，才能決定要安裝哪個版本的套件或調整服務參數。這篇記錄兩個最快的指令：用 cat &amp;#x2F;etc&amp;#x2F;redhat-release 查 CentOS 版本，用 lscpu 查 CPU 型號與核心數。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
     
   </entry>
   
@@ -137,44 +276,78 @@
   </entry>
   
   <entry>
-    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
-    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
-    <id>https://davidchenblog.com/posts/75a2caa3/</id>
-    <published>2023-12-05T07:57:13.000Z</published>
+    <title>curl -o 把 API 回應存成檔案的範例</title>
+    <link href="https://davidchenblog.com/posts/d1a04a6a/"/>
+    <id>https://davidchenblog.com/posts/d1a04a6a/</id>
+    <published>2020-12-21T05:14:49.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;用 curl 呼叫 API 時，結果預設會直接印在終端機上。加上 -o 參數就能把回應存成檔案，方便之後比對或交給其他程式處理。這篇用一個呼叫查詢 API 並把回傳的 JSON 存成 Data.json 的例子，示範 -o 的用法。&lt;/p&gt;</summary>
     
     
     
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
     
     
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
     
   </entry>
   
   <entry>
-    <title>Eclipse 把換行字元設成 Unix（LF），避免 CRLF 在 Linux 出錯</title>
-    <link href="https://davidchenblog.com/posts/97263af2/"/>
-    <id>https://davidchenblog.com/posts/97263af2/</id>
-    <published>2020-10-26T03:53:59.000Z</published>
+    <title>XSS 跨站腳本攻擊（Cross-Site Scripting）原理與防範</title>
+    <link href="https://davidchenblog.com/posts/434233c/"/>
+    <id>https://davidchenblog.com/posts/434233c/</id>
+    <published>2021-04-28T10:18:25.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 Windows 用 Eclipse 寫要部署到 Linux 的 shell script 或設定檔時，預設的 CRLF 換行會讓檔案在 Linux 上執行出錯。這篇記錄把 Eclipse 新檔案的換行字元改成 Unix（LF）的設定，以及開啟「顯示空白字元」來檢查換行格式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;XSS（跨站腳本攻擊）是滲透測試最常見的弱點之一：攻擊者把 JavaScript 塞進輸入欄位或網址參數，讓其他使用者的瀏覽器執行，藉此竊取 cookie 或冒用身分。這篇說明 XSS 的原理與常見攻擊手法，並示範用正規表示式過濾參數中 script、src、eval 等危險字串的做法。黑名單過濾容易被繞過，輸出到頁面時做 HTML 編碼（escape）才是最主要的防線。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Eclipse 安裝 JSHint 外掛檢查 JavaScript 語法</title>
+    <link href="https://davidchenblog.com/posts/e321f856/"/>
+    <id>https://davidchenblog.com/posts/e321f856/</id>
+    <published>2020-08-11T02:00:07.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;JSHint 是檢查 JavaScript 語法錯誤和潛在問題的工具。在 Eclipse 安裝 JSHint 外掛後，存檔時就會自動檢查，結果顯示在 Markers 視窗。這篇記錄透過 Install New Software 安裝、更新與移除外掛的步驟，以及開啟 Markers 視窗查看檢查結果。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="JavaScript" scheme="https://davidchenblog.com/categories/JavaScript/"/>
+    
+    
+    <category term="Lint" scheme="https://davidchenblog.com/tags/Lint/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Eclipse 編輯區的垂直紅線（Print Margin）怎麼關掉</title>
+    <link href="https://davidchenblog.com/posts/951956cc/"/>
+    <id>https://davidchenblog.com/posts/951956cc/</id>
+    <published>2021-09-22T02:55:27.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;新版 Eclipse 的程式編輯區中間會出現一條垂直的紅線，這是標示每行字元上限的 print margin，不是錯誤。如果覺得礙眼，可以在 Preferences 的 Text Editors 設定裡把它關掉。這篇記錄設定路徑。&lt;/p&gt;</summary>
     
     
     
     <category term="Eclipse" scheme="https://davidchenblog.com/categories/Eclipse/"/>
     
     
-    <category term="Encoding" scheme="https://davidchenblog.com/tags/Encoding/"/>
+    <category term="Eclipse" scheme="https://davidchenblog.com/tags/Eclipse/"/>
     
   </entry>
   
@@ -198,225 +371,40 @@
   </entry>
   
   <entry>
-    <title>yum／dnf 錯誤 Errors during downloading metadata for repository &#39;root_&#39;：刪除錯誤的 repo 檔</title>
-    <link href="https://davidchenblog.com/posts/1e9495c0/"/>
-    <id>https://davidchenblog.com/posts/1e9495c0/</id>
-    <published>2023-04-18T04:31:25.000Z</published>
+    <title>PuTTY Sessions 連線設定匯出與匯入（regedit 指令）</title>
+    <link href="https://davidchenblog.com/posts/1e11b320/"/>
+    <id>https://davidchenblog.com/posts/1e11b320/</id>
+    <published>2022-12-29T02:00:12.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;h2 id=&quot;發生過程&quot;&gt;&lt;a href=&quot;#發生過程&quot; class=&quot;headerlink&quot; title=&quot;發生過程&quot;&gt;&lt;/a&gt;發生過程&lt;/h2&gt;&lt;p&gt;[root@test01 ~]# sudo yum install docker-ce docker-ce-cli containerd.io&lt;br&gt;created by dnf config-manager from file:&amp;#x2F;&amp;#x2F;&amp;#x2F;root&amp;#x2F;&lt;br&gt;Errors during downloading metadata for repository ‘root_’:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Curl error (37): Couldn’t read a file:&amp;#x2F;&amp;#x2F; file for file:&amp;#x2F;&amp;#x2F;&amp;#x2F;root&amp;#x2F;repodata&amp;#x2F;repomd.xml [Couldn’t open file &amp;#x2F;root&amp;#x2F;repodata&amp;#x2F;repomd.xml]&lt;br&gt;Error: Failed to download metadata for repo ‘root_’: Cannot download repomd.xml: Cannot download repodata&amp;#x2F;repomd.xml: All mirrors were tried</summary>
+    <summary type="html">&lt;p&gt;PuTTY 沒有內建匯出、匯入連線設定的功能，所有儲存的 Session 都記錄在 Windows 登錄檔裡。換電腦或重灌前，可以用一行 regedit 指令把 PuTTY 的 Sessions 匯出成 .reg 檔，到新電腦上點兩下就能匯入。這篇記錄指令與步驟。&lt;/p&gt;</summary>
     
     
     
-    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
+    <category term="SSH" scheme="https://davidchenblog.com/categories/SSH/"/>
     
     
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-    <category term="Rocky Linux" scheme="https://davidchenblog.com/tags/Rocky-Linux/"/>
+    <category term="PuTTY" scheme="https://davidchenblog.com/tags/PuTTY/"/>
     
   </entry>
   
   <entry>
-    <title>Hexo SEO 優化：用 abbrlink 縮短文章網址</title>
-    <link href="https://davidchenblog.com/posts/4bef04a0/"/>
-    <id>https://davidchenblog.com/posts/4bef04a0/</id>
-    <published>2021-09-08T06:11:06.000Z</published>
+    <title>Eclipse 把換行字元設成 Unix（LF），避免 CRLF 在 Linux 出錯</title>
+    <link href="https://davidchenblog.com/posts/97263af2/"/>
+    <id>https://davidchenblog.com/posts/97263af2/</id>
+    <published>2020-10-26T03:53:59.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇整理 Hexo 部落格基本的 SEO 設定：用 hexo-abbrlink 把文章網址改成短而固定的 posts&amp;#x2F;xxxx&amp;#x2F;、用 hexo-filter-nofollow 替外部連結加上 nofollow、撰寫 robots.txt、在文章模板加上 keywords 與 description，以及把網站提交到 Google Search Console。注意 robots.txt 不要擋 &amp;#x2F;js&amp;#x2F; 和 &amp;#x2F;css&amp;#x2F;，否則 Googlebot 無法正確顯示頁面，會被判定為行動裝置不友善。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;在 Windows 用 Eclipse 寫要部署到 Linux 的 shell script 或設定檔時，預設的 CRLF 換行會讓檔案在 Linux 上執行出錯。這篇記錄把 Eclipse 新檔案的換行字元改成 Unix（LF）的設定，以及開啟「顯示空白字元」來檢查換行格式。&lt;/p&gt;</summary>
     
     
     
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    <category term="Eclipse" scheme="https://davidchenblog.com/categories/Eclipse/"/>
     
     
-    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Hexo 與 NexT 主題升級步驟</title>
-    <link href="https://davidchenblog.com/posts/458d88d0/"/>
-    <id>https://davidchenblog.com/posts/458d88d0/</id>
-    <published>2021-09-04T00:46:43.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇記錄把 Hexo 與 NexT 主題升級到新版（當時是 Hexo 5.4.0、NexT 8.7.0）的步驟：重新 &lt;code&gt;hexo init&lt;/code&gt; 一個新資料夾、比對新舊 &lt;code&gt;_config.yml&lt;/code&gt; 移植設定、複製 &lt;code&gt;source&lt;/code&gt; 下的文章、安裝新版 NexT 並逐行比對主題設定，最後用 &lt;code&gt;hexo clean&lt;/code&gt;、&lt;code&gt;hexo g&lt;/code&gt;、&lt;code&gt;hexo s&lt;/code&gt; 確認。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>申請 Google AdSense 並加到 Hexo 部落格的經驗</title>
-    <link href="https://davidchenblog.com/posts/9d232f3f/"/>
-    <id>https://davidchenblog.com/posts/9d232f3f/</id>
-    <published>2021-09-28T05:29:49.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇記錄自架 Hexo 部落格滿兩年後申請 Google AdSense 的經驗：申請前先用 site: 確認網站已被 Google 收錄、把審核用的程式碼放進 NexT 的 head.njk、審核通過後在網站根目錄放 ads.txt，以及建立廣告單元並把程式碼放到文章頁面裡的位置。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="GoogleAdsense" scheme="https://davidchenblog.com/tags/GoogleAdsense/"/>
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
-    <link href="https://davidchenblog.com/posts/104776f5/"/>
-    <id>https://davidchenblog.com/posts/104776f5/</id>
-    <published>2024-02-22T00:08:34.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Linux 安裝 Podman 與基本指令</title>
-    <link href="https://davidchenblog.com/posts/4d3c1cad/"/>
-    <id>https://davidchenblog.com/posts/4d3c1cad/</id>
-    <published>2024-02-19T00:38:45.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Podman 是 Red Hat 推出、和 Docker 指令相容的容器工具，不需要常駐的 daemon，也可以用一般使用者身分執行容器，RHEL／CentOS 8 之後預設改用它。這篇記錄用 yum 安裝 Podman、確認版本與環境資訊，以及從 Docker Hub 拉取映像檔的基本指令。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 8 已在 2021 年 12 月 31 日停止支援，文中的 Podman 1.6.4 也是很舊的版本。在 Rocky Linux／AlmaLinux 8、9 可以用 &lt;code&gt;dnf install podman&lt;/code&gt; 安裝目前的 Podman 4／5 版，基本指令（&lt;code&gt;podman pull&lt;/code&gt;、&lt;code&gt;podman run&lt;/code&gt;、&lt;code&gt;podman ps&lt;/code&gt;）用法不變。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
-    
-    <category term="Podman" scheme="https://davidchenblog.com/tags/Podman/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>替 ForkJoinPool 的執行緒命名：自訂 ForkJoinWorkerThreadFactory</title>
-    <link href="https://davidchenblog.com/posts/3ae815c1/"/>
-    <id>https://davidchenblog.com/posts/3ae815c1/</id>
-    <published>2025-02-19T01:30:25.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;ForkJoinPool 預設的執行緒名稱是 ForkJoinPool-1-worker-1 這種格式，看 log 或 thread dump 時很難分辨是哪個功能的執行緒。這篇示範自訂一個 &lt;code&gt;ForkJoinWorkerThreadFactory&lt;/code&gt;，建立 ForkJoinPool 時傳進去，就能替執行緒加上自己的前綴名稱。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>替 ThreadPoolExecutor 的執行緒命名：自訂 ThreadFactory</title>
-    <link href="https://davidchenblog.com/posts/bcc246aa/"/>
-    <id>https://davidchenblog.com/posts/bcc246aa/</id>
-    <published>2025-02-11T04:54:32.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;ThreadPoolExecutor 預設的執行緒名稱是 pool-1-thread-1，多個執行緒池同時存在時，看 log 很難分辨。這篇示範實作 &lt;code&gt;ThreadFactory&lt;/code&gt; 替執行緒加上前綴名稱，並在建立 ThreadPoolExecutor 時一起設定拒絕策略。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Nginx 設定 CORS 允許多個網域：動態設定 Access-Control-Allow-Origin</title>
-    <link href="https://davidchenblog.com/posts/e81a62cc/"/>
-    <id>https://davidchenblog.com/posts/e81a62cc/</id>
-    <published>2024-11-26T22:57:33.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Nginx 的 &lt;code&gt;Access-Control-Allow-Origin&lt;/code&gt; 只能填一個網域，也不能寫多行 &lt;code&gt;add_header&lt;/code&gt;。要讓多個子網域都能跨域存取，可以用 &lt;code&gt;if&lt;/code&gt; 比對 &lt;code&gt;$http_host&lt;/code&gt; 或 &lt;code&gt;$http_referer&lt;/code&gt;，把符合的網域存到變數，再用 &lt;code&gt;add_header&lt;/code&gt; 回傳。這篇記錄這個設定方式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Nginx" scheme="https://davidchenblog.com/categories/Nginx/"/>
-    
-    
-    <category term="Nginx" scheme="https://davidchenblog.com/tags/Nginx/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Jackson InvalidDefinitionException: Java 8 optional type not supported by default 的解法</title>
-    <link href="https://davidchenblog.com/posts/51750459/"/>
-    <id>https://davidchenblog.com/posts/51750459/</id>
-    <published>2024-05-22T00:21:12.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;使用com.fasterxml.jackson.databind轉換java8 Optional class to Json時會發生&lt;br&gt;com.fasterxml.jackson.databind.exc.Invalid Definition Exception&lt;br&gt;Java 8 optional type not supported by default add Module com fasterxml jackson&lt;br&gt; datatype jackson-datatype-jdk8 to enable handling&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="JSON" scheme="https://davidchenblog.com/tags/JSON/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>tar 解壓縮錯誤 gzip: stdin: not in gzip format 的原因與解法</title>
-    <link href="https://davidchenblog.com/posts/cf3b4e00/"/>
-    <id>https://davidchenblog.com/posts/cf3b4e00/</id>
-    <published>2023-01-05T03:01:27.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 tar zxvf 解壓 .tar.gz 檔時出現「gzip: stdin: not in gzip format」，通常有兩種原因：檔案其實沒有用 gzip 壓縮，只是副檔名取成 .tar.gz；或是檔案下載不完整。這篇說明如何分辨，以及第一種情況改用 tar -xvf 直接解開的方法。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
+    <category term="Encoding" scheme="https://davidchenblog.com/tags/Encoding/"/>
     
   </entry>
   
