@@ -17,6 +17,25 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>HTTP Cache-Control 說明：no-cache 與 max-age 的差別</title>
+    <link href="https://davidchenblog.com/posts/1bdfcea4/"/>
+    <id>https://davidchenblog.com/posts/1bdfcea4/</id>
+    <published>2024-09-13T21:40:21.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;no-cache：這個 response 是不是一定得確認用的是最新版&lt;br&gt;是： Cache-Control: no-cache&lt;br&gt;不是： Cache-Control: max-age&amp;#x3D;3600&lt;br&gt;no-cache 指的是「要快取」，但每次在使用 cache 前，都要先向伺服器檢查（revalidate）。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/categories/HTTP/"/>
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
     <link href="https://davidchenblog.com/posts/a6160cf3/"/>
     <id>https://davidchenblog.com/posts/a6160cf3/</id>
@@ -34,25 +53,6 @@
     <category term="Collection" scheme="https://davidchenblog.com/tags/Collection/"/>
     
     <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>HTTP Cache-Control 說明：no-cache 與 max-age 的差別</title>
-    <link href="https://davidchenblog.com/posts/1bdfcea4/"/>
-    <id>https://davidchenblog.com/posts/1bdfcea4/</id>
-    <published>2024-09-13T21:40:21.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;no-cache：這個 response 是不是一定得確認用的是最新版&lt;br&gt;是： Cache-Control: no-cache&lt;br&gt;不是： Cache-Control: max-age&amp;#x3D;3600&lt;br&gt;no-cache 指的是「要快取」，但每次在使用 cache 前，都要先向伺服器檢查（revalidate）。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="HTTP" scheme="https://davidchenblog.com/categories/HTTP/"/>
-    
-    
-    <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
     
   </entry>
   
@@ -114,29 +114,6 @@
   </entry>
   
   <entry>
-    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
-    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
-    <id>https://davidchenblog.com/posts/75a2caa3/</id>
-    <published>2023-12-05T07:57:13.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
-    
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
-    
-  </entry>
-  
-  <entry>
     <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
     <link href="https://davidchenblog.com/posts/8f28870d/"/>
     <id>https://davidchenblog.com/posts/8f28870d/</id>
@@ -160,6 +137,29 @@
   </entry>
   
   <entry>
+    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
+    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
+    <id>https://davidchenblog.com/posts/75a2caa3/</id>
+    <published>2023-12-05T07:57:13.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Eclipse 把換行字元設成 Unix（LF），避免 CRLF 在 Linux 出錯</title>
     <link href="https://davidchenblog.com/posts/97263af2/"/>
     <id>https://davidchenblog.com/posts/97263af2/</id>
@@ -175,6 +175,25 @@
     
     
     <category term="Encoding" scheme="https://davidchenblog.com/tags/Encoding/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>IntelliJ 警告 Explicit type argument can be replaced with &lt;&gt;：Java 菱形運算子</title>
+    <link href="https://davidchenblog.com/posts/bb5114d1/"/>
+    <id>https://davidchenblog.com/posts/bb5114d1/</id>
+    <published>2025-08-28T08:42:55.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Explicit type argument can be replaced with &amp;lt;&amp;gt; 警告，是提醒你 &lt;code&gt;new ArrayList&amp;lt;String&amp;gt;()&lt;/code&gt; 右邊的型別參數可以省略，改用 Java 7 開始支援的菱形運算子 &lt;code&gt;&amp;lt;&amp;gt;&lt;/code&gt;，讓編譯器自動推斷。這篇說明菱形運算子是什麼，以及它在簡潔、可維護性與降低出錯風險上的好處。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
@@ -198,25 +217,6 @@
     <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
     
     <category term="Rocky Linux" scheme="https://davidchenblog.com/tags/Rocky-Linux/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>IntelliJ 警告 Explicit type argument can be replaced with &lt;&gt;：Java 菱形運算子</title>
-    <link href="https://davidchenblog.com/posts/bb5114d1/"/>
-    <id>https://davidchenblog.com/posts/bb5114d1/</id>
-    <published>2025-08-28T08:42:55.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;IntelliJ 出現 Explicit type argument can be replaced with &amp;lt;&amp;gt; 警告，是提醒你 &lt;code&gt;new ArrayList&amp;lt;String&amp;gt;()&lt;/code&gt; 右邊的型別參數可以省略，改用 Java 7 開始支援的菱形運算子 &lt;code&gt;&amp;lt;&amp;gt;&lt;/code&gt;，讓編譯器自動推斷。這篇說明菱形運算子是什麼，以及它在簡潔、可維護性與降低出錯風險上的好處。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
@@ -259,25 +259,6 @@
   </entry>
   
   <entry>
-    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
-    <link href="https://davidchenblog.com/posts/104776f5/"/>
-    <id>https://davidchenblog.com/posts/104776f5/</id>
-    <published>2024-02-22T00:08:34.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-  </entry>
-  
-  <entry>
     <title>申請 Google AdSense 並加到 Hexo 部落格的經驗</title>
     <link href="https://davidchenblog.com/posts/9d232f3f/"/>
     <id>https://davidchenblog.com/posts/9d232f3f/</id>
@@ -299,6 +280,25 @@
   </entry>
   
   <entry>
+    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
+    <link href="https://davidchenblog.com/posts/104776f5/"/>
+    <id>https://davidchenblog.com/posts/104776f5/</id>
+    <published>2024-02-22T00:08:34.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    
+  </entry>
+  
+  <entry>
     <title>替 ForkJoinPool 的執行緒命名：自訂 ForkJoinWorkerThreadFactory</title>
     <link href="https://davidchenblog.com/posts/3ae815c1/"/>
     <id>https://davidchenblog.com/posts/3ae815c1/</id>
@@ -307,25 +307,6 @@
     
     
     <summary type="html">&lt;p&gt;ForkJoinPool 預設的執行緒名稱是 ForkJoinPool-1-worker-1 這種格式，看 log 或 thread dump 時很難分辨是哪個功能的執行緒。這篇示範自訂一個 &lt;code&gt;ForkJoinWorkerThreadFactory&lt;/code&gt;，建立 ForkJoinPool 時傳進去，就能替執行緒加上自己的前綴名稱。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>替 ThreadPoolExecutor 的執行緒命名：自訂 ThreadFactory</title>
-    <link href="https://davidchenblog.com/posts/bcc246aa/"/>
-    <id>https://davidchenblog.com/posts/bcc246aa/</id>
-    <published>2025-02-11T04:54:32.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;ThreadPoolExecutor 預設的執行緒名稱是 pool-1-thread-1，多個執行緒池同時存在時，看 log 很難分辨。這篇示範實作 &lt;code&gt;ThreadFactory&lt;/code&gt; 替執行緒加上前綴名稱，並在建立 ThreadPoolExecutor 時一起設定拒絕策略。&lt;/p&gt;</summary>
     
     
     
@@ -360,6 +341,25 @@
     <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
     
     <category term="Podman" scheme="https://davidchenblog.com/tags/Podman/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>替 ThreadPoolExecutor 的執行緒命名：自訂 ThreadFactory</title>
+    <link href="https://davidchenblog.com/posts/bcc246aa/"/>
+    <id>https://davidchenblog.com/posts/bcc246aa/</id>
+    <published>2025-02-11T04:54:32.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;ThreadPoolExecutor 預設的執行緒名稱是 pool-1-thread-1，多個執行緒池同時存在時，看 log 很難分辨。這篇示範實作 &lt;code&gt;ThreadFactory&lt;/code&gt; 替執行緒加上前綴名稱，並在建立 ThreadPoolExecutor 時一起設定拒絕策略。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
     
   </entry>
   
