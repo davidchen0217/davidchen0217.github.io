@@ -17,6 +17,25 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
+    
+  </entry>
+  
+  <entry>
     <title>AWS EC2 R5 與 R5a 比較：Intel 與 AMD 記憶體優化型執行個體怎麼選</title>
     <link href="https://davidchenblog.com/posts/d948bba5/"/>
     <id>https://davidchenblog.com/posts/d948bba5/</id>
@@ -51,6 +70,27 @@
     
     
     <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>抽象類別與介面的差異與使用時機（Abstract Class vs Interface）</title>
+    <link href="https://davidchenblog.com/posts/f63b504a/"/>
+    <id>https://davidchenblog.com/posts/f63b504a/</id>
+    <published>2020-03-20T03:32:50.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;抽象類別（abstract class）和介面（interface）都能定義子類別要實作的方法，但能力不同：抽象類別可以有方法實作與欄位、只能單一繼承；介面只宣告方法、可以實作多個。這篇用比較表整理兩者差異，並用「is a 用繼承、has a 用介面」說明什麼情況該選哪一個。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
     
   </entry>
   
@@ -95,21 +135,21 @@
   </entry>
   
   <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
+    <title>用 Bandicut 把 MP4 影片平均分割成多段</title>
+    <link href="https://davidchenblog.com/posts/d92e977c/"/>
+    <id>https://davidchenblog.com/posts/d92e977c/</id>
+    <published>2020-06-17T04:43:09.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;想把一部 MP4 影片切成好幾段，但不想自己計算每段要幾秒時，可以用 Bandicut。它可以直接指定要把影片平均分割成幾部，不用手動算時間。這篇記錄 Bandicut 免費版的下載位置，以及用「分割」功能切影片的步驟。&lt;/p&gt;</summary>
     
     
     
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
     
     
-    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
+    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
     
   </entry>
   
@@ -133,42 +173,21 @@
   </entry>
   
   <entry>
-    <title>用 Bandicut 把 MP4 影片平均分割成多段</title>
-    <link href="https://davidchenblog.com/posts/d92e977c/"/>
-    <id>https://davidchenblog.com/posts/d92e977c/</id>
-    <published>2020-06-17T04:43:09.000Z</published>
+    <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
+    <link href="https://davidchenblog.com/posts/920425ad/"/>
+    <id>https://davidchenblog.com/posts/920425ad/</id>
+    <published>2021-04-28T02:46:13.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;想把一部 MP4 影片切成好幾段，但不想自己計算每段要幾秒時，可以用 Bandicut。它可以直接指定要把影片平均分割成幾部，不用手動算時間。這篇記錄 Bandicut 免費版的下載位置，以及用「分割」功能切影片的步驟。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;資安滲透測試回報 Broken Authentication（失效的身分驗證）：管理後台用來源 IP 限制存取，但程式直接讀取 HTTP 標頭 X-Forwarded-For 判斷 IP，攻擊者只要自己加上 X-Forwarded-For: 127.0.0.1 就能繞過限制。這篇記錄案例與攻擊手法。根本的修正是只信任來自已知代理伺服器的 XFF 值，或直接使用連線的來源 IP；文中另外示範拒絕私有 IP 位址的檢查。&lt;/p&gt;</summary>
     
     
     
-    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
+    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
     
     
-    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>抽象類別與介面的差異與使用時機（Abstract Class vs Interface）</title>
-    <link href="https://davidchenblog.com/posts/f63b504a/"/>
-    <id>https://davidchenblog.com/posts/f63b504a/</id>
-    <published>2020-03-20T03:32:50.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;抽象類別（abstract class）和介面（interface）都能定義子類別要實作的方法，但能力不同：抽象類別可以有方法實作與欄位、只能單一繼承；介面只宣告方法、可以實作多個。這篇用比較表整理兩者差異，並用「is a 用繼承、has a 用介面」說明什麼情況該選哪一個。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
-    
-    
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
     
   </entry>
   
@@ -192,21 +211,23 @@
   </entry>
   
   <entry>
-    <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
-    <link href="https://davidchenblog.com/posts/920425ad/"/>
-    <id>https://davidchenblog.com/posts/920425ad/</id>
-    <published>2021-04-28T02:46:13.000Z</published>
+    <title>C# WinForms 用 VLC 播放 RTSP 串流：32 位元 ActiveX、64 位元 Vlc.DotNet 與斷線重連</title>
+    <link href="https://davidchenblog.com/posts/5b0c4c33/"/>
+    <id>https://davidchenblog.com/posts/5b0c4c33/</id>
+    <published>2019-12-23T03:10:12.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;資安滲透測試回報 Broken Authentication（失效的身分驗證）：管理後台用來源 IP 限制存取，但程式直接讀取 HTTP 標頭 X-Forwarded-For 判斷 IP，攻擊者只要自己加上 X-Forwarded-For: 127.0.0.1 就能繞過限制。這篇記錄案例與攻擊手法。根本的修正是只信任來自已知代理伺服器的 XFF 值，或直接使用連線的來源 IP；文中另外示範拒絕私有 IP 位址的檢查。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;VLC media player 可以播放 RTSP、RTMP 等串流協定。這篇整理在 C# WinForms 程式裡嵌入 VLC 播放器的兩種方式：32 位元用 VLC ActiveX Plugin、64 位元用 Vlc.DotNet，以及串流來源（Encoder）重啟時，播放器自動重連的做法。&lt;/p&gt;</summary>
     
     
     
-    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
     
     
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
     
   </entry>
   
@@ -230,27 +251,6 @@
   </entry>
   
   <entry>
-    <title>C# WinForms 用 VLC 播放 RTSP 串流：32 位元 ActiveX、64 位元 Vlc.DotNet 與斷線重連</title>
-    <link href="https://davidchenblog.com/posts/5b0c4c33/"/>
-    <id>https://davidchenblog.com/posts/5b0c4c33/</id>
-    <published>2019-12-23T03:10:12.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;VLC media player 可以播放 RTSP、RTMP 等串流協定。這篇整理在 C# WinForms 程式裡嵌入 VLC 播放器的兩種方式：32 位元用 VLC ActiveX Plugin、64 位元用 Vlc.DotNet，以及串流來源（Encoder）重啟時，播放器自動重連的做法。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
-    
-  </entry>
-  
-  <entry>
     <title>IntelliJ 警告 Can be replaced with &#39;Collectors.joining&#39;：改用 Collectors.joining 串接字串</title>
     <link href="https://davidchenblog.com/posts/9d12eea8/"/>
     <id>https://davidchenblog.com/posts/9d12eea8/</id>
@@ -266,29 +266,6 @@
     
     
     <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
-    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
-    <id>https://davidchenblog.com/posts/75a2caa3/</id>
-    <published>2023-12-05T07:57:13.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
-    
-    
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
     
   </entry>
   
@@ -322,6 +299,29 @@
   </entry>
   
   <entry>
+    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
+    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
+    <id>https://davidchenblog.com/posts/75a2caa3/</id>
+    <published>2023-12-05T07:57:13.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+  </entry>
+  
+  <entry>
     <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
     <link href="https://davidchenblog.com/posts/8f28870d/"/>
     <id>https://davidchenblog.com/posts/8f28870d/</id>
@@ -345,40 +345,53 @@
   </entry>
   
   <entry>
-    <title>查詢 CentOS 版本與 CPU 核心數的指令（/etc/redhat-release、lscpu）</title>
-    <link href="https://davidchenblog.com/posts/dbc5f142/"/>
-    <id>https://davidchenblog.com/posts/dbc5f142/</id>
-    <published>2022-01-28T07:43:54.000Z</published>
+    <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
+    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
+    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
+    <published>2019-09-12T01:48:37.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;登入一台 CentOS 主機後，常需要先確認系統版本和 CPU 核心數，才能決定要安裝哪個版本的套件或調整服務參數。這篇記錄兩個最快的指令：用 cat &amp;#x2F;etc&amp;#x2F;redhat-release 查 CentOS 版本，用 lscpu 查 CPU 型號與核心數。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
+&lt;li&gt;CentOS-Extras 內建的 Docker 是很舊的 1.13 版。現在建議依 Docker 官方文件加入 &lt;code&gt;download.docker.com&lt;/code&gt; 套件庫安裝 &lt;code&gt;docker-ce&lt;/code&gt;，或直接使用 Docker Hub 上官方的 &lt;code&gt;rabbitmq:management&lt;/code&gt; 映像檔，不必自己寫 Dockerfile。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</summary>
     
     
     
     <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
     
     
+    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
+    
     <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
     
   </entry>
   
   <entry>
-    <title>XSS 跨站腳本攻擊（Cross-Site Scripting）原理與防範</title>
-    <link href="https://davidchenblog.com/posts/434233c/"/>
-    <id>https://davidchenblog.com/posts/434233c/</id>
-    <published>2021-04-28T10:18:25.000Z</published>
+    <title>用 Docker 架設 Oracle 資料庫：Windows Docker Desktop 與 Linux 的安裝、run 參數說明與 sqlplus 連線</title>
+    <link href="https://davidchenblog.com/posts/f1a2c8af/"/>
+    <id>https://davidchenblog.com/posts/f1a2c8af/</id>
+    <published>2020-03-18T06:34:07.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;XSS（跨站腳本攻擊）是滲透測試最常見的弱點之一：攻擊者把 JavaScript 塞進輸入欄位或網址參數，讓其他使用者的瀏覽器執行，藉此竊取 cookie 或冒用身分。這篇說明 XSS 的原理與常見攻擊手法，並示範用正規表示式過濾參數中 script、src、eval 等危險字串的做法。黑名單過濾容易被繞過，輸出到頁面時做 HTML 編碼（escape）才是最主要的防線。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;開發和 CI&amp;#x2F;CD 測試時，常需要一個本機的 Oracle 資料庫。這篇整理用 Docker 架設 Oracle 的兩種情境：在 Windows 用 Docker Desktop 匯入現成的 Oracle 11g 映像檔，以及在 Linux 上安裝 Docker、建立 Oracle container 並用 sqlplus 連線，每個 &lt;code&gt;docker run&lt;/code&gt; 參數的意思都附上說明。&lt;/p&gt;</summary>
     
     
     
-    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
     
     
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    
+    <category term="Oracle" scheme="https://davidchenblog.com/tags/Oracle/"/>
     
   </entry>
   
@@ -411,32 +424,21 @@
   </entry>
   
   <entry>
-    <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
-    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
-    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
-    <published>2019-09-12T01:48:37.000Z</published>
+    <title>XSS 跨站腳本攻擊（Cross-Site Scripting）原理與防範</title>
+    <link href="https://davidchenblog.com/posts/434233c/"/>
+    <id>https://davidchenblog.com/posts/434233c/</id>
+    <published>2021-04-28T10:18:25.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;2026 年更新：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;CentOS 7 已在 2024 年 6 月 30 日停止支援（EOL），不再有安全性更新，官方套件庫也已移到 vault.centos.org，&lt;code&gt;yum&lt;/code&gt; 無法再正常安裝或更新套件。新機器建議改用 Rocky Linux 或 AlmaLinux 9（同樣是 RHEL 系，指令大多可照用，&lt;code&gt;yum&lt;/code&gt; 改成 &lt;code&gt;dnf&lt;/code&gt; 也可以）。&lt;/li&gt;
-&lt;li&gt;CentOS-Extras 內建的 Docker 是很舊的 1.13 版。現在建議依 Docker 官方文件加入 &lt;code&gt;download.docker.com&lt;/code&gt; 套件庫安裝 &lt;code&gt;docker-ce&lt;/code&gt;，或直接使用 Docker Hub 上官方的 &lt;code&gt;rabbitmq:management&lt;/code&gt; 映像檔，不必自己寫 Dockerfile。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;</summary>
+    <summary type="html">&lt;p&gt;XSS（跨站腳本攻擊）是滲透測試最常見的弱點之一：攻擊者把 JavaScript 塞進輸入欄位或網址參數，讓其他使用者的瀏覽器執行，藉此竊取 cookie 或冒用身分。這篇說明 XSS 的原理與常見攻擊手法，並示範用正規表示式過濾參數中 script、src、eval 等危險字串的做法。黑名單過濾容易被繞過，輸出到頁面時做 HTML 編碼（escape）才是最主要的防線。&lt;/p&gt;</summary>
     
     
     
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
     
     
-    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
     
   </entry>
   
