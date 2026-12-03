@@ -114,29 +114,6 @@
   </entry>
   
   <entry>
-    <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
-    <link href="https://davidchenblog.com/posts/8f28870d/"/>
-    <id>https://davidchenblog.com/posts/8f28870d/</id>
-    <published>2021-09-12T12:45:42.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;想讓 GitHub Pages 網站使用自己買的網域，可以把網域的 DNS 交給 Cloudflare 管理。這篇記錄完整流程：在 Cloudflare 新增網站、到網域商把 Name Server 改成 Cloudflare 提供的兩組、等待 DNS 生效、到 GitHub Pages 設定 Custom Domain，最後用 ping 和 dig 確認網域已指向正確位置。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
-    
-    <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
-    
-    <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
     <link href="https://davidchenblog.com/posts/75a2caa3/"/>
     <id>https://davidchenblog.com/posts/75a2caa3/</id>
@@ -156,6 +133,29 @@
     <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
     
     <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
+    <link href="https://davidchenblog.com/posts/8f28870d/"/>
+    <id>https://davidchenblog.com/posts/8f28870d/</id>
+    <published>2021-09-12T12:45:42.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;想讓 GitHub Pages 網站使用自己買的網域，可以把網域的 DNS 交給 Cloudflare 管理。這篇記錄完整流程：在 Cloudflare 新增網站、到網域商把 Name Server 改成 Cloudflare 提供的兩組、等待 DNS 生效、到 GitHub Pages 設定 Custom Domain，最後用 ping 和 dig 確認網域已指向正確位置。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+    <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
+    
+    <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
     
   </entry>
   
@@ -221,14 +221,14 @@
   </entry>
   
   <entry>
-    <title>Hexo 與 NexT 主題升級步驟</title>
-    <link href="https://davidchenblog.com/posts/458d88d0/"/>
-    <id>https://davidchenblog.com/posts/458d88d0/</id>
-    <published>2021-09-04T00:46:43.000Z</published>
+    <title>Hexo SEO 優化：用 abbrlink 縮短文章網址</title>
+    <link href="https://davidchenblog.com/posts/4bef04a0/"/>
+    <id>https://davidchenblog.com/posts/4bef04a0/</id>
+    <published>2021-09-08T06:11:06.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇記錄把 Hexo 與 NexT 主題升級到新版（當時是 Hexo 5.4.0、NexT 8.7.0）的步驟：重新 &lt;code&gt;hexo init&lt;/code&gt; 一個新資料夾、比對新舊 &lt;code&gt;_config.yml&lt;/code&gt; 移植設定、複製 &lt;code&gt;source&lt;/code&gt; 下的文章、安裝新版 NexT 並逐行比對主題設定，最後用 &lt;code&gt;hexo clean&lt;/code&gt;、&lt;code&gt;hexo g&lt;/code&gt;、&lt;code&gt;hexo s&lt;/code&gt; 確認。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇整理 Hexo 部落格基本的 SEO 設定：用 hexo-abbrlink 把文章網址改成短而固定的 posts&amp;#x2F;xxxx&amp;#x2F;、用 hexo-filter-nofollow 替外部連結加上 nofollow、撰寫 robots.txt、在文章模板加上 keywords 與 description，以及把網站提交到 Google Search Console。注意 robots.txt 不要擋 &amp;#x2F;js&amp;#x2F; 和 &amp;#x2F;css&amp;#x2F;，否則 Googlebot 無法正確顯示頁面，會被判定為行動裝置不友善。&lt;/p&gt;</summary>
     
     
     
@@ -240,14 +240,33 @@
   </entry>
   
   <entry>
-    <title>Hexo SEO 優化：用 abbrlink 縮短文章網址</title>
-    <link href="https://davidchenblog.com/posts/4bef04a0/"/>
-    <id>https://davidchenblog.com/posts/4bef04a0/</id>
-    <published>2021-09-08T06:11:06.000Z</published>
+    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
+    <link href="https://davidchenblog.com/posts/104776f5/"/>
+    <id>https://davidchenblog.com/posts/104776f5/</id>
+    <published>2024-02-22T00:08:34.000Z</published>
     <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇整理 Hexo 部落格基本的 SEO 設定：用 hexo-abbrlink 把文章網址改成短而固定的 posts&amp;#x2F;xxxx&amp;#x2F;、用 hexo-filter-nofollow 替外部連結加上 nofollow、撰寫 robots.txt、在文章模板加上 keywords 與 description，以及把網站提交到 Google Search Console。注意 robots.txt 不要擋 &amp;#x2F;js&amp;#x2F; 和 &amp;#x2F;css&amp;#x2F;，否則 Googlebot 無法正確顯示頁面，會被判定為行動裝置不友善。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hexo 與 NexT 主題升級步驟</title>
+    <link href="https://davidchenblog.com/posts/458d88d0/"/>
+    <id>https://davidchenblog.com/posts/458d88d0/</id>
+    <published>2021-09-04T00:46:43.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇記錄把 Hexo 與 NexT 主題升級到新版（當時是 Hexo 5.4.0、NexT 8.7.0）的步驟：重新 &lt;code&gt;hexo init&lt;/code&gt; 一個新資料夾、比對新舊 &lt;code&gt;_config.yml&lt;/code&gt; 移植設定、複製 &lt;code&gt;source&lt;/code&gt; 下的文章、安裝新版 NexT 並逐行比對主題設定，最後用 &lt;code&gt;hexo clean&lt;/code&gt;、&lt;code&gt;hexo g&lt;/code&gt;、&lt;code&gt;hexo s&lt;/code&gt; 確認。&lt;/p&gt;</summary>
     
     
     
@@ -280,44 +299,6 @@
   </entry>
   
   <entry>
-    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
-    <link href="https://davidchenblog.com/posts/104776f5/"/>
-    <id>https://davidchenblog.com/posts/104776f5/</id>
-    <published>2024-02-22T00:08:34.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>替 ForkJoinPool 的執行緒命名：自訂 ForkJoinWorkerThreadFactory</title>
-    <link href="https://davidchenblog.com/posts/3ae815c1/"/>
-    <id>https://davidchenblog.com/posts/3ae815c1/</id>
-    <published>2025-02-19T01:30:25.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;ForkJoinPool 預設的執行緒名稱是 ForkJoinPool-1-worker-1 這種格式，看 log 或 thread dump 時很難分辨是哪個功能的執行緒。這篇示範自訂一個 &lt;code&gt;ForkJoinWorkerThreadFactory&lt;/code&gt;，建立 ForkJoinPool 時傳進去，就能替執行緒加上自己的前綴名稱。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Linux 安裝 Podman 與基本指令</title>
     <link href="https://davidchenblog.com/posts/4d3c1cad/"/>
     <id>https://davidchenblog.com/posts/4d3c1cad/</id>
@@ -345,6 +326,25 @@
   </entry>
   
   <entry>
+    <title>替 ForkJoinPool 的執行緒命名：自訂 ForkJoinWorkerThreadFactory</title>
+    <link href="https://davidchenblog.com/posts/3ae815c1/"/>
+    <id>https://davidchenblog.com/posts/3ae815c1/</id>
+    <published>2025-02-19T01:30:25.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;ForkJoinPool 預設的執行緒名稱是 ForkJoinPool-1-worker-1 這種格式，看 log 或 thread dump 時很難分辨是哪個功能的執行緒。這篇示範自訂一個 &lt;code&gt;ForkJoinWorkerThreadFactory&lt;/code&gt;，建立 ForkJoinPool 時傳進去，就能替執行緒加上自己的前綴名稱。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+  </entry>
+  
+  <entry>
     <title>替 ThreadPoolExecutor 的執行緒命名：自訂 ThreadFactory</title>
     <link href="https://davidchenblog.com/posts/bcc246aa/"/>
     <id>https://davidchenblog.com/posts/bcc246aa/</id>
@@ -364,25 +364,6 @@
   </entry>
   
   <entry>
-    <title>Nginx 設定 CORS 允許多個網域：動態設定 Access-Control-Allow-Origin</title>
-    <link href="https://davidchenblog.com/posts/e81a62cc/"/>
-    <id>https://davidchenblog.com/posts/e81a62cc/</id>
-    <published>2024-11-26T22:57:33.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Nginx 的 &lt;code&gt;Access-Control-Allow-Origin&lt;/code&gt; 只能填一個網域，也不能寫多行 &lt;code&gt;add_header&lt;/code&gt;。要讓多個子網域都能跨域存取，可以用 &lt;code&gt;if&lt;/code&gt; 比對 &lt;code&gt;$http_host&lt;/code&gt; 或 &lt;code&gt;$http_referer&lt;/code&gt;，把符合的網域存到變數，再用 &lt;code&gt;add_header&lt;/code&gt; 回傳。這篇記錄這個設定方式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Nginx" scheme="https://davidchenblog.com/categories/Nginx/"/>
-    
-    
-    <category term="Nginx" scheme="https://davidchenblog.com/tags/Nginx/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Jackson InvalidDefinitionException: Java 8 optional type not supported by default 的解法</title>
     <link href="https://davidchenblog.com/posts/51750459/"/>
     <id>https://davidchenblog.com/posts/51750459/</id>
@@ -398,6 +379,25 @@
     
     
     <category term="JSON" scheme="https://davidchenblog.com/tags/JSON/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Nginx 設定 CORS 允許多個網域：動態設定 Access-Control-Allow-Origin</title>
+    <link href="https://davidchenblog.com/posts/e81a62cc/"/>
+    <id>https://davidchenblog.com/posts/e81a62cc/</id>
+    <published>2024-11-26T22:57:33.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Nginx 的 &lt;code&gt;Access-Control-Allow-Origin&lt;/code&gt; 只能填一個網域，也不能寫多行 &lt;code&gt;add_header&lt;/code&gt;。要讓多個子網域都能跨域存取，可以用 &lt;code&gt;if&lt;/code&gt; 比對 &lt;code&gt;$http_host&lt;/code&gt; 或 &lt;code&gt;$http_referer&lt;/code&gt;，把符合的網域存到變數，再用 &lt;code&gt;add_header&lt;/code&gt; 回傳。這篇記錄這個設定方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Nginx" scheme="https://davidchenblog.com/categories/Nginx/"/>
+    
+    
+    <category term="Nginx" scheme="https://davidchenblog.com/tags/Nginx/"/>
     
   </entry>
   
