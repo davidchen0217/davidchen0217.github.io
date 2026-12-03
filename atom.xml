@@ -17,25 +17,6 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>HTTP Cache-Control 說明：no-cache 與 max-age 的差別</title>
-    <link href="https://davidchenblog.com/posts/1bdfcea4/"/>
-    <id>https://davidchenblog.com/posts/1bdfcea4/</id>
-    <published>2024-09-13T21:40:21.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;no-cache：這個 response 是不是一定得確認用的是最新版&lt;br&gt;是： Cache-Control: no-cache&lt;br&gt;不是： Cache-Control: max-age&amp;#x3D;3600&lt;br&gt;no-cache 指的是「要快取」，但每次在使用 cache 前，都要先向伺服器檢查（revalidate）。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="HTTP" scheme="https://davidchenblog.com/categories/HTTP/"/>
-    
-    
-    <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Java Map put() 與 putIfAbsent() 的差異：key 已存在時會不會覆蓋</title>
     <link href="https://davidchenblog.com/posts/a6160cf3/"/>
     <id>https://davidchenblog.com/posts/a6160cf3/</id>
@@ -53,6 +34,25 @@
     <category term="Collection" scheme="https://davidchenblog.com/tags/Collection/"/>
     
     <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>HTTP Cache-Control 說明：no-cache 與 max-age 的差別</title>
+    <link href="https://davidchenblog.com/posts/1bdfcea4/"/>
+    <id>https://davidchenblog.com/posts/1bdfcea4/</id>
+    <published>2024-09-13T21:40:21.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;no-cache：這個 response 是不是一定得確認用的是最新版&lt;br&gt;是： Cache-Control: no-cache&lt;br&gt;不是： Cache-Control: max-age&amp;#x3D;3600&lt;br&gt;no-cache 指的是「要快取」，但每次在使用 cache 前，都要先向伺服器檢查（revalidate）。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/categories/HTTP/"/>
+    
+    
+    <category term="HTTP" scheme="https://davidchenblog.com/tags/HTTP/"/>
     
   </entry>
   
@@ -114,29 +114,6 @@
   </entry>
   
   <entry>
-    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
-    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
-    <id>https://davidchenblog.com/posts/75a2caa3/</id>
-    <published>2023-12-05T07:57:13.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
-    
-    
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
     <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
     <link href="https://davidchenblog.com/posts/8f28870d/"/>
     <id>https://davidchenblog.com/posts/8f28870d/</id>
@@ -156,6 +133,29 @@
     <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
     
     <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
+    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
+    <id>https://davidchenblog.com/posts/75a2caa3/</id>
+    <published>2023-12-05T07:57:13.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
     
   </entry>
   
@@ -240,25 +240,6 @@
   </entry>
   
   <entry>
-    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
-    <link href="https://davidchenblog.com/posts/104776f5/"/>
-    <id>https://davidchenblog.com/posts/104776f5/</id>
-    <published>2024-02-22T00:08:34.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Hexo 與 NexT 主題升級步驟</title>
     <link href="https://davidchenblog.com/posts/458d88d0/"/>
     <id>https://davidchenblog.com/posts/458d88d0/</id>
@@ -295,6 +276,25 @@
     <category term="GoogleAdsense" scheme="https://davidchenblog.com/tags/GoogleAdsense/"/>
     
     <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>查詢 Docker Hub pull 次數限制剩餘額度（RateLimit-Remaining）</title>
+    <link href="https://davidchenblog.com/posts/104776f5/"/>
+    <id>https://davidchenblog.com/posts/104776f5/</id>
+    <published>2024-02-22T00:08:34.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Docker Hub 對匿名和免費帳號的 image pull 有次數限制，超過後 docker pull 會出現 toomanyrequests 錯誤。這篇記錄查詢剩餘額度的方法：先安裝 jq，再用 curl 取得 token，對 registry 送出 HEAD 請求，從回應標頭的 RateLimit-Limit 與 RateLimit-Remaining 看出 6 小時內的總額度和剩餘次數。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
+    
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
     
   </entry>
   
@@ -364,25 +364,6 @@
   </entry>
   
   <entry>
-    <title>Jackson InvalidDefinitionException: Java 8 optional type not supported by default 的解法</title>
-    <link href="https://davidchenblog.com/posts/51750459/"/>
-    <id>https://davidchenblog.com/posts/51750459/</id>
-    <published>2024-05-22T00:21:12.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;使用com.fasterxml.jackson.databind轉換java8 Optional class to Json時會發生&lt;br&gt;com.fasterxml.jackson.databind.exc.Invalid Definition Exception&lt;br&gt;Java 8 optional type not supported by default add Module com fasterxml jackson&lt;br&gt; datatype jackson-datatype-jdk8 to enable handling&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="JSON" scheme="https://davidchenblog.com/tags/JSON/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Nginx 設定 CORS 允許多個網域：動態設定 Access-Control-Allow-Origin</title>
     <link href="https://davidchenblog.com/posts/e81a62cc/"/>
     <id>https://davidchenblog.com/posts/e81a62cc/</id>
@@ -398,6 +379,25 @@
     
     
     <category term="Nginx" scheme="https://davidchenblog.com/tags/Nginx/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Jackson InvalidDefinitionException: Java 8 optional type not supported by default 的解法</title>
+    <link href="https://davidchenblog.com/posts/51750459/"/>
+    <id>https://davidchenblog.com/posts/51750459/</id>
+    <published>2024-05-22T00:21:12.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;使用com.fasterxml.jackson.databind轉換java8 Optional class to Json時會發生&lt;br&gt;com.fasterxml.jackson.databind.exc.Invalid Definition Exception&lt;br&gt;Java 8 optional type not supported by default add Module com fasterxml jackson&lt;br&gt; datatype jackson-datatype-jdk8 to enable handling&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="JSON" scheme="https://davidchenblog.com/tags/JSON/"/>
     
   </entry>
   
