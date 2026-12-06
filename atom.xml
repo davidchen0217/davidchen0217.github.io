@@ -17,6 +17,25 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
+    <link href="https://davidchenblog.com/posts/705e511f/"/>
+    <id>https://davidchenblog.com/posts/705e511f/</id>
+    <published>2023-09-07T04:44:24.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 &lt;code&gt;hexo deploy&lt;/code&gt; 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    
+    
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
     <link href="https://davidchenblog.com/posts/5013858/"/>
     <id>https://davidchenblog.com/posts/5013858/</id>
@@ -32,44 +51,6 @@
     
     
     <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
-    <link href="https://davidchenblog.com/posts/bc378a47/"/>
-    <id>https://davidchenblog.com/posts/bc378a47/</id>
-    <published>2020-09-17T09:40:27.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
     
   </entry>
   
@@ -95,6 +76,65 @@
   </entry>
   
   <entry>
+    <title>抽象類別與介面的差異與使用時機（Abstract Class vs Interface）</title>
+    <link href="https://davidchenblog.com/posts/f63b504a/"/>
+    <id>https://davidchenblog.com/posts/f63b504a/</id>
+    <published>2020-03-20T03:32:50.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;抽象類別（abstract class）和介面（interface）都能定義子類別要實作的方法，但能力不同：抽象類別可以有方法實作與欄位、只能單一繼承；介面只宣告方法、可以實作多個。這篇用比較表整理兩者差異，並用「is a 用繼承、has a 用介面」說明什麼情況該選哪一個。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    
+    
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
+    <link href="https://davidchenblog.com/posts/bc378a47/"/>
+    <id>https://davidchenblog.com/posts/bc378a47/</id>
+    <published>2020-09-17T09:40:27.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Apache Kafka核心概念</title>
+    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
+    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
+    <published>2020-08-07T06:16:57.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    
+    
+    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Apache Kafka Java 範例：用 kafka-clients 撰寫 Producer 與 Consumer</title>
     <link href="https://davidchenblog.com/posts/712577f8/"/>
     <id>https://davidchenblog.com/posts/712577f8/</id>
@@ -114,23 +154,21 @@
   </entry>
   
   <entry>
-    <title>抽象類別與介面的差異與使用時機（Abstract Class vs Interface）</title>
-    <link href="https://davidchenblog.com/posts/f63b504a/"/>
-    <id>https://davidchenblog.com/posts/f63b504a/</id>
-    <published>2020-03-20T03:32:50.000Z</published>
+    <title>用 Bandicut 把 MP4 影片平均分割成多段</title>
+    <link href="https://davidchenblog.com/posts/d92e977c/"/>
+    <id>https://davidchenblog.com/posts/d92e977c/</id>
+    <published>2020-06-17T04:43:09.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;抽象類別（abstract class）和介面（interface）都能定義子類別要實作的方法，但能力不同：抽象類別可以有方法實作與欄位、只能單一繼承；介面只宣告方法、可以實作多個。這篇用比較表整理兩者差異，並用「is a 用繼承、has a 用介面」說明什麼情況該選哪一個。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;想把一部 MP4 影片切成好幾段，但不想自己計算每段要幾秒時，可以用 Bandicut。它可以直接指定要把影片平均分割成幾部，不用手動算時間。這篇記錄 Bandicut 免費版的下載位置，以及用「分割」功能切影片的步驟。&lt;/p&gt;</summary>
     
     
     
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
     
     
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
     
   </entry>
   
@@ -211,6 +249,50 @@
   </entry>
   
   <entry>
+    <title>C# 呼叫 ffmpeg 把 RTMP／RTSP 串流錄成 MP4</title>
+    <link href="https://davidchenblog.com/posts/eed3dc0a/"/>
+    <id>https://davidchenblog.com/posts/eed3dc0a/</id>
+    <published>2020-02-11T03:50:47.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;ffmpeg 是處理影音串流與轉檔的命令列工具，可以接收 RTMP 或 RTSP 串流並存成檔案。這篇示範在 C# 用 Process 啟動外部的 ffmpeg.exe，帶入參數把 RTMP 與 RTSP 串流錄製成 MP4 檔案，包含建立輸出目錄、組合指令參數，以及停止錄影的方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    
+    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CentOS 7 手動安裝 JDK 與 Tomcat：用符號連結管理版本</title>
+    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
+    <id>https://davidchenblog.com/posts/8974fa5e/</id>
+    <published>2019-09-12T02:27:17.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    
+    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
     <link href="https://davidchenblog.com/posts/75a2caa3/"/>
     <id>https://davidchenblog.com/posts/75a2caa3/</id>
@@ -225,34 +307,55 @@
     <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
     
     
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
     <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
     
     <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
     
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
   </entry>
   
   <entry>
-    <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
-    <link href="https://davidchenblog.com/posts/8f28870d/"/>
-    <id>https://davidchenblog.com/posts/8f28870d/</id>
-    <published>2021-09-12T12:45:42.000Z</published>
+    <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
+    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
+    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
+    <published>2019-09-12T01:48:37.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;想讓 GitHub Pages 網站使用自己買的網域，可以把網域的 DNS 交給 Cloudflare 管理。這篇記錄完整流程：在 Cloudflare 新增網站、到網域商把 Name Server 改成 Cloudflare 提供的兩組、等待 DNS 生效、到 GitHub Pages 設定 Custom Domain，最後用 ping 和 dig 確認網域已指向正確位置。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;</summary>
     
     
     
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CentOS 7 關閉 SELinux：暫時停用與永久關閉的設定</title>
+    <link href="https://davidchenblog.com/posts/ea36c705/"/>
+    <id>https://davidchenblog.com/posts/ea36c705/</id>
+    <published>2019-09-12T02:09:38.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 Linux 進行軟體安裝時，幾乎都會關閉 SELinux。SELinux（Security-Enhanced Linux）是為了避免使用者資源的誤用，在進行程序、檔案等細部權限設定依據的一個核心模組！遵從最小權限理念，預設情況下所有程序都是被拒絕的。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
     
     
     <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
     
-    <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
-    
-    <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
     
   </entry>
   
@@ -265,25 +368,6 @@
     
     
     <summary type="html">&lt;p&gt;這篇整理註冊 AWS 帳號的完整流程：填寫帳號資訊、加入付款方式、電話驗證身分、選擇 Support Plan，以及最重要的一步：&lt;strong&gt;設定免費額度告警和 CloudWatch 帳單告警&lt;/strong&gt;，避免不小心開了資源忘記關，月底收到大額帳單。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Developing on AWS 課程筆記：IAM、S3、DynamoDB、Lambda、API Gateway 與微服務架構</title>
-    <link href="https://davidchenblog.com/posts/594e1763/"/>
-    <id>https://davidchenblog.com/posts/594e1763/</id>
-    <published>2022-10-11T02:12:44.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是我上 AWS 官方「Developing on AWS」三天課程的筆記整理：第一天是 SDK &amp;#x2F; CLI、IAM 權限與 S3；第二天是 DynamoDB（含 RCU 計算）、Lambda 與 API Gateway；第三天是微服務拆分、Cognito 驗證、Step Functions 與可觀測性。課堂上講到的重點和考試常考的觀念都整理在這裡。&lt;/p&gt;</summary>
     
     
     
@@ -314,101 +398,21 @@
   </entry>
   
   <entry>
-    <title>Eclipse 編輯區的垂直紅線（Print Margin）怎麼關掉</title>
-    <link href="https://davidchenblog.com/posts/951956cc/"/>
-    <id>https://davidchenblog.com/posts/951956cc/</id>
-    <published>2021-09-22T02:55:27.000Z</published>
+    <title>Developing on AWS 課程筆記：IAM、S3、DynamoDB、Lambda、API Gateway 與微服務架構</title>
+    <link href="https://davidchenblog.com/posts/594e1763/"/>
+    <id>https://davidchenblog.com/posts/594e1763/</id>
+    <published>2022-10-11T02:12:44.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;新版 Eclipse 的程式編輯區中間會出現一條垂直的紅線，這是標示每行字元上限的 print margin，不是錯誤。如果覺得礙眼，可以在 Preferences 的 Text Editors 設定裡把它關掉。這篇記錄設定路徑。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇是我上 AWS 官方「Developing on AWS」三天課程的筆記整理：第一天是 SDK &amp;#x2F; CLI、IAM 權限與 S3；第二天是 DynamoDB（含 RCU 計算）、Lambda 與 API Gateway；第三天是微服務拆分、Cognito 驗證、Step Functions 與可觀測性。課堂上講到的重點和考試常考的觀念都整理在這裡。&lt;/p&gt;</summary>
     
     
     
-    <category term="Eclipse" scheme="https://davidchenblog.com/categories/Eclipse/"/>
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
     
     
-    <category term="Eclipse" scheme="https://davidchenblog.com/tags/Eclipse/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Maven 錯誤 Error injecting: org.apache.maven.plugin.war.WarMojo（JDK 17 需升級 maven-war-plugin）</title>
-    <link href="https://davidchenblog.com/posts/15d0a37f/"/>
-    <id>https://davidchenblog.com/posts/15d0a37f/</id>
-    <published>2022-11-10T05:18:12.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;專案改用較新的 JDK（例如 JDK 17）後執行 mvn package，出現「Error injecting: org.apache.maven.plugin.war.WarMojo」與「Cannot access defaults field of Properties」。原因是 Maven 預設綁定的 maven-war-plugin 2.2 太舊，不相容新版 JDK。這篇記錄在 pom.xml 明確指定 maven-war-plugin 3.2.2 以上版本的解法。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Maven" scheme="https://davidchenblog.com/categories/Maven/"/>
-    
-    
-    <category term="Maven" scheme="https://davidchenblog.com/tags/Maven/"/>
-    
-    <category term="Apache" scheme="https://davidchenblog.com/tags/Apache/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Java ForkJoinPool 使用範例</title>
-    <link href="https://davidchenblog.com/posts/268c70d8/"/>
-    <id>https://davidchenblog.com/posts/268c70d8/</id>
-    <published>2020-08-05T01:43:29.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;接續上一篇 ForkJoinPool 的介紹，這篇用 IntStream 的 parallel stream 示範三種用法：把平行運算丟進自訂大小的 ForkJoinPool，避免佔用全域共用的 commonPool；直接使用預設的共用 pool；以及只執行、不收集結果的寫法。每個範例都印出實際使用了哪些執行緒，方便觀察差別。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GitHub Pages 設定自訂網域（Custom Domain）</title>
-    <link href="https://davidchenblog.com/posts/76881ca3/"/>
-    <id>https://davidchenblog.com/posts/76881ca3/</id>
-    <published>2021-09-10T03:26:51.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;GitHub Pages 預設網址是 帳號.github.io，想改用自己的網域要做三件事：在網站原始碼放 CNAME 檔、在 GitHub 的 Pages 設定填入 Custom domain，以及在網域商把 A 紀錄指到 GitHub Pages 的四個 IP、把 www 設成 CNAME。這篇記錄完整步驟，以及開啟 Enforce HTTPS 和確認設定生效的方式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Docker 啟動失敗：Error starting userland proxy: listen tcp4 bind: address already in use</title>
-    <link href="https://davidchenblog.com/posts/2df76b3b/"/>
-    <id>https://davidchenblog.com/posts/2df76b3b/</id>
-    <published>2023-04-17T02:29:29.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;啟動 Docker 容器時出現 &lt;code&gt;Error starting userland proxy: listen tcp4 0.0.0.0:47100: bind: address already in use&lt;/code&gt;，代表容器要對應的主機連接埠已經被其他程式佔用。這篇記錄錯誤訊息，以及用 &lt;code&gt;netstat -nlp&lt;/code&gt; 找出佔用連接埠的程式的方法。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
-    
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-    <category term="Network" scheme="https://davidchenblog.com/tags/Network/"/>
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
     
   </entry>
   
