@@ -17,77 +17,155 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
+    <title>Google Antigravity Lab體驗</title>
+    <link href="https://davidchenblog.com/posts/4d96ce42/"/>
+    <id>https://davidchenblog.com/posts/4d96ce42/</id>
+    <published>2026-11-25T04:00:55.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這次參加 Build with Gemini 活動，在 Hands on Lab 裡體驗了 Google Antigravity：在雲端開發環境裡直接用 Gemini AI 產生自己的專案，再搭配 Cloud Run 部署上線。整個過程幾乎不用自己寫程式，非工程師也能把想法快速做成產品雛形。這篇記錄使用心得。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AI" scheme="https://davidchenblog.com/categories/AI/"/>
+    
+    
+    <category term="AI" scheme="https://davidchenblog.com/tags/AI/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>PIT 突變測試（Mutation Testing）：檢查單元測試抓不抓得到錯誤</title>
+    <link href="https://davidchenblog.com/posts/217374a7/"/>
+    <id>https://davidchenblog.com/posts/217374a7/</id>
+    <published>2026-11-05T02:51:21.000Z</published>
+    <updated>2026-12-05T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;一般單元測試看的是「程式碼有沒有被測試跑到」，PIT 看的是「程式碼寫錯時，測試抓不抓得到」。這篇說明突變測試的原理：自動把程式改壞（mutant）再跑一次測試，並用一個邊界值的例子，說明為什麼覆蓋率 100% 的測試仍可能漏掉錯誤。&lt;/p&gt;</summary>
     
     
     
     <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
+    <category term="Test" scheme="https://davidchenblog.com/tags/Test/"/>
     
   </entry>
   
   <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
+    <title>回顧2026/07 to 2026/10</title>
+    <link href="https://davidchenblog.com/posts/480e8855/"/>
+    <id>https://davidchenblog.com/posts/480e8855/</id>
+    <published>2026-11-03T05:51:31.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;用 &lt;code&gt;hexo deploy&lt;/code&gt; 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;剛學習 Claude Code 時，不知道它的能力到底在哪裡，但經過多個版本的迭代後，發現他寫程式的能力是遠大於目前工程師的能力只是需要有經驗的資深工程師知道方向怎麼做，並告訴它 How To Do 它會回饋給你它覺得最好的解決方案並實際產出相對應的程式碼。&lt;/p&gt;</summary>
     
     
     
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    <category term="AI" scheme="https://davidchenblog.com/categories/AI/"/>
     
     
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    <category term="AI" scheme="https://davidchenblog.com/tags/AI/"/>
     
   </entry>
   
   <entry>
-    <title>抽象類別與介面的差異與使用時機（Abstract Class vs Interface）</title>
-    <link href="https://davidchenblog.com/posts/f63b504a/"/>
-    <id>https://davidchenblog.com/posts/f63b504a/</id>
-    <published>2020-03-20T03:32:50.000Z</published>
+    <title>為什麼不建議用 Optional 當方法參數（Java Optional）</title>
+    <link href="https://davidchenblog.com/posts/91e59c70/"/>
+    <id>https://davidchenblog.com/posts/91e59c70/</id>
+    <published>2025-10-09T07:13:18.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;抽象類別（abstract class）和介面（interface）都能定義子類別要實作的方法，但能力不同：抽象類別可以有方法實作與欄位、只能單一繼承；介面只宣告方法、可以實作多個。這篇用比較表整理兩者差異，並用「is a 用繼承、has a 用介面」說明什麼情況該選哪一個。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;不建議用 Optional 作為方法參數，是因為 Java 官方設計理念和主流最佳實踐強調 Optional 主要用於「回傳值」型別，作為方法參數會產生語意混淆、不易維護且降低 API 可用性。&lt;/p&gt;</summary>
     
     
     
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    <category term="Optional" scheme="https://davidchenblog.com/tags/Optional/"/>
     
   </entry>
   
   <entry>
-    <title>Apache Kafka Java 範例：用 kafka-clients 撰寫 Producer 與 Consumer</title>
-    <link href="https://davidchenblog.com/posts/712577f8/"/>
-    <id>https://davidchenblog.com/posts/712577f8/</id>
-    <published>2020-09-29T03:43:42.000Z</published>
+    <title>Tomcat maxKeepAliveRequests 參數說明</title>
+    <link href="https://davidchenblog.com/posts/5122429e/"/>
+    <id>https://davidchenblog.com/posts/5122429e/</id>
+    <published>2025-09-11T03:36:59.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;用 Java 操作 Kafka 只需要官方的 kafka-clients 套件。這篇記錄 Maven 相依設定，以及 Producer 與 Consumer 的完整範例：設定 bootstrap servers 與序列化方式、送出訊息並用 callback 確認結果，再用 Consumer 訂閱 topic 持續讀取訊息。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;maxKeepAliveRequests 是 HTTP 伺服器的設定，表示一個長連線（keep-alive 連線）在關閉前最多能處理的請求數量。當數量到達設定值時，伺服器會在回應中送出 &lt;code&gt;Connection: close&lt;/code&gt; 標頭，通知客戶端關閉連線。&lt;/p&gt;</summary>
     
     
     
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
+    
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Tomcat setenv.sh 設定 ulimit -n：調高最大開檔數</title>
+    <link href="https://davidchenblog.com/posts/8a5d3045/"/>
+    <id>https://davidchenblog.com/posts/8a5d3045/</id>
+    <published>2025-09-11T03:22:05.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;指令或設定 “setenv.sh ulimit -n 30000” 是在 Linux 系統中設定當前 shell 或進程所能打開的最大文件數（file descriptors）為 30000。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
+    
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    
+    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Maven 錯誤 Blocked mirror for repositories: maven-default-http-blocker 的解法</title>
+    <link href="https://davidchenblog.com/posts/a99fb00f/"/>
+    <id>https://davidchenblog.com/posts/a99fb00f/</id>
+    <published>2025-09-09T03:13:29.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Maven 出現錯誤 &lt;code&gt;Blocked mirror for repositories: maven-default-http-blocker (http://0.0.0.0/)&lt;/code&gt;，原因是 Maven 3.8.1 開始預設禁止從 HTTP（非 HTTPS）的遠端倉庫下載依賴，以防止中間人攻擊（MITM）。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Maven" scheme="https://davidchenblog.com/categories/Maven/"/>
+    
+    
+    <category term="Maven" scheme="https://davidchenblog.com/tags/Maven/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Java LockSupport.parkNanos()：精確暫停執行緒與重試機制</title>
+    <link href="https://davidchenblog.com/posts/e981fef/"/>
+    <id>https://davidchenblog.com/posts/e981fef/</id>
+    <published>2025-09-03T23:05:26.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;&lt;code&gt;LockSupport.parkNanos()&lt;/code&gt; 可以讓目前的執行緒暫停指定的奈秒數，比 &lt;code&gt;Thread.sleep()&lt;/code&gt; 更精確，常用在重試機制裡等待一段時間再重試。這篇分析一行實際的 parkNanos 程式碼，說明它的執行步驟、和 Thread.sleep 的差別、常見應用範例，以及原始寫法裡的邏輯問題與改良版本。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
     <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
@@ -95,334 +173,230 @@
   </entry>
   
   <entry>
-    <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
-    <link href="https://davidchenblog.com/posts/e8a1396b/"/>
-    <id>https://davidchenblog.com/posts/e8a1396b/</id>
-    <published>2021-12-13T05:30:46.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <title>IntelliJ 警告 Can be replaced with &#39;Collectors.joining&#39;：改用 Collectors.joining 串接字串</title>
+    <link href="https://davidchenblog.com/posts/9d12eea8/"/>
+    <id>https://davidchenblog.com/posts/9d12eea8/</id>
+    <published>2025-09-03T07:17:35.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;用 Redisson 執行 Lua Script 時出現「RedisException: ERR Error running script … redis() command arguments must be strings or integers」。追查後發現是呼叫 script 時傳入的參數數量不足，Lua 裡讀到的 ARGV 是 nil，傳給 Redis 指令就報錯。這篇對照錯誤與正確的呼叫方式，說明 KEYS 與 ARGV 參數要和 script 內的使用一一對應。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Can be replaced with ‘Collectors.joining’ 警告，代表你用 StringBuilder、reduce 或迴圈在 Stream 裡串接字串，其實一行 &lt;code&gt;Collectors.joining()&lt;/code&gt; 就能做到，還能指定分隔符號、前綴與後綴。這篇整理常見的改寫前後對照、各種實務範例，以及空值和空集合的處理方式。&lt;/p&gt;</summary>
     
     
     
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
-    <link href="https://davidchenblog.com/posts/bc378a47/"/>
-    <id>https://davidchenblog.com/posts/bc378a47/</id>
-    <published>2020-09-17T09:40:27.000Z</published>
+    <title>IntelliJ 警告 String concatenation as argument to StringBuilder append() call</title>
+    <link href="https://davidchenblog.com/posts/3e256bbc/"/>
+    <id>https://davidchenblog.com/posts/3e256bbc/</id>
+    <published>2025-09-03T07:09:49.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這個警告是在提醒你在 StringBuilder.append() 方法中使用了字串拼接，這會降低效能並且違背了使用 StringBuilder 的初衷。&lt;/p&gt;</summary>
     
     
     
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>Apache Kafka核心概念</title>
-    <link href="https://davidchenblog.com/posts/f8bd17dc/"/>
-    <id>https://davidchenblog.com/posts/f8bd17dc/</id>
-    <published>2020-08-07T06:16:57.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <title>IntelliJ 警告 Conditional break inside loop：迴圈中條件式 break 的改寫</title>
+    <link href="https://davidchenblog.com/posts/3155a68/"/>
+    <id>https://davidchenblog.com/posts/3155a68/</id>
+    <published>2025-09-03T05:34:47.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;剛接觸 Kafka 時，最容易卡住的是一堆名詞之間的關係。這篇用簡短的說明整理 Kafka 的核心概念：Topic 與 Partition 如何分散存放訊息、Producer 和 Consumer 的角色、Broker 與 Cluster 的分工、資料保留期限（Retention），以及跨資料中心複製用的 Multiple Clusters 與 MirrorMaker。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
-    
-    
-    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>用 Bandicut 把 MP4 影片平均分割成多段</title>
-    <link href="https://davidchenblog.com/posts/d92e977c/"/>
-    <id>https://davidchenblog.com/posts/d92e977c/</id>
-    <published>2020-06-17T04:43:09.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;想把一部 MP4 影片切成好幾段，但不想自己計算每段要幾秒時，可以用 Bandicut。它可以直接指定要把影片平均分割成幾部，不用手動算時間。這篇記錄 Bandicut 免費版的下載位置，以及用「分割」功能切影片的步驟。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Conditional break inside loop 警告，是提醒你迴圈裡的條件式 break 讓終止條件分散在迴圈內，程式不容易看懂。這篇說明這個警告的原因，以及改寫成 while 條件、Stream 的 findFirst、抽出方法等做法，最後也整理哪些情況保留 break 是合理的。&lt;/p&gt;</summary>
     
     
     
-    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>C# 用擴充方法（Extension Method）替 enum 加上方法</title>
-    <link href="https://davidchenblog.com/posts/9f330179/"/>
-    <id>https://davidchenblog.com/posts/9f330179/</id>
-    <published>2020-04-10T01:28:50.000Z</published>
+    <title>IntelliJ 警告 Excessive lambda usage：避免過度使用 Lambda</title>
+    <link href="https://davidchenblog.com/posts/1cad4cb6/"/>
+    <id>https://davidchenblog.com/posts/1cad4cb6/</id>
+    <published>2025-09-03T01:23:34.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Excessive lambda usage 警告，是提醒你 Lambda 用得太多或太複雜，讓程式變得難讀、難除錯，甚至影響效能。這篇整理常見的過度使用情況，例如簡單操作硬用 Lambda、Lambda 裡塞一大段邏輯、Stream 串太長，以及對應的改寫方式。&lt;/p&gt;</summary>
     
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>C# log4net 設定：依等級寫入不同 RollingFile 並顯示行號</title>
-    <link href="https://davidchenblog.com/posts/46ed40f7/"/>
-    <id>https://davidchenblog.com/posts/46ed40f7/</id>
-    <published>2020-04-15T03:46:22.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <title>IntelliJ 警告 &#39;default&#39; branch is unnecessary：switch 已涵蓋所有 enum</title>
+    <link href="https://davidchenblog.com/posts/45db987d/"/>
+    <id>https://davidchenblog.com/posts/45db987d/</id>
+    <published>2025-09-03T01:19:31.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇整理在 C# 專案使用 log4net 的完整設定：用 NuGet 安裝套件、撰寫 log4net.config 讓 DEBUG 到 FATAL 各等級寫到不同的 RollingFile、在程式啟動時載入設定，以及讓 ERROR 和 FATAL 的 log 顯示程式行號（部署時要一起放 .pdb 符號檔）。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
-    <link href="https://davidchenblog.com/posts/920425ad/"/>
-    <id>https://davidchenblog.com/posts/920425ad/</id>
-    <published>2021-04-28T02:46:13.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;資安滲透測試回報 Broken Authentication（失效的身分驗證）：管理後台用來源 IP 限制存取，但程式直接讀取 HTTP 標頭 X-Forwarded-For 判斷 IP，攻擊者只要自己加上 X-Forwarded-For: 127.0.0.1 就能繞過限制。這篇記錄案例與攻擊手法。根本的修正是只信任來自已知代理伺服器的 XFF 值，或直接使用連線的來源 IP；文中另外示範拒絕私有 IP 位址的檢查。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 ‘default’ branch is unnecessary 警告，代表 switch 已經涵蓋 enum 的所有值，default 分支永遠不會執行。這篇說明什麼情況會出現這個警告、拿掉 default 之後新增 enum 值時編譯器能幫你檢查的好處，以及哪些情況還是應該保留 default。&lt;/p&gt;</summary>
     
     
     
-    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>C# 呼叫 ffmpeg 把 RTMP／RTSP 串流錄成 MP4</title>
-    <link href="https://davidchenblog.com/posts/eed3dc0a/"/>
-    <id>https://davidchenblog.com/posts/eed3dc0a/</id>
-    <published>2020-02-11T03:50:47.000Z</published>
+    <title>IntelliJ 警告 Call to &#39;Thread.sleep()&#39; in a loop, probably busy-waiting：忙碌等待的改寫方式</title>
+    <link href="https://davidchenblog.com/posts/f9f09d34/"/>
+    <id>https://davidchenblog.com/posts/f9f09d34/</id>
+    <published>2025-09-03T01:08:57.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;ffmpeg 是處理影音串流與轉檔的命令列工具，可以接收 RTMP 或 RTSP 串流並存成檔案。這篇示範在 C# 用 Process 啟動外部的 ffmpeg.exe，帶入參數把 RTMP 與 RTSP 串流錄製成 MP4 檔案，包含建立輸出目錄、組合指令參數，以及停止錄影的方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Call to ‘Thread.sleep()’ in a loop, probably busy-waiting 警告，是提醒你在迴圈裡用 Thread.sleep() 輪詢條件，既浪費 CPU、反應也不即時。這篇說明忙碌等待的問題，以及改用 wait()／notify()、CountDownLatch、BlockingQueue、ScheduledExecutorService 的寫法。&lt;/p&gt;</summary>
     
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
-    
-    <category term="Video" scheme="https://davidchenblog.com/tags/Video/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>C# 用 PerformanceCounter 查詢 CPU 與記憶體使用率</title>
-    <link href="https://davidchenblog.com/posts/f4ee45d7/"/>
-    <id>https://davidchenblog.com/posts/f4ee45d7/</id>
-    <published>2020-08-18T07:41:00.000Z</published>
+    <title>IntelliJ 警告 Explicit type argument can be replaced with &lt;&gt;：Java 菱形運算子</title>
+    <link href="https://davidchenblog.com/posts/bb5114d1/"/>
+    <id>https://davidchenblog.com/posts/bb5114d1/</id>
+    <published>2025-08-28T08:42:55.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;要監控多台 Windows 電腦的 CPU 和記憶體使用率，又不想安裝額外的監控軟體時，可以用 .NET 內建的 PerformanceCounter 讀取系統效能計數器。這篇示範用 Processor 的 % Processor Time 取得 CPU 使用率、用 Memory 的 % Committed Bytes in Use 取得記憶體使用率，並每秒輸出一次。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Explicit type argument can be replaced with &amp;lt;&amp;gt; 警告，是提醒你 &lt;code&gt;new ArrayList&amp;lt;String&amp;gt;()&lt;/code&gt; 右邊的型別參數可以省略，改用 Java 7 開始支援的菱形運算子 &lt;code&gt;&amp;lt;&amp;gt;&lt;/code&gt;，讓編譯器自動推斷。這篇說明菱形運算子是什麼，以及它在簡潔、可維護性與降低出錯風險上的好處。&lt;/p&gt;</summary>
     
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>CentOS 7 手動安裝 JDK 與 Tomcat：用符號連結管理版本</title>
-    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
-    <id>https://davidchenblog.com/posts/8974fa5e/</id>
-    <published>2019-09-12T02:27:17.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <title>IntelliJ 警告 Lambda can be replaced with method reference：改用方法參考</title>
+    <link href="https://davidchenblog.com/posts/bc88eed1/"/>
+    <id>https://davidchenblog.com/posts/bc88eed1/</id>
+    <published>2025-08-28T07:28:33.000Z</published>
+    <updated>2026-12-05T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Lambda can be replaced with method reference 警告，代表這個 Lambda 只是單純呼叫一個方法，可以改寫成 &lt;code&gt;String::valueOf&lt;/code&gt;、&lt;code&gt;System.out::println&lt;/code&gt; 這種方法參考。這篇整理靜態方法、實例方法、建構子等四種方法參考的改寫範例，以及不適合改寫的情況。&lt;/p&gt;</summary>
     
     
     
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
-    
-    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>CentOS 7 關閉 SELinux：暫時停用與永久關閉的設定</title>
-    <link href="https://davidchenblog.com/posts/ea36c705/"/>
-    <id>https://davidchenblog.com/posts/ea36c705/</id>
-    <published>2019-09-12T02:09:38.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <title>serialVersionUID 使用 @Serial 註解</title>
+    <link href="https://davidchenblog.com/posts/8f272f0/"/>
+    <id>https://davidchenblog.com/posts/8f272f0/</id>
+    <published>2025-08-28T07:23:29.000Z</published>
+    <updated>2026-12-03T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 Linux 進行軟體安裝時，幾乎都會關閉 SELinux。SELinux（Security-Enhanced Linux）是為了避免使用者資源的誤用，在進行程序、檔案等細部權限設定依據的一個核心模組！遵從最小權限理念，預設情況下所有程序都是被拒絕的。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Java 14 新增了 &lt;code&gt;@Serial&lt;/code&gt; 註解，可以標在 serialVersionUID 以及 readObject、writeReplace 等序列化相關的欄位和方法上。編譯器和 IDE 會幫你檢查簽章有沒有寫錯，例如 serialVersionUID 宣告成 int。這篇比較傳統寫法和 @Serial 寫法，並整理所有可以使用的地方與遷移方式。&lt;/p&gt;</summary>
     
     
     
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>CentOS 7 初始設定清單：NTP 對時、時區、hostname、關閉 SSH root 登入與螢幕解析度</title>
-    <link href="https://davidchenblog.com/posts/a7ed551f/"/>
-    <id>https://davidchenblog.com/posts/a7ed551f/</id>
-    <published>2019-09-12T02:14:52.000Z</published>
+    <title>Java toArray(new T[0]) 與預先指定大小的效能比較</title>
+    <link href="https://davidchenblog.com/posts/30a226cb/"/>
+    <id>https://davidchenblog.com/posts/30a226cb/</id>
+    <published>2025-08-28T07:12:27.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;新裝好一台 CentOS 7 之後，我習慣先做這幾件事：設定 NTP 對時、確認時區、改 hostname、關閉 SSH 的 root 遠端登入；如果是有接螢幕的桌面環境，再用 &lt;code&gt;xrandr&lt;/code&gt; 設定解析度。這篇把每個步驟和指令整理在一起，當成新機器的初始設定清單。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;把 List 轉成陣列時，可以寫 &lt;code&gt;toArray(new T[list.size()])&lt;/code&gt; 預先指定大小，也可以寫 &lt;code&gt;toArray(new T[0])&lt;/code&gt; 傳空陣列。以前前者比較快，但在 Java 9 之後的 JVM 上，傳空陣列反而效能更好。這篇比較兩種寫法在不同 Java 版本的差異，原因分析，以及 IDE 和 SonarQube 建議的寫法。&lt;/p&gt;</summary>
     
     
     
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="NTP" scheme="https://davidchenblog.com/tags/NTP/"/>
-    
-    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
-    
-    <category term="SSH" scheme="https://davidchenblog.com/tags/SSH/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>查詢 CentOS 版本與 CPU 核心數的指令（/etc/redhat-release、lscpu）</title>
-    <link href="https://davidchenblog.com/posts/dbc5f142/"/>
-    <id>https://davidchenblog.com/posts/dbc5f142/</id>
-    <published>2022-01-28T07:43:54.000Z</published>
+    <title>Java 判斷集合是否為空：isEmpty() 與 size() == 0 的比較</title>
+    <link href="https://davidchenblog.com/posts/e0f7f32f/"/>
+    <id>https://davidchenblog.com/posts/e0f7f32f/</id>
+    <published>2025-08-28T06:40:09.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;登入一台 CentOS 主機後，常需要先確認系統版本和 CPU 核心數，才能決定要安裝哪個版本的套件或調整服務參數。這篇記錄兩個最快的指令：用 &lt;code&gt;cat /etc/redhat-release&lt;/code&gt; 查 CentOS 版本，用 lscpu 查 CPU 型號與核心數。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;判斷集合是否為空時，&lt;code&gt;isEmpty()&lt;/code&gt; 和 &lt;code&gt;size() == 0&lt;/code&gt; 在 ArrayList、LinkedList 上的效能幾乎相同，但 &lt;code&gt;isEmpty()&lt;/code&gt; 語意更清楚，有些集合的實作也更有效率。結論是優先使用 &lt;code&gt;isEmpty()&lt;/code&gt;。這篇從效能、可讀性、維護性與空指標安全性比較兩者。&lt;/p&gt;</summary>
     
     
     
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
   <entry>
-    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
-    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
-    <id>https://davidchenblog.com/posts/75a2caa3/</id>
-    <published>2023-12-05T07:57:13.000Z</published>
+    <title>Java final 關鍵字用法：修飾變數、方法與類別</title>
+    <link href="https://davidchenblog.com/posts/ede714fd/"/>
+    <id>https://davidchenblog.com/posts/ede714fd/</id>
+    <published>2025-08-28T06:23:52.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;final 是 Java 用來限制修改的關鍵字，放在不同位置意義不同：變數不能重新賦值、方法不能被覆寫、類別不能被繼承。這篇用範例整理 final 的各種用法、常見模式（常數、不可變物件、Lambda 的 effectively final），以及什麼時候該加上 final。&lt;/p&gt;</summary>
     
     
     
-    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
     
     
-    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
-    
-    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
-    
-    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>CentOS 7 用 Docker 架設 RabbitMQ：Dockerfile、固定 IP 與管理介面</title>
-    <link href="https://davidchenblog.com/posts/27b5d2f3/"/>
-    <id>https://davidchenblog.com/posts/27b5d2f3/</id>
-    <published>2019-09-12T01:48:37.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇記錄在 CentOS 7 上用 Docker 架設 RabbitMQ 的完整步驟：從 CentOS-Extras 安裝 Docker 並設為開機啟動、準備 Dockerfile 與啟動腳本、build 映像檔，到用固定 IP 與 4369、5672、15672、25672 等連接埠執行容器，最後連到管理介面確認安裝成功。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="MessageQueue" scheme="https://davidchenblog.com/tags/MessageQueue/"/>
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
-    <link href="https://davidchenblog.com/posts/8f28870d/"/>
-    <id>https://davidchenblog.com/posts/8f28870d/</id>
-    <published>2021-09-12T12:45:42.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;想讓 GitHub Pages 網站使用自己買的網域，可以把網域的 DNS 交給 Cloudflare 管理。這篇記錄完整流程：在 Cloudflare 新增網站、到網域商把 Name Server 改成 Cloudflare 提供的兩組、等待 DNS 生效、到 GitHub Pages 設定 Custom Domain，最後用 ping 和 dig 確認網域已指向正確位置。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
-    
-    <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
-    
-    <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
