@@ -90,28 +90,9 @@
     <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/categories/ObjectOrientedProgramming/"/>
     
     
-    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
-    
     <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
     
-  </entry>
-  
-  <entry>
-    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
-    <link href="https://davidchenblog.com/posts/bc378a47/"/>
-    <id>https://davidchenblog.com/posts/bc378a47/</id>
-    <published>2020-09-17T09:40:27.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
     
   </entry>
   
@@ -150,6 +131,25 @@
     
     
     <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
+    <link href="https://davidchenblog.com/posts/bc378a47/"/>
+    <id>https://davidchenblog.com/posts/bc378a47/</id>
+    <published>2020-09-17T09:40:27.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
     
   </entry>
   
@@ -270,29 +270,6 @@
   </entry>
   
   <entry>
-    <title>CentOS 7 手動安裝 JDK 與 Tomcat：用符號連結管理版本</title>
-    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
-    <id>https://davidchenblog.com/posts/8974fa5e/</id>
-    <published>2019-09-12T02:27:17.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
-    
-    
-    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
-    
-    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
-    
-    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
     <link href="https://davidchenblog.com/posts/75a2caa3/"/>
     <id>https://davidchenblog.com/posts/75a2caa3/</id>
@@ -360,6 +337,52 @@
   </entry>
   
   <entry>
+    <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
+    <link href="https://davidchenblog.com/posts/8f28870d/"/>
+    <id>https://davidchenblog.com/posts/8f28870d/</id>
+    <published>2021-09-12T12:45:42.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;想讓 GitHub Pages 網站使用自己買的網域，可以把網域的 DNS 交給 Cloudflare 管理。這篇記錄完整流程：在 Cloudflare 新增網站、到網域商把 Name Server 改成 Cloudflare 提供的兩組、等待 DNS 生效、到 GitHub Pages 設定 Custom Domain，最後用 ping 和 dig 確認網域已指向正確位置。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+    <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
+    
+    <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>CentOS 7 手動安裝 JDK 與 Tomcat：用符號連結管理版本</title>
+    <link href="https://davidchenblog.com/posts/8974fa5e/"/>
+    <id>https://davidchenblog.com/posts/8974fa5e/</id>
+    <published>2019-09-12T02:27:17.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 CentOS 7 手動安裝 JDK 和 Tomcat 時，用符號連結（symbolic link）指向實際版本目錄，之後升級只要改連結，不用改環境變數和服務設定。這篇記錄解壓縮位置、建立 latest 與 uat_tomcat 連結的方式，以及把系統時區改成 Asia&amp;#x2F;Taipei 的指令。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Linux" scheme="https://davidchenblog.com/categories/Linux/"/>
+    
+    
+    <category term="CentOS" scheme="https://davidchenblog.com/tags/CentOS/"/>
+    
+    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    
+  </entry>
+  
+  <entry>
     <title>註冊 AWS 帳號步驟：建立帳號、付款與身分驗證、Support Plan，以及設定免費額度與帳單告警</title>
     <link href="https://davidchenblog.com/posts/4c3725cb/"/>
     <id>https://davidchenblog.com/posts/4c3725cb/</id>
@@ -379,40 +402,21 @@
   </entry>
   
   <entry>
-    <title>XSS 跨站腳本攻擊（Cross-Site Scripting）原理與防範</title>
-    <link href="https://davidchenblog.com/posts/434233c/"/>
-    <id>https://davidchenblog.com/posts/434233c/</id>
-    <published>2021-04-28T10:18:25.000Z</published>
+    <title>Eclipse 安裝 JSHint 外掛檢查 JavaScript 語法</title>
+    <link href="https://davidchenblog.com/posts/e321f856/"/>
+    <id>https://davidchenblog.com/posts/e321f856/</id>
+    <published>2020-08-11T02:00:07.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;XSS（跨站腳本攻擊）是滲透測試最常見的弱點之一：攻擊者把 JavaScript 塞進輸入欄位或網址參數，讓其他使用者的瀏覽器執行，藉此竊取 cookie 或冒用身分。這篇說明 XSS 的原理與常見攻擊手法，並示範用正規表示式過濾參數中 script、src、eval 等危險字串的做法。黑名單過濾容易被繞過，輸出到頁面時做 HTML 編碼（escape）才是最主要的防線。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;JSHint 是檢查 JavaScript 語法錯誤和潛在問題的工具。在 Eclipse 安裝 JSHint 外掛後，存檔時就會自動檢查，結果顯示在 Markers 視窗。這篇記錄透過 Install New Software 安裝、更新與移除外掛的步驟，以及開啟 Markers 視窗查看檢查結果。&lt;/p&gt;</summary>
     
     
     
-    <category term="Information Security" scheme="https://davidchenblog.com/categories/Information-Security/"/>
+    <category term="JavaScript" scheme="https://davidchenblog.com/categories/JavaScript/"/>
     
     
-    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Developing on AWS 課程筆記：IAM、S3、DynamoDB、Lambda、API Gateway 與微服務架構</title>
-    <link href="https://davidchenblog.com/posts/594e1763/"/>
-    <id>https://davidchenblog.com/posts/594e1763/</id>
-    <published>2022-10-11T02:12:44.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇是我上 AWS 官方「Developing on AWS」三天課程的筆記整理：第一天是 SDK &amp;#x2F; CLI、IAM 權限與 S3；第二天是 DynamoDB（含 RCU 計算）、Lambda 與 API Gateway；第三天是微服務拆分、Cognito 驗證、Step Functions 與可觀測性。課堂上講到的重點和考試常考的觀念都整理在這裡。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    <category term="Lint" scheme="https://davidchenblog.com/tags/Lint/"/>
     
   </entry>
   
