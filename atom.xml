@@ -55,6 +55,25 @@
   </entry>
   
   <entry>
+    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
+    <link href="https://davidchenblog.com/posts/bc378a47/"/>
+    <id>https://davidchenblog.com/posts/bc378a47/</id>
+    <published>2020-09-17T09:40:27.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
     <link href="https://davidchenblog.com/posts/e8a1396b/"/>
     <id>https://davidchenblog.com/posts/e8a1396b/</id>
@@ -72,6 +91,25 @@
     <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
     
     <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Apache Kafka Java 範例：用 kafka-clients 撰寫 Producer 與 Consumer</title>
+    <link href="https://davidchenblog.com/posts/712577f8/"/>
+    <id>https://davidchenblog.com/posts/712577f8/</id>
+    <published>2020-09-29T03:43:42.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 Java 操作 Kafka 只需要官方的 kafka-clients 套件。這篇記錄 Maven 相依設定，以及 Producer 與 Consumer 的完整範例：設定 bootstrap servers 與序列化方式、送出訊息並用 callback 確認結果，再用 Consumer 訂閱 topic 持續讀取訊息。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
     
   </entry>
   
@@ -97,44 +135,6 @@
   </entry>
   
   <entry>
-    <title>Apache Kafka Java 範例：用 kafka-clients 撰寫 Producer 與 Consumer</title>
-    <link href="https://davidchenblog.com/posts/712577f8/"/>
-    <id>https://davidchenblog.com/posts/712577f8/</id>
-    <published>2020-09-29T03:43:42.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 Java 操作 Kafka 只需要官方的 kafka-clients 套件。這篇記錄 Maven 相依設定，以及 Producer 與 Consumer 的完整範例：設定 bootstrap servers 與序列化方式、送出訊息並用 callback 確認結果，再用 Consumer 訂閱 topic 持續讀取訊息。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
-    <link href="https://davidchenblog.com/posts/bc378a47/"/>
-    <id>https://davidchenblog.com/posts/bc378a47/</id>
-    <published>2020-09-17T09:40:27.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Amazon WorkSpaces 是安全且受管的桌面即服務 (DaaS) 解決方案。您可以使用 Amazon WorkSpaces 在幾分鐘內佈建 Windows 或 Linux 桌面，並快速地擴展，為全球工作者提供數千個桌面。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
-    
-    
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
-    
-  </entry>
-  
-  <entry>
     <title>資安弱點 Broken Authentication（失效的身分驗證）說明與修正</title>
     <link href="https://davidchenblog.com/posts/920425ad/"/>
     <id>https://davidchenblog.com/posts/920425ad/</id>
@@ -150,6 +150,25 @@
     
     
     <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C# 用擴充方法（Extension Method）替 enum 加上方法</title>
+    <link href="https://davidchenblog.com/posts/9f330179/"/>
+    <id>https://davidchenblog.com/posts/9f330179/</id>
+    <published>2020-04-10T01:28:50.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
     
   </entry>
   
@@ -192,6 +211,52 @@
   </entry>
   
   <entry>
+    <title>Redisson RedisException: java.lang.InterruptedException 的原因（ForkJoinPool 中斷執行緒）</title>
+    <link href="https://davidchenblog.com/posts/75a2caa3/"/>
+    <id>https://davidchenblog.com/posts/75a2caa3/</id>
+    <published>2023-12-05T07:57:13.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;在 ForkJoinPool 的工作執行緒裡呼叫 Redisson，如果執行緒在等待 Redis 回應時被中斷，&lt;code&gt;CompletableFuture.get()&lt;/code&gt; 會丟出 InterruptedException，Redisson 再把它包成 &lt;code&gt;RedisException: java.lang.InterruptedException&lt;/code&gt;。這篇記錄完整的錯誤訊息，以及用 ForkJoinPool 重現問題的程式碼。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Redis" scheme="https://davidchenblog.com/categories/Redis/"/>
+    
+    
+    <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+    <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
+    
+    <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>用 Cloudflare 設定自訂網域指向 GitHub Pages：Name Server、DNS 與 Custom Domain</title>
+    <link href="https://davidchenblog.com/posts/8f28870d/"/>
+    <id>https://davidchenblog.com/posts/8f28870d/</id>
+    <published>2021-09-12T12:45:42.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;想讓 GitHub Pages 網站使用自己買的網域，可以把網域的 DNS 交給 Cloudflare 管理。這篇記錄完整流程：在 Cloudflare 新增網站、到網域商把 Name Server 改成 Cloudflare 提供的兩組、等待 DNS 生效、到 GitHub Pages 設定 Custom Domain，最後用 ping 和 dig 確認網域已指向正確位置。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
+    
+    <category term="CloudFlare" scheme="https://davidchenblog.com/tags/CloudFlare/"/>
+    
+    <category term="DNS" scheme="https://davidchenblog.com/tags/DNS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>註冊 AWS 帳號步驟：建立帳號、付款與身分驗證、Support Plan，以及設定免費額度與帳單告警</title>
     <link href="https://davidchenblog.com/posts/4c3725cb/"/>
     <id>https://davidchenblog.com/posts/4c3725cb/</id>
@@ -200,6 +265,25 @@
     
     
     <summary type="html">&lt;p&gt;這篇整理註冊 AWS 帳號的完整流程：填寫帳號資訊、加入付款方式、電話驗證身分、選擇 Support Plan，以及最重要的一步：&lt;strong&gt;設定免費額度告警和 CloudWatch 帳單告警&lt;/strong&gt;，避免不小心開了資源忘記關，月底收到大額帳單。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Developing on AWS 課程筆記：IAM、S3、DynamoDB、Lambda、API Gateway 與微服務架構</title>
+    <link href="https://davidchenblog.com/posts/594e1763/"/>
+    <id>https://davidchenblog.com/posts/594e1763/</id>
+    <published>2022-10-11T02:12:44.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇是我上 AWS 官方「Developing on AWS」三天課程的筆記整理：第一天是 SDK &amp;#x2F; CLI、IAM 權限與 S3；第二天是 DynamoDB（含 RCU 計算）、Lambda 與 API Gateway；第三天是微服務拆分、Cognito 驗證、Step Functions 與可觀測性。課堂上講到的重點和考試常考的觀念都整理在這裡。&lt;/p&gt;</summary>
     
     
     
@@ -230,27 +314,6 @@
   </entry>
   
   <entry>
-    <title>Maven 錯誤 Error injecting: org.apache.maven.plugin.war.WarMojo（JDK 17 需升級 maven-war-plugin）</title>
-    <link href="https://davidchenblog.com/posts/15d0a37f/"/>
-    <id>https://davidchenblog.com/posts/15d0a37f/</id>
-    <published>2022-11-10T05:18:12.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;專案改用較新的 JDK（例如 JDK 17）後執行 mvn package，出現「Error injecting: org.apache.maven.plugin.war.WarMojo」與「Cannot access defaults field of Properties」。原因是 Maven 預設綁定的 maven-war-plugin 2.2 太舊，不相容新版 JDK。這篇記錄在 pom.xml 明確指定 maven-war-plugin 3.2.2 以上版本的解法。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Maven" scheme="https://davidchenblog.com/categories/Maven/"/>
-    
-    
-    <category term="Maven" scheme="https://davidchenblog.com/tags/Maven/"/>
-    
-    <category term="Apache" scheme="https://davidchenblog.com/tags/Apache/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Eclipse 編輯區的垂直紅線（Print Margin）怎麼關掉</title>
     <link href="https://davidchenblog.com/posts/951956cc/"/>
     <id>https://davidchenblog.com/posts/951956cc/</id>
@@ -270,21 +333,23 @@
   </entry>
   
   <entry>
-    <title>Developing on AWS 課程筆記：IAM、S3、DynamoDB、Lambda、API Gateway 與微服務架構</title>
-    <link href="https://davidchenblog.com/posts/594e1763/"/>
-    <id>https://davidchenblog.com/posts/594e1763/</id>
-    <published>2022-10-11T02:12:44.000Z</published>
+    <title>Maven 錯誤 Error injecting: org.apache.maven.plugin.war.WarMojo（JDK 17 需升級 maven-war-plugin）</title>
+    <link href="https://davidchenblog.com/posts/15d0a37f/"/>
+    <id>https://davidchenblog.com/posts/15d0a37f/</id>
+    <published>2022-11-10T05:18:12.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇是我上 AWS 官方「Developing on AWS」三天課程的筆記整理：第一天是 SDK &amp;#x2F; CLI、IAM 權限與 S3；第二天是 DynamoDB（含 RCU 計算）、Lambda 與 API Gateway；第三天是微服務拆分、Cognito 驗證、Step Functions 與可觀測性。課堂上講到的重點和考試常考的觀念都整理在這裡。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;專案改用較新的 JDK（例如 JDK 17）後執行 mvn package，出現「Error injecting: org.apache.maven.plugin.war.WarMojo」與「Cannot access defaults field of Properties」。原因是 Maven 預設綁定的 maven-war-plugin 2.2 太舊，不相容新版 JDK。這篇記錄在 pom.xml 明確指定 maven-war-plugin 3.2.2 以上版本的解法。&lt;/p&gt;</summary>
     
     
     
-    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    <category term="Maven" scheme="https://davidchenblog.com/categories/Maven/"/>
     
     
-    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    <category term="Maven" scheme="https://davidchenblog.com/tags/Maven/"/>
+    
+    <category term="Apache" scheme="https://davidchenblog.com/tags/Apache/"/>
     
   </entry>
   
@@ -327,78 +392,23 @@
   </entry>
   
   <entry>
-    <title>Git 全域設定建議：pull 預設 rebase、merge --no-ff 與 fetch.prune</title>
-    <link href="https://davidchenblog.com/posts/e1c3f593/"/>
-    <id>https://davidchenblog.com/posts/e1c3f593/</id>
-    <published>2020-09-02T07:20:31.000Z</published>
+    <title>Docker 啟動失敗：Error starting userland proxy: listen tcp4 bind: address already in use</title>
+    <link href="https://davidchenblog.com/posts/2df76b3b/"/>
+    <id>https://davidchenblog.com/posts/2df76b3b/</id>
+    <published>2023-04-17T02:29:29.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這篇整理三個讓 Git 歷史更乾淨的全域設定：把 pull 預設改成 rebase，避免多出不必要的 merge commit；把 merge 預設改成 –no-ff，保留分支的歷程線；以及開啟 fetch.prune，自動清掉遠端已經刪除的 branch 和 tag 在本機留下的參考。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;啟動 Docker 容器時出現 &lt;code&gt;Error starting userland proxy: listen tcp4 0.0.0.0:47100: bind: address already in use&lt;/code&gt;，代表容器要對應的主機連接埠已經被其他程式佔用。這篇記錄錯誤訊息，以及用 &lt;code&gt;netstat -nlp&lt;/code&gt; 找出佔用連接埠的程式的方法。&lt;/p&gt;</summary>
     
     
     
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    <category term="Docker" scheme="https://davidchenblog.com/categories/Docker/"/>
     
     
-    <category term="Git" scheme="https://davidchenblog.com/tags/Git/"/>
+    <category term="Docker" scheme="https://davidchenblog.com/tags/Docker/"/>
     
-  </entry>
-  
-  <entry>
-    <title>C# 用擴充方法（Extension Method）替 enum 加上方法</title>
-    <link href="https://davidchenblog.com/posts/9f330179/"/>
-    <id>https://davidchenblog.com/posts/9f330179/</id>
-    <published>2020-04-10T01:28:50.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>AdSense TagError: adsbygoogle.push() error: No slot size for availableWidth=0 的解法</title>
-    <link href="https://davidchenblog.com/posts/9cf5b451/"/>
-    <id>https://davidchenblog.com/posts/9cf5b451/</id>
-    <published>2021-09-29T05:45:10.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;解決 AdSense 重複載入的問題後，主控台又出現「TagError: adsbygoogle.push() error: No slot size for availableWidth&amp;#x3D;0」。這個錯誤代表廣告區塊在初始化的當下寬度是 0，通常是頁面元素還沒載入完成、或廣告放在隱藏的區塊（例如手機版收起的側邊欄）裡。這篇記錄把 push() 延後到 window.onload 才執行的做法；如果廣告放在隱藏區塊，更好的做法是不要把廣告放在那裡。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="GoogleAdsense" scheme="https://davidchenblog.com/tags/GoogleAdsense/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GoogleDrive轉移資料至另一個GoogleDrive using MultCloud</title>
-    <link href="https://davidchenblog.com/posts/837705c0/"/>
-    <id>https://davidchenblog.com/posts/837705c0/</id>
-    <published>2019-10-08T08:57:31.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;要把一個 Google Drive 的大量檔案搬到另一個帳號時，先下載再上傳很花時間。這篇介紹 MultCloud 這個網頁服務：它可以直接在雲端硬碟之間轉移資料，支援 17 種雲端硬碟，免費帳號每月有 50 GB 的轉移額度。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
-    
-    
-    <category term="Google" scheme="https://davidchenblog.com/tags/Google/"/>
+    <category term="Network" scheme="https://davidchenblog.com/tags/Network/"/>
     
   </entry>
   
