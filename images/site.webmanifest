@@ -1,6 +1,10 @@
 {
-    "name": "Dc's blog",
-    "short_name": "Dc's blog",
+    "name": "DavidChen's blog",
+    "short_name": "DavidChen",
+    "description": "軟體開發與系統維運的實戰筆記",
+    "lang": "zh-TW",
+    "start_url": "/",
+    "scope": "/",
     "icons": [
         {
             "src": "/images/android-chrome-192x192.png",
@@ -13,7 +17,7 @@
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
+    "theme_color": "#222222",
+    "background_color": "#222222",
     "display": "standalone"
 }
