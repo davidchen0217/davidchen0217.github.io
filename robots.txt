@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# Local search index (about 1 MB of post text); not a page for search results.
+Disallow: /search.xml
 
 Sitemap: https://davidchenblog.com/sitemap.xml
