@@ -36,6 +36,25 @@
   </entry>
   
   <entry>
+    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
+    <link href="https://davidchenblog.com/posts/705e511f/"/>
+    <id>https://davidchenblog.com/posts/705e511f/</id>
+    <published>2023-09-07T04:44:24.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    
+    
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
     <link href="https://davidchenblog.com/posts/e8a1396b/"/>
     <id>https://davidchenblog.com/posts/e8a1396b/</id>
@@ -53,25 +72,6 @@
     <category term="Redisson" scheme="https://davidchenblog.com/tags/Redisson/"/>
     
     <category term="Redis" scheme="https://davidchenblog.com/tags/Redis/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
     
   </entry>
   
@@ -97,6 +97,25 @@
   </entry>
   
   <entry>
+    <title>Apache Kafka Java 範例：用 kafka-clients 撰寫 Producer 與 Consumer</title>
+    <link href="https://davidchenblog.com/posts/712577f8/"/>
+    <id>https://davidchenblog.com/posts/712577f8/</id>
+    <published>2020-09-29T03:43:42.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 Java 操作 Kafka 只需要官方的 kafka-clients 套件。這篇記錄 Maven 相依設定，以及 Producer 與 Consumer 的完整範例：設定 bootstrap servers 與序列化方式、送出訊息並用 callback 確認結果，再用 Consumer 訂閱 topic 持續讀取訊息。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="ApacheKafka" scheme="https://davidchenblog.com/categories/ApacheKafka/"/>
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/tags/Java/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Amazon WorkSpaces 介紹：AWS 雲端桌面服務</title>
     <link href="https://davidchenblog.com/posts/bc378a47/"/>
     <id>https://davidchenblog.com/posts/bc378a47/</id>
@@ -112,25 +131,6 @@
     
     
     <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>C# 用擴充方法（Extension Method）替 enum 加上方法</title>
-    <link href="https://davidchenblog.com/posts/9f330179/"/>
-    <id>https://davidchenblog.com/posts/9f330179/</id>
-    <published>2020-04-10T01:28:50.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
-    
-    
-    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
     
   </entry>
   
@@ -192,6 +192,25 @@
   </entry>
   
   <entry>
+    <title>註冊 AWS 帳號步驟：建立帳號、付款與身分驗證、Support Plan，以及設定免費額度與帳單告警</title>
+    <link href="https://davidchenblog.com/posts/4c3725cb/"/>
+    <id>https://davidchenblog.com/posts/4c3725cb/</id>
+    <published>2022-01-19T08:32:08.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇整理註冊 AWS 帳號的完整流程：填寫帳號資訊、加入付款方式、電話驗證身分、選擇 Support Plan，以及最重要的一步：&lt;strong&gt;設定免費額度告警和 CloudWatch 帳單告警&lt;/strong&gt;，避免不小心開了資源忘記關，月底收到大額帳單。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>XSS 跨站腳本攻擊（Cross-Site Scripting）原理與防範</title>
     <link href="https://davidchenblog.com/posts/434233c/"/>
     <id>https://davidchenblog.com/posts/434233c/</id>
@@ -207,25 +226,6 @@
     
     
     <category term="Security" scheme="https://davidchenblog.com/tags/Security/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Eclipse 編輯區的垂直紅線（Print Margin）怎麼關掉</title>
-    <link href="https://davidchenblog.com/posts/951956cc/"/>
-    <id>https://davidchenblog.com/posts/951956cc/</id>
-    <published>2021-09-22T02:55:27.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;新版 Eclipse 的程式編輯區中間會出現一條垂直的紅線，這是標示每行字元上限的 print margin，不是錯誤。如果覺得礙眼，可以在 Preferences 的 Text Editors 設定裡把它關掉。這篇記錄設定路徑。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Eclipse" scheme="https://davidchenblog.com/categories/Eclipse/"/>
-    
-    
-    <category term="Eclipse" scheme="https://davidchenblog.com/tags/Eclipse/"/>
     
   </entry>
   
@@ -251,6 +251,44 @@
   </entry>
   
   <entry>
+    <title>Eclipse 編輯區的垂直紅線（Print Margin）怎麼關掉</title>
+    <link href="https://davidchenblog.com/posts/951956cc/"/>
+    <id>https://davidchenblog.com/posts/951956cc/</id>
+    <published>2021-09-22T02:55:27.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;新版 Eclipse 的程式編輯區中間會出現一條垂直的紅線，這是標示每行字元上限的 print margin，不是錯誤。如果覺得礙眼，可以在 Preferences 的 Text Editors 設定裡把它關掉。這篇記錄設定路徑。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Eclipse" scheme="https://davidchenblog.com/categories/Eclipse/"/>
+    
+    
+    <category term="Eclipse" scheme="https://davidchenblog.com/tags/Eclipse/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Developing on AWS 課程筆記：IAM、S3、DynamoDB、Lambda、API Gateway 與微服務架構</title>
+    <link href="https://davidchenblog.com/posts/594e1763/"/>
+    <id>https://davidchenblog.com/posts/594e1763/</id>
+    <published>2022-10-11T02:12:44.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;這篇是我上 AWS 官方「Developing on AWS」三天課程的筆記整理：第一天是 SDK &amp;#x2F; CLI、IAM 權限與 S3；第二天是 DynamoDB（含 RCU 計算）、Lambda 與 API Gateway；第三天是微服務拆分、Cognito 驗證、Step Functions 與可觀測性。課堂上講到的重點和考試常考的觀念都整理在這裡。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/categories/AWS/"/>
+    
+    
+    <category term="AWS" scheme="https://davidchenblog.com/tags/AWS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Java ForkJoinPool 使用範例</title>
     <link href="https://davidchenblog.com/posts/268c70d8/"/>
     <id>https://davidchenblog.com/posts/268c70d8/</id>
@@ -266,25 +304,6 @@
     
     
     <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Git 全域設定建議：pull 預設 rebase、merge --no-ff 與 fetch.prune</title>
-    <link href="https://davidchenblog.com/posts/e1c3f593/"/>
-    <id>https://davidchenblog.com/posts/e1c3f593/</id>
-    <published>2020-09-02T07:20:31.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇整理三個讓 Git 歷史更乾淨的全域設定：把 pull 預設改成 rebase，避免多出不必要的 merge commit；把 merge 預設改成 –no-ff，保留分支的歷程線；以及開啟 fetch.prune，自動清掉遠端已經刪除的 branch 和 tag 在本機留下的參考。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/tags/Git/"/>
     
   </entry>
   
@@ -308,21 +327,40 @@
   </entry>
   
   <entry>
-    <title>GoogleDrive轉移資料至另一個GoogleDrive using MultCloud</title>
-    <link href="https://davidchenblog.com/posts/837705c0/"/>
-    <id>https://davidchenblog.com/posts/837705c0/</id>
-    <published>2019-10-08T08:57:31.000Z</published>
+    <title>Git 全域設定建議：pull 預設 rebase、merge --no-ff 與 fetch.prune</title>
+    <link href="https://davidchenblog.com/posts/e1c3f593/"/>
+    <id>https://davidchenblog.com/posts/e1c3f593/</id>
+    <published>2020-09-02T07:20:31.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;要把一個 Google Drive 的大量檔案搬到另一個帳號時，先下載再上傳很花時間。這篇介紹 MultCloud 這個網頁服務：它可以直接在雲端硬碟之間轉移資料，支援 17 種雲端硬碟，免費帳號每月有 50 GB 的轉移額度。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這篇整理三個讓 Git 歷史更乾淨的全域設定：把 pull 預設改成 rebase，避免多出不必要的 merge commit；把 merge 預設改成 –no-ff，保留分支的歷程線；以及開啟 fetch.prune，自動清掉遠端已經刪除的 branch 和 tag 在本機留下的參考。&lt;/p&gt;</summary>
     
     
     
-    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
     
     
-    <category term="Google" scheme="https://davidchenblog.com/tags/Google/"/>
+    <category term="Git" scheme="https://davidchenblog.com/tags/Git/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>C# 用擴充方法（Extension Method）替 enum 加上方法</title>
+    <link href="https://davidchenblog.com/posts/9f330179/"/>
+    <id>https://davidchenblog.com/posts/9f330179/</id>
+    <published>2020-04-10T01:28:50.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;C# 的 enum 不能直接寫方法，但可以用擴充方法（extension method）替 enum 加上行為，用起來就像 enum 自己的方法。這篇用台灣城市的 enum 為例，寫一個靜態類別的擴充方法，依城市回傳人口數，並示範 CityInTaiwan.Taipei.getPersonsCount() 的呼叫方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="CSharp" scheme="https://davidchenblog.com/categories/CSharp/"/>
+    
+    
+    <category term="Enum" scheme="https://davidchenblog.com/tags/Enum/"/>
     
   </entry>
   
@@ -346,59 +384,21 @@
   </entry>
   
   <entry>
-    <title>Google Search Console 修復行動裝置可用性</title>
-    <link href="https://davidchenblog.com/posts/ebf24060/"/>
-    <id>https://davidchenblog.com/posts/ebf24060/</id>
-    <published>2021-09-13T00:29:26.000Z</published>
+    <title>GoogleDrive轉移資料至另一個GoogleDrive using MultCloud</title>
+    <link href="https://davidchenblog.com/posts/837705c0/"/>
+    <id>https://davidchenblog.com/posts/837705c0/</id>
+    <published>2019-10-08T08:57:31.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;Google Search Console 回報「可點選的元素之間距離太近」「文字太小，不易閱讀」等行動裝置可用性問題，但網站在手機上看起來明明正常。原因是 robots.txt 擋住了 &amp;#x2F;js&amp;#x2F; 和 &amp;#x2F;css&amp;#x2F;，Googlebot 抓不到樣式表，看到的是沒有排版的頁面。這篇記錄修改 robots.txt 開放這兩個目錄，並重新提交驗證的過程。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;要把一個 Google Drive 的大量檔案搬到另一個帳號時，先下載再上傳很花時間。這篇介紹 MultCloud 這個網頁服務：它可以直接在雲端硬碟之間轉移資料，支援 17 種雲端硬碟，免費帳號每月有 50 GB 的轉移額度。&lt;/p&gt;</summary>
     
     
     
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    <category term="Tools" scheme="https://davidchenblog.com/categories/Tools/"/>
     
     
     <category term="Google" scheme="https://davidchenblog.com/tags/Google/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Hexo SEO 優化：用 abbrlink 縮短文章網址</title>
-    <link href="https://davidchenblog.com/posts/4bef04a0/"/>
-    <id>https://davidchenblog.com/posts/4bef04a0/</id>
-    <published>2021-09-08T06:11:06.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;這篇整理 Hexo 部落格基本的 SEO 設定：用 hexo-abbrlink 把文章網址改成短而固定的 posts&amp;#x2F;xxxx&amp;#x2F;、用 hexo-filter-nofollow 替外部連結加上 nofollow、撰寫 robots.txt、在文章模板加上 keywords 與 description，以及把網站提交到 Google Search Console。注意 robots.txt 不要擋 &amp;#x2F;js&amp;#x2F; 和 &amp;#x2F;css&amp;#x2F;，否則 Googlebot 無法正確顯示頁面，會被判定為行動裝置不友善。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Hexo NexT 加速：quicklink 預先載入與 hexo-neat 壓縮 HTML／CSS／JS</title>
-    <link href="https://davidchenblog.com/posts/6ac359d/"/>
-    <id>https://davidchenblog.com/posts/6ac359d/</id>
-    <published>2021-09-08T06:51:40.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Hexo 部落格雖然是靜態網站，網頁大小和載入順序仍會影響速度。這篇整理兩個 NexT 主題可以用的加速外掛：Google Chrome Labs 的 quicklink，會在連結出現在畫面上時預先載入目標頁；以及 hexo-neat，在產生網站時壓縮 HTML、CSS、JS。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
     
   </entry>
   
