@@ -17,6 +17,44 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
+    <link href="https://davidchenblog.com/posts/705e511f/"/>
+    <id>https://davidchenblog.com/posts/705e511f/</id>
+    <published>2023-09-07T04:44:24.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    
+    
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
+    <link href="https://davidchenblog.com/posts/5013858/"/>
+    <id>https://davidchenblog.com/posts/5013858/</id>
+    <published>2021-11-02T08:08:17.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
+    
+    
+    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Redisson 執行 Lua Script 錯誤：redis() command arguments must be strings or integers</title>
     <link href="https://davidchenblog.com/posts/e8a1396b/"/>
     <id>https://davidchenblog.com/posts/e8a1396b/</id>
@@ -38,25 +76,6 @@
   </entry>
   
   <entry>
-    <title>GitHub Pages 部署失敗：Run failed: pages build and deployment（actions/checkout 503）的原因</title>
-    <link href="https://davidchenblog.com/posts/705e511f/"/>
-    <id>https://davidchenblog.com/posts/705e511f/</id>
-    <published>2023-09-07T04:44:24.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;用 hexo deploy 推送後，GitHub 寄來「Run failed: pages build and deployment」的通知，而且錯誤是下載 actions&amp;#x2F;checkout 時回應 503 Service Unavailable。這種情況不是部落格本身的問題，而是 GitHub 服務暫時異常。這篇記錄錯誤訊息與判斷方式：等 GitHub 恢復後重新部署即可。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
-    
-    
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
-    
-  </entry>
-  
-  <entry>
     <title>抽象類別與介面的差異與使用時機（Abstract Class vs Interface）</title>
     <link href="https://davidchenblog.com/posts/f63b504a/"/>
     <id>https://davidchenblog.com/posts/f63b504a/</id>
@@ -74,25 +93,6 @@
     <category term="ObjectOrientedProgramming" scheme="https://davidchenblog.com/tags/ObjectOrientedProgramming/"/>
     
     <category term="CSharp" scheme="https://davidchenblog.com/tags/CSharp/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Log4j2 日誌等級說明（Log4j2 Level）</title>
-    <link href="https://davidchenblog.com/posts/5013858/"/>
-    <id>https://davidchenblog.com/posts/5013858/</id>
-    <published>2021-11-02T08:08:17.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Log4j2 的日誌等級由高到低是 FATAL、ERROR、WARN、INFO、DEBUG、TRACE，Logger 設定成某個等級時，只會輸出這個等級和比它更嚴重的訊息。這篇整理每個等級的 intLevel 數值與用途（數值越小代表越嚴重），並用程式範例示範 Logger 設為 INFO 時，哪些訊息會印出、哪些不會。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Java" scheme="https://davidchenblog.com/categories/Java/"/>
-    
-    
-    <category term="Logging" scheme="https://davidchenblog.com/tags/Logging/"/>
     
   </entry>
   
@@ -173,21 +173,23 @@
   </entry>
   
   <entry>
-    <title>GitHub Pages 設定自訂網域（Custom Domain）</title>
-    <link href="https://davidchenblog.com/posts/76881ca3/"/>
-    <id>https://davidchenblog.com/posts/76881ca3/</id>
-    <published>2021-09-10T03:26:51.000Z</published>
+    <title>Maven 錯誤 Error injecting: org.apache.maven.plugin.war.WarMojo（JDK 17 需升級 maven-war-plugin）</title>
+    <link href="https://davidchenblog.com/posts/15d0a37f/"/>
+    <id>https://davidchenblog.com/posts/15d0a37f/</id>
+    <published>2022-11-10T05:18:12.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;GitHub Pages 預設網址是 帳號.github.io，想改用自己的網域要做三件事：在網站原始碼放 CNAME 檔、在 GitHub 的 Pages 設定填入 Custom domain，以及在網域商把 A 紀錄指到 GitHub Pages 的四個 IP、把 www 設成 CNAME。這篇記錄完整步驟，以及開啟 Enforce HTTPS 和確認設定生效的方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;專案改用較新的 JDK（例如 JDK 17）後執行 mvn package，出現「Error injecting: org.apache.maven.plugin.war.WarMojo」與「Cannot access defaults field of Properties」。原因是 Maven 預設綁定的 maven-war-plugin 2.2 太舊，不相容新版 JDK。這篇記錄在 pom.xml 明確指定 maven-war-plugin 3.2.2 以上版本的解法。&lt;/p&gt;</summary>
     
     
     
-    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    <category term="Maven" scheme="https://davidchenblog.com/categories/Maven/"/>
     
     
-    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    <category term="Maven" scheme="https://davidchenblog.com/tags/Maven/"/>
+    
+    <category term="Apache" scheme="https://davidchenblog.com/tags/Apache/"/>
     
   </entry>
   
@@ -207,6 +209,44 @@
     
     
     <category term="Concurrency" scheme="https://davidchenblog.com/tags/Concurrency/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GitHub Pages 設定自訂網域（Custom Domain）</title>
+    <link href="https://davidchenblog.com/posts/76881ca3/"/>
+    <id>https://davidchenblog.com/posts/76881ca3/</id>
+    <published>2021-09-10T03:26:51.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;GitHub Pages 預設網址是 帳號.github.io，想改用自己的網域要做三件事：在網站原始碼放 CNAME 檔、在 GitHub 的 Pages 設定填入 Custom domain，以及在網域商把 A 紀錄指到 GitHub Pages 的四個 IP、把 www 設成 CNAME。這篇記錄完整步驟，以及開啟 Enforce HTTPS 和確認設定生效的方式。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
+    
+    
+    <category term="GitHub" scheme="https://davidchenblog.com/tags/GitHub/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>AdSense TagError: adsbygoogle.push() error: No slot size for availableWidth=0 的解法</title>
+    <link href="https://davidchenblog.com/posts/9cf5b451/"/>
+    <id>https://davidchenblog.com/posts/9cf5b451/</id>
+    <published>2021-09-29T05:45:10.000Z</published>
+    <updated>2026-12-06T02:00:00.000Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;解決 AdSense 重複載入的問題後，主控台又出現「TagError: adsbygoogle.push() error: No slot size for availableWidth&amp;#x3D;0」。這個錯誤代表廣告區塊在初始化的當下寬度是 0，通常是頁面元素還沒載入完成、或廣告放在隱藏的區塊（例如手機版收起的側邊欄）裡。這篇記錄把 push() 延後到 window.onload 才執行的做法；如果廣告放在隱藏區塊，更好的做法是不要把廣告放在那裡。&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
+    
+    
+    <category term="GoogleAdsense" scheme="https://davidchenblog.com/tags/GoogleAdsense/"/>
     
   </entry>
   
@@ -245,44 +285,6 @@
     
     
     <category term="Google" scheme="https://davidchenblog.com/tags/Google/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>AdSense TagError: adsbygoogle.push() error: No slot size for availableWidth=0 的解法</title>
-    <link href="https://davidchenblog.com/posts/9cf5b451/"/>
-    <id>https://davidchenblog.com/posts/9cf5b451/</id>
-    <published>2021-09-29T05:45:10.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;解決 AdSense 重複載入的問題後，主控台又出現「TagError: adsbygoogle.push() error: No slot size for availableWidth&amp;#x3D;0」。這個錯誤代表廣告區塊在初始化的當下寬度是 0，通常是頁面元素還沒載入完成、或廣告放在隱藏的區塊（例如手機版收起的側邊欄）裡。這篇記錄把 push() 延後到 window.onload 才執行的做法；如果廣告放在隱藏區塊，更好的做法是不要把廣告放在那裡。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="GoogleAdsense" scheme="https://davidchenblog.com/tags/GoogleAdsense/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Hexo NexT 加速：quicklink 預先載入與 hexo-neat 壓縮 HTML／CSS／JS</title>
-    <link href="https://davidchenblog.com/posts/6ac359d/"/>
-    <id>https://davidchenblog.com/posts/6ac359d/</id>
-    <published>2021-09-08T06:51:40.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
-    
-    
-    <summary type="html">&lt;p&gt;Hexo 部落格雖然是靜態網站，網頁大小和載入順序仍會影響速度。這篇整理兩個 NexT 主題可以用的加速外掛：Google Chrome Labs 的 quicklink，會在連結出現在畫面上時預先載入目標頁；以及 hexo-neat，在產生網站時壓縮 HTML、CSS、JS。&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
-    
-    
-    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
     
   </entry>
   
@@ -329,25 +331,21 @@
   </entry>
   
   <entry>
-    <title>升級 Tomcat 10 與 JDK 17：javax 改 jakarta 與 Eclipse、pom.xml 設定</title>
-    <link href="https://davidchenblog.com/posts/7b4825ce/"/>
-    <id>https://davidchenblog.com/posts/7b4825ce/</id>
-    <published>2022-01-03T04:51:00.000Z</published>
+    <title>Hexo NexT 加速：quicklink 預先載入與 hexo-neat 壓縮 HTML／CSS／JS</title>
+    <link href="https://davidchenblog.com/posts/6ac359d/"/>
+    <id>https://davidchenblog.com/posts/6ac359d/</id>
+    <published>2021-09-08T06:51:40.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;從 Tomcat 9／JDK 8 升級到 Tomcat 10／JDK 17，除了安裝新版本，還要注意 Tomcat 10 把 javax.servlet 套件改名為 jakarta.servlet，舊程式需要一起修改 import。這篇記錄在 Eclipse 安裝 Zulu JDK 17 與 Tomcat 10、設定 JAVA_HOME，以及修改 pom.xml 的 JDK 版本與相關套件版本的步驟。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Hexo 部落格雖然是靜態網站，網頁大小和載入順序仍會影響速度。這篇整理兩個 NexT 主題可以用的加速外掛：Google Chrome Labs 的 quicklink，會在連結出現在畫面上時預先載入目標頁；以及 hexo-neat，在產生網站時壓縮 HTML、CSS、JS。&lt;/p&gt;</summary>
     
     
     
-    <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
+    <category term="Hexo" scheme="https://davidchenblog.com/categories/Hexo/"/>
     
     
-    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
-    
-    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
-    
-    <category term="Eclipse" scheme="https://davidchenblog.com/tags/Eclipse/"/>
+    <category term="Hexo" scheme="https://davidchenblog.com/tags/Hexo/"/>
     
   </entry>
   
@@ -373,40 +371,46 @@
   </entry>
   
   <entry>
-    <title>SSH 錯誤 Host key verification failed（REMOTE HOST IDENTIFICATION HAS CHANGED）的解法</title>
-    <link href="https://davidchenblog.com/posts/430ad1ac/"/>
-    <id>https://davidchenblog.com/posts/430ad1ac/</id>
-    <published>2022-07-07T08:10:04.000Z</published>
+    <title>升級 Tomcat 10 與 JDK 17：javax 改 jakarta 與 Eclipse、pom.xml 設定</title>
+    <link href="https://davidchenblog.com/posts/7b4825ce/"/>
+    <id>https://davidchenblog.com/posts/7b4825ce/</id>
+    <published>2022-01-03T04:51:00.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;SSH 登入時出現「WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!」並拒絕連線，代表對方主機的金鑰和本機 known_hosts 裡記錄的不一樣。常見原因是主機重灌或換了 IP 的機器，但也可能真的遭到中間人攻擊。這篇記錄確認是合法變更後，從 known_hosts 移除舊紀錄的方法，也可以直接用 ssh-keygen -R 主機 刪除。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;從 Tomcat 9／JDK 8 升級到 Tomcat 10／JDK 17，除了安裝新版本，還要注意 Tomcat 10 把 javax.servlet 套件改名為 jakarta.servlet，舊程式需要一起修改 import。這篇記錄在 Eclipse 安裝 Zulu JDK 17 與 Tomcat 10、設定 JAVA_HOME，以及修改 pom.xml 的 JDK 版本與相關套件版本的步驟。&lt;/p&gt;</summary>
     
     
     
-    <category term="SSH" scheme="https://davidchenblog.com/categories/SSH/"/>
+    <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
     
     
-    <category term="SSH" scheme="https://davidchenblog.com/tags/SSH/"/>
+    <category term="JDK" scheme="https://davidchenblog.com/tags/JDK/"/>
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    
+    <category term="Eclipse" scheme="https://davidchenblog.com/tags/Eclipse/"/>
     
   </entry>
   
   <entry>
-    <title>Maven 相依套件 omitted for conflict with 的原因與 exclusions 解法</title>
-    <link href="https://davidchenblog.com/posts/35d43ede/"/>
-    <id>https://davidchenblog.com/posts/35d43ede/</id>
-    <published>2022-03-18T03:49:27.000Z</published>
+    <title>把 GitLab 專案匯入 Eclipse（Existing Projects into Workspace）</title>
+    <link href="https://davidchenblog.com/posts/ef50d9d3/"/>
+    <id>https://davidchenblog.com/posts/ef50d9d3/</id>
+    <published>2023-06-21T06:10:33.000Z</published>
     <updated>2026-12-06T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在 Eclipse 的 Dependency Hierarchy 看到某個 jar 標示「omitted for conflict with x.x.x」，代表專案裡有多個版本的同一個套件，Maven 依「最近路徑優先、先宣告者優先」的規則只保留其中一個，被選中的不一定是你需要的版本。這篇示範用 exclusions 排除特定相依套件帶進來的版本，讓專案使用正確的版本。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;從 GitLab clone 下來的 Java 專案，要匯入 Eclipse 才能編譯和執行。如果專案目錄裡已經有 .project 檔，用「Existing Projects into Workspace」匯入最快。這篇記錄匯入步驟。&lt;/p&gt;</summary>
     
     
     
-    <category term="Maven" scheme="https://davidchenblog.com/categories/Maven/"/>
+    <category term="Git" scheme="https://davidchenblog.com/categories/Git/"/>
     
     
-    <category term="Maven" scheme="https://davidchenblog.com/tags/Maven/"/>
+    <category term="Eclipse" scheme="https://davidchenblog.com/tags/Eclipse/"/>
+    
+    <category term="GitLab" scheme="https://davidchenblog.com/tags/GitLab/"/>
     
   </entry>
   
