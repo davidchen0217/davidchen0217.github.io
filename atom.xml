@@ -128,9 +128,9 @@
     <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
     
     
-    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
-    
     <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
+    
+    <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
     
   </entry>
   
@@ -158,10 +158,10 @@
     <link href="https://davidchenblog.com/posts/e981fef/"/>
     <id>https://davidchenblog.com/posts/e981fef/</id>
     <published>2025-09-03T23:05:26.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;&lt;code&gt;LockSupport.parkNanos()&lt;/code&gt; 可以讓目前的執行緒暫停指定的奈秒數，比 &lt;code&gt;Thread.sleep()&lt;/code&gt; 更精確，常用在重試機制裡等待一段時間再重試。這篇分析一行實際的 parkNanos 程式碼，說明它的執行步驟、和 Thread.sleep 的差別、常見應用範例，以及原始寫法裡的邏輯問題與改良版本。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;&lt;code&gt;LockSupport.parkNanos()&lt;/code&gt; 可以讓目前的執行緒暫停指定的奈秒數，不會丟出 InterruptedException，有時會用在重試機制裡等待一段時間再重試。但它&lt;strong&gt;可能提早返回&lt;/strong&gt;，使用時要搭配迴圈檢查剩餘時間。這篇分析一行實際的 parkNanos 程式碼，說明它的執行步驟、和 Thread.sleep 的差別、常見應用範例，以及原始寫法裡的邏輯問題與改良版本。&lt;/p&gt;</summary>
     
     
     
@@ -177,7 +177,7 @@
     <link href="https://davidchenblog.com/posts/9d12eea8/"/>
     <id>https://davidchenblog.com/posts/9d12eea8/</id>
     <published>2025-09-03T07:17:35.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;IntelliJ 出現 Can be replaced with ‘Collectors.joining’ 警告，代表你用 StringBuilder、reduce 或迴圈在 Stream 裡串接字串，其實一行 &lt;code&gt;Collectors.joining()&lt;/code&gt; 就能做到，還能指定分隔符號、前綴與後綴。這篇整理常見的改寫前後對照、各種實務範例，以及空值和空集合的處理方式。&lt;/p&gt;</summary>
@@ -215,7 +215,7 @@
     <link href="https://davidchenblog.com/posts/3155a68/"/>
     <id>https://davidchenblog.com/posts/3155a68/</id>
     <published>2025-09-03T05:34:47.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;IntelliJ 出現 Conditional break inside loop 警告，是提醒你迴圈裡的條件式 break 讓終止條件分散在迴圈內，程式不容易看懂。這篇說明這個警告的原因，以及改寫成 while 條件、Stream 的 findFirst、抽出方法等做法，最後也整理哪些情況保留 break 是合理的。&lt;/p&gt;</summary>
@@ -234,7 +234,7 @@
     <link href="https://davidchenblog.com/posts/1cad4cb6/"/>
     <id>https://davidchenblog.com/posts/1cad4cb6/</id>
     <published>2025-09-03T01:23:34.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;IntelliJ 出現 Excessive lambda usage 警告，是提醒你 Lambda 用得太多或太複雜，讓程式變得難讀、難除錯，甚至影響效能。這篇整理常見的過度使用情況，例如簡單操作硬用 Lambda、Lambda 裡塞一大段邏輯、Stream 串太長，以及對應的改寫方式。&lt;/p&gt;</summary>
@@ -253,10 +253,10 @@
     <link href="https://davidchenblog.com/posts/45db987d/"/>
     <id>https://davidchenblog.com/posts/45db987d/</id>
     <published>2025-09-03T01:19:31.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;IntelliJ 出現 ‘default’ branch is unnecessary 警告，代表 switch 已經涵蓋 enum 的所有值，default 分支永遠不會執行。這篇說明什麼情況會出現這個警告、拿掉 default 之後新增 enum 值時編譯器能幫你檢查的好處，以及哪些情況還是應該保留 default。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 ‘default’ branch is unnecessary 警告，代表 switch 已經涵蓋 enum 的所有值，default 分支永遠不會執行。這篇說明什麼情況會出現這個警告、switch 表達式拿掉 default 之後，新增 enum 值時編譯器能幫你檢查的好處，以及哪些情況還是應該保留 default。&lt;/p&gt;</summary>
     
     
     
@@ -310,7 +310,7 @@
     <link href="https://davidchenblog.com/posts/bc88eed1/"/>
     <id>https://davidchenblog.com/posts/bc88eed1/</id>
     <published>2025-08-28T07:28:33.000Z</published>
-    <updated>2026-12-05T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;IntelliJ 出現 Lambda can be replaced with method reference 警告，代表這個 Lambda 只是單純呼叫一個方法，可以改寫成 &lt;code&gt;String::valueOf&lt;/code&gt;、&lt;code&gt;System.out::println&lt;/code&gt; 這種方法參考。這篇整理靜態方法、實例方法、建構子等四種方法參考的改寫範例，以及不適合改寫的情況。&lt;/p&gt;</summary>
@@ -329,10 +329,10 @@
     <link href="https://davidchenblog.com/posts/8f272f0/"/>
     <id>https://davidchenblog.com/posts/8f272f0/</id>
     <published>2025-08-28T07:23:29.000Z</published>
-    <updated>2026-12-03T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;Java 14 新增了 &lt;code&gt;@Serial&lt;/code&gt; 註解，可以標在 serialVersionUID 以及 readObject、writeReplace 等序列化相關的欄位和方法上。編譯器和 IDE 會幫你檢查簽章有沒有寫錯，例如 serialVersionUID 宣告成 int。這篇比較傳統寫法和 @Serial 寫法，並整理所有可以使用的地方與遷移方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;Java 14 新增了 &lt;code&gt;@Serial&lt;/code&gt; 註解，可以標在 serialVersionUID 以及 readObject、writeReplace 等序列化相關的欄位和方法上。IDE 和編譯器（javac 要加上 -Xlint:serial）會幫你檢查簽章有沒有寫錯，例如 serialVersionUID 宣告成 int。這篇比較傳統寫法和 @Serial 寫法，並整理所有可以使用的地方與遷移方式。&lt;/p&gt;</summary>
     
     
     
@@ -348,10 +348,10 @@
     <link href="https://davidchenblog.com/posts/30a226cb/"/>
     <id>https://davidchenblog.com/posts/30a226cb/</id>
     <published>2025-08-28T07:12:27.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;把 List 轉成陣列時，可以寫 &lt;code&gt;toArray(new T[list.size()])&lt;/code&gt; 預先指定大小，也可以寫 &lt;code&gt;toArray(new T[0])&lt;/code&gt; 傳空陣列。以前前者比較快，但在 Java 9 之後的 JVM 上，傳空陣列反而效能更好。這篇比較兩種寫法在不同 Java 版本的差異，原因分析，以及 IDE 和 SonarQube 建議的寫法。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;把 List 轉成陣列時，可以寫 &lt;code&gt;toArray(new T[list.size()])&lt;/code&gt; 預先指定大小，也可以寫 &lt;code&gt;toArray(new T[0])&lt;/code&gt; 傳空陣列。很多人以為前者比較快，但實際測試的結果是，從 JDK 6 後期開始，傳空陣列就一樣快或更快，而且在多執行緒下比較安全。這篇比較兩種寫法在不同 Java 版本的效能、原因，以及建議的寫法。&lt;/p&gt;</summary>
     
     
     
@@ -386,7 +386,7 @@
     <link href="https://davidchenblog.com/posts/ede714fd/"/>
     <id>https://davidchenblog.com/posts/ede714fd/</id>
     <published>2025-08-28T06:23:52.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-24T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;final 是 Java 用來限制修改的關鍵字，放在不同位置意義不同：變數不能重新賦值、方法不能被覆寫、類別不能被繼承。這篇用範例整理 final 的各種用法、常見模式（常數、不可變物件、Lambda 的 effectively final），以及什麼時候該加上 final。&lt;/p&gt;</summary>
