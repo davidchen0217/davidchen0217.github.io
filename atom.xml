@@ -118,10 +118,10 @@
     <link href="https://davidchenblog.com/posts/8a5d3045/"/>
     <id>https://davidchenblog.com/posts/8a5d3045/</id>
     <published>2025-09-11T03:22:05.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;指令或設定 “setenv.sh ulimit -n 30000” 是在 Linux 系統中設定當前 shell 或進程所能打開的最大文件數（file descriptors）為 30000。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;在 Tomcat 的 setenv.sh 加入 &lt;code&gt;ulimit -n 30000&lt;/code&gt;，可以把 Tomcat 能同時開啟的檔案描述符（file descriptors，包含檔案和 socket 連線）上限調成 30000。這篇說明設定方式、軟限制與硬限制的差別、用 systemd 啟動時為什麼設定沒有生效，以及怎麼確認目前的上限。&lt;/p&gt;</summary>
     
     
     
