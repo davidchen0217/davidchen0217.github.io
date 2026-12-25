@@ -128,9 +128,9 @@
     <category term="Tomcat" scheme="https://davidchenblog.com/categories/Tomcat/"/>
     
     
-    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
-    
     <category term="Tomcat" scheme="https://davidchenblog.com/tags/Tomcat/"/>
+    
+    <category term="Linux" scheme="https://davidchenblog.com/tags/Linux/"/>
     
   </entry>
   
@@ -196,10 +196,10 @@
     <link href="https://davidchenblog.com/posts/3e256bbc/"/>
     <id>https://davidchenblog.com/posts/3e256bbc/</id>
     <published>2025-09-03T07:09:49.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;這個警告是在提醒你在 StringBuilder.append() 方法中使用了字串拼接，這會降低效能並且違背了使用 StringBuilder 的初衷。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;這個警告是在提醒你在 StringBuilder.append() 方法中使用了字串拼接，會多建立一個臨時字串，失去使用 StringBuilder 的意義。實際的效能差距不大，只有在迴圈或大量呼叫時才值得在意。&lt;/p&gt;</summary>
     
     
     
