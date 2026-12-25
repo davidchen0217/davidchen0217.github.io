@@ -234,10 +234,10 @@
     <link href="https://davidchenblog.com/posts/1cad4cb6/"/>
     <id>https://davidchenblog.com/posts/1cad4cb6/</id>
     <published>2025-09-03T01:23:34.000Z</published>
-    <updated>2026-12-24T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;IntelliJ 出現 Excessive lambda usage 警告，是提醒你 Lambda 用得太多或太複雜，讓程式變得難讀、難除錯，甚至影響效能。這篇整理常見的過度使用情況，例如簡單操作硬用 Lambda、Lambda 裡塞一大段邏輯、Stream 串太長，以及對應的改寫方式。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Excessive lambda usage 警告，代表這裡的 Lambda 只回傳一個固定值，而同一個類別有直接接收這個值的方法，不需要用 Lambda，例如把 &lt;code&gt;orElseGet(() -&amp;gt; null)&lt;/code&gt; 改成 &lt;code&gt;orElse(null)&lt;/code&gt;。這篇先說明這個警告和改寫方式，再整理其他過度使用 Lambda 的情況，例如 Lambda 裡塞一大段邏輯、Stream 串太長。&lt;/p&gt;</summary>
     
     
     
@@ -272,7 +272,7 @@
     <link href="https://davidchenblog.com/posts/f9f09d34/"/>
     <id>https://davidchenblog.com/posts/f9f09d34/</id>
     <published>2025-09-03T01:08:57.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;IntelliJ 出現 Call to ‘Thread.sleep()’ in a loop, probably busy-waiting 警告，是提醒你在迴圈裡用 Thread.sleep() 輪詢條件，既浪費 CPU、反應也不即時。這篇說明忙碌等待的問題，以及改用 wait()／notify()、CountDownLatch、BlockingQueue、ScheduledExecutorService 的寫法。&lt;/p&gt;</summary>
@@ -310,7 +310,7 @@
     <link href="https://davidchenblog.com/posts/bc88eed1/"/>
     <id>https://davidchenblog.com/posts/bc88eed1/</id>
     <published>2025-08-28T07:28:33.000Z</published>
-    <updated>2026-12-24T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;IntelliJ 出現 Lambda can be replaced with method reference 警告，代表這個 Lambda 只是單純呼叫一個方法，可以改寫成 &lt;code&gt;String::valueOf&lt;/code&gt;、&lt;code&gt;System.out::println&lt;/code&gt; 這種方法參考。這篇整理靜態方法、實例方法、建構子等四種方法參考的改寫範例，以及不適合改寫的情況。&lt;/p&gt;</summary>
@@ -329,7 +329,7 @@
     <link href="https://davidchenblog.com/posts/8f272f0/"/>
     <id>https://davidchenblog.com/posts/8f272f0/</id>
     <published>2025-08-28T07:23:29.000Z</published>
-    <updated>2026-12-24T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;Java 14 新增了 &lt;code&gt;@Serial&lt;/code&gt; 註解，可以標在 serialVersionUID 以及 readObject、writeReplace 等序列化相關的欄位和方法上。IDE 和編譯器（javac 要加上 -Xlint:serial）會幫你檢查簽章有沒有寫錯，例如 serialVersionUID 宣告成 int。這篇比較傳統寫法和 @Serial 寫法，並整理所有可以使用的地方與遷移方式。&lt;/p&gt;</summary>
