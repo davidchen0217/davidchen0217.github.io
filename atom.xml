@@ -99,7 +99,7 @@
     <link href="https://davidchenblog.com/posts/5122429e/"/>
     <id>https://davidchenblog.com/posts/5122429e/</id>
     <published>2025-09-11T03:36:59.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;maxKeepAliveRequests 是 HTTP 伺服器的設定，表示一個長連線（keep-alive 連線）在關閉前最多能處理的請求數量。當數量到達設定值時，伺服器會在回應中送出 &lt;code&gt;Connection: close&lt;/code&gt; 標頭，通知客戶端關閉連線。&lt;/p&gt;</summary>
@@ -215,10 +215,10 @@
     <link href="https://davidchenblog.com/posts/3155a68/"/>
     <id>https://davidchenblog.com/posts/3155a68/</id>
     <published>2025-09-03T05:34:47.000Z</published>
-    <updated>2026-12-24T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
-    <summary type="html">&lt;p&gt;IntelliJ 出現 Conditional break inside loop 警告，是提醒你迴圈裡的條件式 break 讓終止條件分散在迴圈內，程式不容易看懂。這篇說明這個警告的原因，以及改寫成 while 條件、Stream 的 findFirst、抽出方法等做法，最後也整理哪些情況保留 break 是合理的。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;IntelliJ 出現 Conditional break inside loop 警告，是指迴圈開頭或結尾的條件式 break 可以直接寫成迴圈條件，讓程式更短。這篇說明這個警告的原因，以及改寫成 while 條件、Stream 的 findFirst、抽出方法等做法，最後也整理哪些情況保留 break 是合理的。&lt;/p&gt;</summary>
     
     
     
@@ -367,7 +367,7 @@
     <link href="https://davidchenblog.com/posts/e0f7f32f/"/>
     <id>https://davidchenblog.com/posts/e0f7f32f/</id>
     <published>2025-08-28T06:40:09.000Z</published>
-    <updated>2026-12-06T02:00:00.000Z</updated>
+    <updated>2026-12-25T02:00:00.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;判斷集合是否為空時，&lt;code&gt;isEmpty()&lt;/code&gt; 和 &lt;code&gt;size() == 0&lt;/code&gt; 在 ArrayList、LinkedList 上的效能幾乎相同，但 &lt;code&gt;isEmpty()&lt;/code&gt; 語意更清楚，有些集合的實作也更有效率。結論是優先使用 &lt;code&gt;isEmpty()&lt;/code&gt;。這篇從效能、可讀性、維護性與空指標安全性比較兩者。&lt;/p&gt;</summary>
